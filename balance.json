@@ -1,0 +1,4383 @@
+{
+  "version": 5,
+  "description": "AERAM Remote Live Balance Config — Edit costs, drops, global combat status rules, or card battle stats/skills here and push to GitHub to update all clients without a new APK.",
+  "economy": {
+    "campaignGoldMultiplier": 1.0,
+    "campaignEssenceMultiplier": 1.0,
+    "fusionGoldMultiplier": 1.0,
+    "fusionEssenceMultiplier": 1.0,
+    "xpGoldMultiplier": 1.0,
+    "xpEssenceMultiplier": 1.0,
+    "merchantTomeGoldCost": 2500,
+    "merchantRefreshCosts": [1500, 3000, 5000],
+    "merchantCardCosts": {
+      "UNCOMMON": 1200,
+      "COMMON": 2500,
+      "RARE": 6000,
+      "EPIC": 14000,
+      "LEGENDARY": 30000,
+      "COLLECTOR": 45000
+    },
+    "merchantShardCosts": {
+      "COMMON": 900,
+      "RARE": 2000,
+      "EPIC": 4500,
+      "LEGENDARY": 9000,
+      "COLLECTOR": 12000
+    },
+    "packGoldCosts": {
+      "pack_chronicle": 1000,
+      "pack_cartheen": 1500,
+      "pack_kaelor": 1500,
+      "pack_thaelmora": 1500,
+      "pack_naevris": 1500,
+      "pack_aurenna": 1500
+    }
+  },
+  "drops": {
+    "pityThreshold": 8,
+    "stagePityThresholds": {
+      "RARE": 4,
+      "EPIC": 8,
+      "LEGENDARY": 12
+    },
+    "legendaryMinStage": 40,
+    "smallRosterDiversifiedPct": 16,
+    "standardRosterDiversifiedPct": 10,
+    "commonCardLuckBonusPct": 8,
+    "commonCardGoldBonusPct": 15,
+    "riskPactEnemyHpBonusPct": 25,
+    "riskPactEnemyAtkBonusPct": 20,
+    "riskPactEnemyShieldPct": 15,
+    "riskPactRewardBonusPct": 35,
+    "riskPactPityStep": 2,
+    "kingdomChestTokenChancePct": 24,
+    "stage50CollectorStar5AppearPermille": 5,
+    "stage50CollectorStar4AppearPermille": 7,
+    "stage50CollectorStar3AppearPermille": 15,
+    "stage50CollectorStar5DropPermille": 100,
+    "stageWeightsByTier": {
+      "LEGENDARY": { "LEGENDARY": 10, "EPIC": 26, "RARE": 34, "COMMON": 18, "UNCOMMON": 12 },
+      "EPIC": { "EPIC": 24, "RARE": 38, "COMMON": 22, "UNCOMMON": 16 },
+      "RARE": { "RARE": 44, "COMMON": 32, "UNCOMMON": 24 },
+      "COMMON": { "COMMON": 46, "UNCOMMON": 54 },
+      "UNCOMMON": { "UNCOMMON": 82, "COMMON": 18 }
+    },
+    "packWeightsById": {
+      "pack_chronicle": { "UNCOMMON": 38, "COMMON": 35, "RARE": 19, "EPIC": 6, "LEGENDARY": 2 },
+      "pack_cartheen": { "UNCOMMON": 34, "COMMON": 34, "RARE": 23, "EPIC": 6, "LEGENDARY": 3 },
+      "pack_kaelor": { "UNCOMMON": 34, "COMMON": 34, "RARE": 23, "EPIC": 6, "LEGENDARY": 3 },
+      "pack_thaelmora": { "UNCOMMON": 34, "COMMON": 34, "RARE": 23, "EPIC": 6, "LEGENDARY": 3 },
+      "pack_naevris": { "UNCOMMON": 34, "COMMON": 34, "RARE": 23, "EPIC": 6, "LEGENDARY": 3 },
+      "pack_aurenna": { "UNCOMMON": 34, "COMMON": 34, "RARE": 23, "EPIC": 6, "LEGENDARY": 3 }
+    }
+  },
+  "combat": {
+    "burnDamagePercent": 0.08,
+    "burnTurns": 2,
+    "poisonStackPercent": 0.04,
+    "maxPoisonStacks": 5,
+    "bleedStackPercent": 0.06,
+    "maxBleedStacks": 4,
+    "maxPierceFraction": 0.85,
+    "maxLifestealFraction": 0.8,
+    "maxBloodSiphonLifestealFraction": 0.85,
+    "bloodSiphonBonusVsBleedPerStack": 0.12,
+    "critMultiplier": 1.25,
+    "teamComboBonus": 0.15,
+    "arenaFuryStartRound": 6,
+    "arenaFuryStepPerRound": 0.2
+  },
+  "cards": {
+    "c_cartheen_liora": {
+      "name": "Liora",
+      "rarity": "UNCOMMON",
+      "region": "RUNIC_GROVE",
+      "baseAttack": 0,
+      "maxHealth": 1080,
+      "defense": 96,
+      "speed": 60,
+      "critChance": 0.08,
+      "skills": {
+        "s_liora_sap_ward": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.15,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 1 },
+          "shortName": "Sap Ward",
+          "shortNamePt": "Égide de Seiva",
+          "description": "Pure Support: Grants +15% max HP Shield to adjacent allies (← →).",
+          "descriptionPt": "Suporte Puro: Concede +15% do HP máx. em Escudo aos aliados adjacentes (← →)."
+        },
+        "s_liora_sovereign_sap": {
+          "effectType": "HEAL_ADJACENT",
+          "value": 0.24,
+          "unlockStar": 2,
+          "requiredSymbols": { "SHIELD": 1, "SWORD": 1, "LIGHTNING": 1 },
+          "shortName": "Sovereign Sap",
+          "shortNamePt": "Seiva Soberana",
+          "description": "★2 Awakened (3 Runes): Heals adjacent allies (← →) for 24% max HP.",
+          "descriptionPt": "★2 Despertar (3 Runas): Cura aliados adjacentes (← →) em 24% do HP máx."
+        }
+      }
+    },
+    "c_cartheen_tarin": {
+      "name": "Tarin",
+      "rarity": "COMMON",
+      "region": "RUNIC_GROVE",
+      "baseAttack": 245,
+      "maxHealth": 980,
+      "defense": 102,
+      "speed": 64,
+      "critChance": 0.1,
+      "skills": {
+        "s_tarin_hearth_ward": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.16,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 1 },
+          "shortName": "Hearth Ward",
+          "shortNamePt": "Guarda da Lareira",
+          "description": "Grants +16% max HP Shield to adjacent allies (← →) and steadies the line.",
+          "descriptionPt": "Concede +16% do HP máx. em Escudo aos aliados adjacentes (← →) e firma a linha."
+        },
+        "s_tarin_tri_bastion": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.24,
+          "unlockStar": 3,
+          "requiredSymbols": { "SHIELD": 3 },
+          "shortName": "Tri-Hearth Bastion",
+          "shortNamePt": "Bastião Triplo",
+          "description": "★3 Awakened (3× Shield): Grants +24% max HP Shield to adjacent allies (← →).",
+          "descriptionPt": "★3 Despertar (3× Escudo): Concede +24% do HP máx. em Escudo a aliados adjacentes (← →)."
+        }
+      }
+    },
+    "c_cartheen_bram": {
+      "name": "Bram",
+      "rarity": "RARE",
+      "region": "RUNIC_GROVE",
+      "baseAttack": 310,
+      "maxHealth": 1140,
+      "defense": 118,
+      "speed": 62,
+      "critChance": 0.14,
+      "skills": {
+        "s_bram_chisel": {
+          "effectType": "ROOT_TARGET",
+          "value": 1.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1, "SHIELD": 1 },
+          "shortName": "Root Snare",
+          "shortNamePt": "Enlace de Raiz",
+          "description": "Roots the front target for 1 turn, locking position and silencing skills.",
+          "descriptionPt": "Enraíza o alvo à frente por 1 turno, travando posição e silenciando habilidades."
+        },
+        "s_bram_bark_aegis": {
+          "effectType": "HEAL_ADJACENT",
+          "value": 0.18,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 2 },
+          "shortName": "Rune Bark",
+          "shortNamePt": "Casca Rúnica",
+          "description": "Restores 18% max HP to the right ally (→).",
+          "descriptionPt": "Restaura 18% do HP máx. do aliado à direita (→)."
+        },
+        "s_bram_heartwood_rend": {
+          "effectType": "PIERCE_DEFENSE",
+          "value": 0.52,
+          "unlockStar": 4,
+          "requiredSymbols": { "SWORD": 1, "SHIELD": 1, "BLEED": 1 },
+          "shortName": "Heartwood Rend",
+          "shortNamePt": "Rasgo do Cerne",
+          "description": "★4 Awakened (3 Runes): Pierces 52% of enemy Defense.",
+          "descriptionPt": "★4 Despertar (3 Runas): Perfura 52% da Defesa do alvo."
+        }
+      }
+    },
+    "c_cartheen_sylvara": {
+      "name": "Sylvara",
+      "rarity": "EPIC",
+      "region": "RUNIC_GROVE",
+      "baseAttack": 0,
+      "maxHealth": 1640,
+      "defense": 142,
+      "speed": 72,
+      "critChance": 0.16,
+      "skills": {
+        "s_sylvara_mend": {
+          "effectType": "HEAL_ADJACENT",
+          "value": 0.22,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 1 },
+          "shortName": "Root Mend",
+          "shortNamePt": "Cura das Raízes",
+          "description": "Pure Support: Heals adjacent allies (← →) for 22% of their max HP.",
+          "descriptionPt": "Suporte Puro: Cura aliados adjacentes (← →) em 22% do HP máx."
+        },
+        "s_sylvara_crown_echo": {
+          "effectType": "ECHO_SEED_TARGET",
+          "value": 0.12,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_CARTHEEN": 1, "LIGHTNING": 1 },
+          "shortName": "Echo Seed",
+          "shortNamePt": "Semente de Eco",
+          "description": "Ca'rtheen Exclusive (2 Runes): Plants an Echo Seed on 1 random enemy (-12% ATK until Purified, up to 3×) & heals adjacent allies (+12% HP).",
+          "descriptionPt": "Exclusiva de Ca'rtheen (2 Runas): Planta Semente de Eco em 1 inimigo aleatório (-12% ATK até purificar, até 3×) e cura adjacentes (+12% HP)."
+        },
+        "s_sylvara_root_triad": {
+          "effectType": "CLEANSE_HEAL_ADJACENT",
+          "value": 0.32,
+          "unlockStar": 4,
+          "requiredSymbols": { "SHIELD": 3 },
+          "shortName": "Triad of Roots",
+          "shortNamePt": "Tríade das Raízes",
+          "description": "★4 Awakened (3× Shield): Pure Support — heals adjacent allies (← →) for 32% max HP and Purifies all debuffs.",
+          "descriptionPt": "★4 Despertar (3× Escudo): Cura aliados adjacentes (← →) em 32% do HP máx. e purifica todos os debuffs."
+        }
+      }
+    },
+    "c_cartheen_orenthal": {
+      "name": "Orenthal",
+      "rarity": "LEGENDARY",
+      "region": "RUNIC_GROVE",
+      "baseAttack": 425,
+      "maxHealth": 1620,
+      "defense": 158,
+      "speed": 58,
+      "critChance": 0.18,
+      "skills": {
+        "s_orenthal_slam": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.32,
+          "unlockStar": 1,
+          "requiredSymbols": { "SWORD": 2 },
+          "shortName": "Ancient Crush",
+          "shortNamePt": "Esmagamento Antigo",
+          "description": "Deals +32% heavy damage across all targeted slots.",
+          "descriptionPt": "Causa +32% de dano pesado em todos os alvos atingidos."
+        },
+        "s_orenthal_crown_rootwall": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.26,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_CARTHEEN": 1, "SHIELD": 1 },
+          "shortName": "Primordial Rootwall",
+          "shortNamePt": "Muralha Primordial",
+          "description": "Ca'rtheen Exclusive: Grants +26% max HP Shield to adjacent allies (← →).",
+          "descriptionPt": "Exclusiva de Ca'rtheen: Concede +26% do HP máx. em Escudo aos aliados adjacentes (← →)."
+        },
+        "s_orenthal_worldtree_wrath": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.65,
+          "unlockStar": 5,
+          "requiredSymbols": { "SWORD": 3 },
+          "shortName": "World-Tree Wrath",
+          "shortNamePt": "Ira da Árvore-Mundo",
+          "description": "★5 Awakened (3× Sword): Deals +65% primordial heavy damage across all targeted slots.",
+          "descriptionPt": "★5 Despertar (3× Espada): Causa +65% de dano primordial em todos os alvos."
+        }
+      }
+    },
+    "c_kaelor_krag": {
+      "name": "Krag",
+      "rarity": "UNCOMMON",
+      "region": "VOLCANIC_FORGE",
+      "baseAttack": 230,
+      "maxHealth": 790,
+      "defense": 68,
+      "speed": 70,
+      "critChance": 0.12,
+      "skills": {
+        "s_krag_spark": {
+          "effectType": "BURN_TARGET",
+          "value": 0.08,
+          "unlockStar": 1,
+          "requiredSymbols": { "FLAME": 1 },
+          "shortName": "Forge Spark",
+          "shortNamePt": "Centelha da Forja",
+          "description": "Inflicts Burn on the front foe for 2 turns.",
+          "descriptionPt": "Aplica Queimadura no inimigo à frente por 2 turnos."
+        }
+      }
+    },
+    "c_kaelor_doran": {
+      "name": "Doran",
+      "rarity": "COMMON",
+      "region": "VOLCANIC_FORGE",
+      "baseAttack": 265,
+      "maxHealth": 940,
+      "defense": 96,
+      "speed": 62,
+      "critChance": 0.14,
+      "skills": {
+        "s_doran_hammer": {
+          "effectType": "WEAKEN_TARGET",
+          "value": 0.18,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1, "FLAME": 1 },
+          "shortName": "Anvil Hammerbreak",
+          "shortNamePt": "Impacto da Bigorna",
+          "description": "Hammer smash that crushes enemy ATK by -18%.",
+          "descriptionPt": "Golpe de martelo que reduz o ATQ do inimigo atingido em -18%."
+        },
+        "s_doran_triple_anvil": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.48,
+          "unlockStar": 3,
+          "requiredSymbols": { "FLAME": 1, "SWORD": 1, "SHIELD": 1 },
+          "shortName": "Triple-Anvil Smash",
+          "shortNamePt": "Golpe da Bigorna Tripla",
+          "description": "★3 Awakened (3 Runes): Deals +48% molten strike damage.",
+          "descriptionPt": "★3 Despertar (3 Runas): Causa +48% de dano vulcânico no golpe."
+        }
+      }
+    },
+    "c_kaelor_mirek": {
+      "name": "Mirek",
+      "rarity": "RARE",
+      "region": "VOLCANIC_FORGE",
+      "baseAttack": 325,
+      "maxHealth": 1100,
+      "defense": 112,
+      "speed": 66,
+      "critChance": 0.15,
+      "skills": {
+        "s_mirek_burn": {
+          "effectType": "BLEED_TARGET",
+          "value": 2.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "BLEED": 1, "FLAME": 1 },
+          "shortName": "Jagged Basalt",
+          "shortNamePt": "Basalto Serrilhado",
+          "description": "Inflicts +2 Bleed stacks that tear through armor each turn.",
+          "descriptionPt": "Aplica +2 acúmulos de Sangramento que rasgam a armadura a cada turno."
+        },
+        "s_mirek_pillar": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.19,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 1 },
+          "shortName": "Basalt Plate",
+          "shortNamePt": "Placa de Basalto",
+          "description": "Grants +19% max HP Shield to the left ally (←).",
+          "descriptionPt": "Concede +19% do HP máx. em Escudo ao aliado à esquerda (←)."
+        }
+      }
+    },
+    "c_kaelor_valkor": {
+      "name": "Valkor",
+      "rarity": "EPIC",
+      "region": "VOLCANIC_FORGE",
+      "baseAttack": 395,
+      "maxHealth": 1360,
+      "defense": 134,
+      "speed": 60,
+      "critChance": 0.17,
+      "skills": {
+        "s_valkor_furnace": {
+          "effectType": "BURN_TARGET",
+          "value": 0.11,
+          "unlockStar": 1,
+          "requiredSymbols": { "FLAME": 2 },
+          "shortName": "Core Ignition",
+          "shortNamePt": "Ignição do Núcleo",
+          "description": "Ignites foes in range with Burn.",
+          "descriptionPt": "Incendeia inimigos no alcance com Queimadura."
+        },
+        "s_valkor_crown_sunder": {
+          "effectType": "PIERCE_AND_BURN",
+          "value": 0.45,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_KAELOR": 1, "FLAME": 1 },
+          "shortName": "Anvil Sunder",
+          "shortNamePt": "Ruptura da Bigorna",
+          "description": "Kael'or Exclusive: Pierces 45% of enemy Defense and inflicts Burn for 2 turns.",
+          "descriptionPt": "Exclusiva de Kael'or: Perfura 45% da Defesa inimiga e aplica Queimadura por 2 turnos."
+        },
+        "s_valkor_cataclysm": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.58,
+          "unlockStar": 4,
+          "requiredSymbols": { "FLAME": 3 },
+          "shortName": "Cataclysm Furnace",
+          "shortNamePt": "Fornalha do Cataclismo",
+          "description": "★4 Awakened (3× Flame): Unleashes +58% volcanic detonation damage.",
+          "descriptionPt": "★4 Despertar (3× Chama): Libera +58% de dano vulcânico devastador."
+        }
+      }
+    },
+    "c_kaelor_thalgrun": {
+      "name": "Thalgrun",
+      "rarity": "LEGENDARY",
+      "region": "VOLCANIC_FORGE",
+      "baseAttack": 465,
+      "maxHealth": 1540,
+      "defense": 142,
+      "speed": 68,
+      "critChance": 0.22,
+      "skills": {
+        "s_thalgrun_nova": {
+          "effectType": "DOUBLE_STRIKE",
+          "value": 2.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "FLAME": 1, "SWORD": 1 },
+          "shortName": "Twin Forge Blow",
+          "shortNamePt": "Golpe Duplo da Forja",
+          "description": "Strikes twice in rapid succession (Double Strike ×2).",
+          "descriptionPt": "Golpeia duas vezes em rápida sucessão (Golpe Duplo ×2)."
+        },
+        "s_thalgrun_crown_forge": {
+          "effectType": "BUFF_ADJACENT_ATK",
+          "value": 0.14,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_KAELOR": 1, "FLAME": 1 },
+          "shortName": "Living Forge",
+          "shortNamePt": "Forja Viva",
+          "description": "Kael'or Exclusive: Grants +14% ATK to adjacent allies (← →).",
+          "descriptionPt": "Exclusiva de Kael'or: Concede +14% ATK aos aliados adjacentes (← →)."
+        },
+        "s_thalgrun_decree": {
+          "effectType": "PIERCE_DEFENSE",
+          "value": 0.6,
+          "unlockStar": 5,
+          "requiredSymbols": { "SWORD": 1, "FLAME": 1, "LIGHTNING": 1 },
+          "shortName": "Forgemaster Decree",
+          "shortNamePt": "Decreto das Forjas",
+          "description": "★5 Awakened (3 Runes): Pierces 60% of enemy Defense.",
+          "descriptionPt": "★5 Despertar (3 Runas): Perfura 60% da Defesa inimiga."
+        }
+      }
+    },
+    "c_thaelmora_nyxis": {
+      "name": "Nyxis",
+      "rarity": "UNCOMMON",
+      "region": "STORM_PEAKS",
+      "baseAttack": 225,
+      "maxHealth": 780,
+      "defense": 64,
+      "speed": 86,
+      "critChance": 0.16,
+      "skills": {
+        "s_nyxis_swift": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.16,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1 },
+          "shortName": "Swift Ambush",
+          "shortNamePt": "Emboscada Veloz",
+          "description": "Deals +16% rapid damage before slower foes react.",
+          "descriptionPt": "Causa +16% de dano rápido antes que inimigos lentos reajam."
+        }
+      }
+    },
+    "c_thaelmora_vaelen": {
+      "name": "Vaelen",
+      "rarity": "COMMON",
+      "region": "STORM_PEAKS",
+      "baseAttack": 260,
+      "maxHealth": 870,
+      "defense": 72,
+      "speed": 88,
+      "critChance": 0.18,
+      "skills": {
+        "s_vaelen_shot": {
+          "effectType": "DOUBLE_STRIKE",
+          "value": 2.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "SWORD": 1, "LIGHTNING": 1 },
+          "shortName": "Twin Volley",
+          "shortNamePt": "Rajada Gêmea",
+          "description": "Fires a Double Strike (×2) along diagonal lanes.",
+          "descriptionPt": "Dispara um Golpe Duplo (×2) pelas diagonais."
+        },
+        "s_vaelen_gale_venom": {
+          "effectType": "POISON_TARGET",
+          "value": 2.0,
+          "unlockStar": 3,
+          "requiredSymbols": { "LIGHTNING": 1, "VENOM": 1, "SWORD": 1 },
+          "shortName": "Gale-Venom Arrow",
+          "shortNamePt": "Flecha Veneno-Vendaval",
+          "description": "★3 Awakened (3 Runes): Inflicts +2 Venom stacks bypassing shields.",
+          "descriptionPt": "★3 Despertar (3 Runas): Aplica +2 acúmulos de Veneno ignorando escudos."
+        }
+      }
+    },
+    "c_thaelmora_kaelis": {
+      "name": "Kaelis",
+      "rarity": "RARE",
+      "region": "STORM_PEAKS",
+      "baseAttack": 315,
+      "maxHealth": 1040,
+      "defense": 92,
+      "speed": 82,
+      "critChance": 0.18,
+      "skills": {
+        "s_kaelis_toxin": {
+          "effectType": "POISON_TARGET",
+          "value": 1.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "VENOM": 1 },
+          "shortName": "Molt Spore",
+          "shortNamePt": "Esporo da Muda",
+          "description": "Applies +1 Venom stack that bypasses shields every round.",
+          "descriptionPt": "Aplica +1 acúmulo de Veneno que ignora escudos a cada rodada."
+        },
+        "s_kaelis_surge": {
+          "effectType": "SWAP_POSITIONS",
+          "value": 1.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1 },
+          "shortName": "Gale Shift",
+          "shortNamePt": "Desvio de Vendaval",
+          "description": "Deals +16% ATK impact damage and swaps the struck enemy into an adjacent slot to break its arrows.",
+          "descriptionPt": "Causa +16% de dano de impacto (ATQ) e troca o inimigo atingido com uma casa adjacente para quebrar suas setas."
+        }
+      }
+    },
+    "c_thaelmora_seraphis": {
+      "name": "Seraphis",
+      "rarity": "EPIC",
+      "region": "STORM_PEAKS",
+      "baseAttack": 375,
+      "maxHealth": 1220,
+      "defense": 104,
+      "speed": 94,
+      "critChance": 0.22,
+      "skills": {
+        "s_seraphis_pollen": {
+          "effectType": "POISON_TARGET",
+          "value": 2.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "VENOM": 2 },
+          "shortName": "Spore Drift",
+          "shortNamePt": "Deriva de Esporos",
+          "description": "Applies +2 Venom stacks to foes struck.",
+          "descriptionPt": "Aplica +2 acúmulos de Veneno aos inimigos atingidos."
+        },
+        "s_seraphis_crown_siphon": {
+          "effectType": "LIFESTEAL",
+          "value": 0.38,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_THAELMORA": 1, "VENOM": 1 },
+          "shortName": "Dawn Metamorphosis",
+          "shortNamePt": "Metamorfose da Aurora",
+          "description": "Th'aelmora Exclusive: Drains 38% of damage dealt as Lifesteal.",
+          "descriptionPt": "Exclusiva de Th'aelmora: Drena 38% do dano causado como Roubo de Vida."
+        },
+        "s_seraphis_plague_chrysalis": {
+          "effectType": "POISON_TARGET",
+          "value": 3.0,
+          "unlockStar": 4,
+          "requiredSymbols": { "VENOM": 3 },
+          "shortName": "Plague Chrysalis",
+          "shortNamePt": "Crisálida da Praga",
+          "description": "★4 Awakened (3× Venom): Inflicts +3 Venom stacks bypassing all shields.",
+          "descriptionPt": "★4 Despertar (3× Veneno): Aplica +3 acúmulos de Veneno ignorando escudos."
+        }
+      }
+    },
+    "c_thaelmora_morveth": {
+      "name": "Morveth",
+      "rarity": "LEGENDARY",
+      "region": "STORM_PEAKS",
+      "baseAttack": 445,
+      "maxHealth": 1440,
+      "defense": 122,
+      "speed": 98,
+      "critChance": 0.25,
+      "skills": {
+        "s_morveth_rush": {
+          "effectType": "DOUBLE_STRIKE",
+          "value": 2.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1, "SWORD": 1 },
+          "shortName": "Shifting Flurry",
+          "shortNamePt": "Rajada Mutante",
+          "description": "Strikes twice (Double Strike ×2) across diagonal lanes.",
+          "descriptionPt": "Golpeia duas vezes (Golpe Duplo ×2) pelas diagonais."
+        },
+        "s_morveth_crown_bloom": {
+          "effectType": "POISON_TARGET",
+          "value": 2.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_THAELMORA": 1, "VENOM": 1 },
+          "shortName": "Thousandfold Venom",
+          "shortNamePt": "Veneno das Mil Formas",
+          "description": "Th'aelmora Exclusive: Inflicts +2 Venom stacks bypassing all Shields.",
+          "descriptionPt": "Exclusiva de Th'aelmora: Aplica +2 acúmulos de Veneno ignorando todos os Escudos."
+        },
+        "s_morveth_storm_forms": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.62,
+          "unlockStar": 5,
+          "requiredSymbols": { "LIGHTNING": 1, "BLEED": 1, "SWORD": 1 },
+          "shortName": "Tempest of Forms",
+          "shortNamePt": "Tempestade das Formas",
+          "description": "★5 Awakened (3 Runes): Deals +62% lethal metamorphic damage.",
+          "descriptionPt": "★5 Despertar (3 Runas): Causa +62% de dano metamórfico letal."
+        }
+      }
+    },
+    "c_naevris_soren": {
+      "name": "Soren",
+      "rarity": "UNCOMMON",
+      "region": "GLACIAL_ABYSS",
+      "baseAttack": 0,
+      "maxHealth": 1060,
+      "defense": 94,
+      "speed": 66,
+      "critChance": 0.1,
+      "skills": {
+        "s_soren_hush": {
+          "effectType": "HEAL_ADJACENT",
+          "value": 0.18,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 1 },
+          "shortName": "Crystal Veil",
+          "shortNamePt": "Véu de Cristal",
+          "description": "Pure Support: Heals adjacent allies (← →) for 18% max HP.",
+          "descriptionPt": "Suporte Puro: Cura aliados adjacentes (← →) em 18% do HP máx."
+        }
+      }
+    },
+    "c_naevris_ilya": {
+      "name": "Ilya",
+      "rarity": "COMMON",
+      "region": "GLACIAL_ABYSS",
+      "baseAttack": 250,
+      "maxHealth": 950,
+      "defense": 98,
+      "speed": 70,
+      "critChance": 0.13,
+      "skills": {
+        "s_ilya_mirror": {
+          "effectType": "SWAP_POSITIONS",
+          "value": 1.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 1, "SWORD": 1 },
+          "shortName": "Mirror Swap",
+          "shortNamePt": "Troca do Espelho",
+          "description": "Deals +10% ATK impact damage and shifts the struck enemy into an adjacent lane, disrupting its aim.",
+          "descriptionPt": "Causa +10% de dano de impacto (ATQ) e desloca o inimigo atingido para uma coluna adjacente, quebrando sua mira."
+        },
+        "s_ilya_glacial_lock": {
+          "effectType": "FREEZE_TARGET",
+          "value": 1.0,
+          "unlockStar": 3,
+          "requiredSymbols": { "FREEZE": 2, "SHIELD": 1 },
+          "shortName": "Glacial Mirror Lock",
+          "shortNamePt": "Selo do Espelho Glacial",
+          "description": "★3 Awakened (3 Runes): Freezes the struck target for 1 turn (+15% Shatter).",
+          "descriptionPt": "★3 Despertar (3 Runas): Congela o alvo por 1 turno (+15% Estilhaço)."
+        }
+      }
+    },
+    "c_naevris_vespera": {
+      "name": "Vespera",
+      "rarity": "RARE",
+      "region": "GLACIAL_ABYSS",
+      "baseAttack": 305,
+      "maxHealth": 1120,
+      "defense": 110,
+      "speed": 74,
+      "critChance": 0.15,
+      "skills": {
+        "s_vespera_gap": {
+          "effectType": "FREEZE_TARGET",
+          "value": 1.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "FREEZE": 2 },
+          "shortName": "Hollow Freeze",
+          "shortNamePt": "Congelamento Oco",
+          "description": "Freezes the struck enemy for 1 turn across the frost rift (+15% Shatter).",
+          "descriptionPt": "Congela o inimigo atingido por 1 turno através da fenda glacial (+15% Estilhaço)."
+        },
+        "s_vespera_frost_ward": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.19,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 2 },
+          "shortName": "Prism Ward",
+          "shortNamePt": "Égide Prismática",
+          "description": "Shields the left ally (←) for +19% max HP.",
+          "descriptionPt": "Concede +19% do HP máx. em Escudo ao aliado à esquerda (←)."
+        }
+      }
+    },
+    "c_naevris_nocthal": {
+      "name": "Nocthal",
+      "rarity": "EPIC",
+      "region": "GLACIAL_ABYSS",
+      "baseAttack": 385,
+      "maxHealth": 1240,
+      "defense": 112,
+      "speed": 86,
+      "critChance": 0.2,
+      "skills": {
+        "s_nocthal_drain": {
+          "effectType": "BLEED_TARGET",
+          "value": 2.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "BLEED": 2 },
+          "shortName": "Frost Bleed",
+          "shortNamePt": "Sangramento Gélido",
+          "description": "Inflicts +2 Bleed stacks on struck enemies.",
+          "descriptionPt": "Aplica +2 acúmulos de Sangramento nos inimigos atingidos."
+        },
+        "s_nocthal_crown_unseen": {
+          "effectType": "PIERCE_DEFENSE",
+          "value": 0.48,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_NAEVRIS": 1, "FREEZE": 1 },
+          "shortName": "Unseen Frequency",
+          "shortNamePt": "Frequência Oculta",
+          "description": "Nae'vris Exclusive: Pierces 48% of Defense from peripheral shadow.",
+          "descriptionPt": "Exclusiva de Nae'vris: Perfura 48% da Defesa a partir da sombra periférica."
+        },
+        "s_nocthal_hollow_reap": {
+          "effectType": "LIFESTEAL",
+          "value": 0.48,
+          "unlockStar": 4,
+          "requiredSymbols": { "BLEED": 1, "SWORD": 1, "SHIELD": 1 },
+          "shortName": "Hollow-Moon Reap",
+          "shortNamePt": "Ceifa da Lua Oca",
+          "description": "★4 Awakened (3 Runes): Drains 48% of damage dealt as Lifesteal.",
+          "descriptionPt": "★4 Despertar (3 Runas): Drena 48% do dano causado como Roubo de Vida."
+        }
+      }
+    },
+    "c_naevris_selenevor": {
+      "name": "Selene'vor",
+      "rarity": "LEGENDARY",
+      "region": "GLACIAL_ABYSS",
+      "baseAttack": 435,
+      "maxHealth": 1520,
+      "defense": 148,
+      "speed": 78,
+      "critChance": 0.21,
+      "skills": {
+        "s_selenevor_hush": {
+          "effectType": "HEAL_ADJACENT",
+          "value": 0.22,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 2 },
+          "shortName": "Abyssal Hush",
+          "shortNamePt": "Silêncio Abissal",
+          "description": "Heals adjacent allies (← →) for 22% max HP.",
+          "descriptionPt": "Cura aliados adjacentes (← →) em 22% do HP máx."
+        },
+        "s_selenevor_crown_erase": {
+          "effectType": "FREEZE_TARGET",
+          "value": 1.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_NAEVRIS": 1, "FREEZE": 1 },
+          "shortName": "Erased Resonance",
+          "shortNamePt": "Ressonância Apagada",
+          "description": "Nae'vris Exclusive: Freezes struck foes for 1 turn (+15% Glacial Shatter).",
+          "descriptionPt": "Exclusiva de Nae'vris: Congela inimigos atingidos por 1 turno (+15% Estilhaço Glacial)."
+        },
+        "s_selenevor_absolute_silence": {
+          "effectType": "CLEANSE_HEAL_ADJACENT",
+          "value": 0.32,
+          "unlockStar": 5,
+          "requiredSymbols": { "FREEZE": 1, "SHIELD": 2 },
+          "shortName": "Choir of Absence",
+          "shortNamePt": "Coro da Ausência",
+          "description": "★5 Awakened (3 Runes): Purifies all debuffs and heals adjacent allies (← →) for 32% max HP.",
+          "descriptionPt": "★5 Despertar (3 Runas): Purifica todos os debuffs e cura aliados adjacentes (← →) em 32% do HP máx."
+        }
+      }
+    },
+    "c_aurenna_caelum": {
+      "name": "Caelum",
+      "rarity": "UNCOMMON",
+      "region": "ECLIPSE_CITADEL",
+      "baseAttack": 228,
+      "maxHealth": 790,
+      "defense": 66,
+      "speed": 84,
+      "critChance": 0.14,
+      "skills": {
+        "s_caelum_step": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.18,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1 },
+          "shortName": "Horizon Step",
+          "shortNamePt": "Passo do Horizonte",
+          "description": "Strikes across gaps for +18% bonus damage.",
+          "descriptionPt": "Ataca através de brechas causando +18% de dano bônus."
+        }
+      }
+    },
+    "c_aurenna_lyra": {
+      "name": "Lyra",
+      "rarity": "COMMON",
+      "region": "ECLIPSE_CITADEL",
+      "baseAttack": 258,
+      "maxHealth": 880,
+      "defense": 78,
+      "speed": 78,
+      "critChance": 0.16,
+      "skills": {
+        "s_lyra_spark": {
+          "effectType": "SWAP_POSITIONS",
+          "value": 1.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1 },
+          "shortName": "Starlight Shift",
+          "shortNamePt": "Desvio Estelar",
+          "description": "Deals +10% ATK impact damage and warps the struck enemy into an adjacent slot to disrupt enemy lanes.",
+          "descriptionPt": "Causa +10% de dano de impacto (ATQ) e teleporta o inimigo atingido para uma casa adjacente para desarmar suas linhas."
+        },
+        "s_lyra_tristar": {
+          "effectType": "DIRECT_BREACH_STRIKE",
+          "value": 0.45,
+          "unlockStar": 3,
+          "requiredSymbols": { "LIGHTNING": 1, "FLAME": 1, "SWORD": 1 },
+          "shortName": "Tri-Star Convergence",
+          "shortNamePt": "Convergência Tri-Estelar",
+          "description": "★3 Awakened (3 Runes): Deals +45% Direct Breach through open lanes.",
+          "descriptionPt": "★3 Despertar (3 Runas): Causa +45% de Brecha Direta em faixas livres."
+        }
+      }
+    },
+    "c_aurenna_zephyrus": {
+      "name": "Zephyrus",
+      "rarity": "RARE",
+      "region": "ECLIPSE_CITADEL",
+      "baseAttack": 332,
+      "maxHealth": 1020,
+      "defense": 88,
+      "speed": 92,
+      "critChance": 0.21,
+      "skills": {
+        "s_zephyrus_pierce": {
+          "effectType": "DOUBLE_STRIKE",
+          "value": 2.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "SWORD": 2 },
+          "shortName": "Rift Twin-Cut",
+          "shortNamePt": "Corte Duplo da Fenda",
+          "description": "Strikes twice (Double Strike ×2) across diagonal lanes.",
+          "descriptionPt": "Golpeia duas vezes (Golpe Duplo ×2) pelas diagonais."
+        },
+        "s_zephyrus_breach": {
+          "effectType": "DIRECT_BREACH_STRIKE",
+          "value": 0.28,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1 },
+          "shortName": "Gap Leap",
+          "shortNamePt": "Salto de Brecha",
+          "description": "Deals +28% direct breach damage through open lanes.",
+          "descriptionPt": "Causa +28% de dano direto de ruptura por linhas abertas."
+        }
+      }
+    },
+    "c_aurenna_astralis": {
+      "name": "Astralis",
+      "rarity": "EPIC",
+      "region": "ECLIPSE_CITADEL",
+      "baseAttack": 405,
+      "maxHealth": 1280,
+      "defense": 118,
+      "speed": 88,
+      "critChance": 0.22,
+      "skills": {
+        "s_astralis_lance": {
+          "effectType": "DOUBLE_STRIKE",
+          "value": 2.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "SWORD": 2 },
+          "shortName": "Starlight Lance",
+          "shortNamePt": "Lança Estelar",
+          "description": "Strikes twice (Double Strike ×2) straight ahead.",
+          "descriptionPt": "Golpeia duas vezes (Golpe Duplo ×2) à frente."
+        },
+        "s_astralis_crown_breach": {
+          "effectType": "DIRECT_BREACH_STRIKE",
+          "value": 0.42,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_AURENNA": 1, "SWORD": 1 },
+          "shortName": "Horizon Breach",
+          "shortNamePt": "Ruptura do Horizonte",
+          "description": "Auren'nna Exclusive: Strikes through open lanes for +42% Direct Breach.",
+          "descriptionPt": "Exclusiva de Auren'nna: Atravessa linhas abertas com +42% de Ruptura Direta."
+        },
+        "s_astralis_starfall_spear": {
+          "effectType": "PIERCE_DEFENSE",
+          "value": 0.58,
+          "unlockStar": 4,
+          "requiredSymbols": { "LIGHTNING": 1, "SWORD": 2 },
+          "shortName": "Starfall Spear",
+          "shortNamePt": "Lança Estelar",
+          "description": "★4 Awakened (3 Runes): Pierces 58% of enemy Defense.",
+          "descriptionPt": "★4 Despertar (3 Runas): Perfura 58% da Defesa inimiga."
+        }
+      }
+    },
+    "c_aurenna_aurelion": {
+      "name": "Aurelion'ae",
+      "rarity": "LEGENDARY",
+      "region": "ECLIPSE_CITADEL",
+      "baseAttack": 460,
+      "maxHealth": 1480,
+      "defense": 132,
+      "speed": 90,
+      "critChance": 0.25,
+      "skills": {
+        "s_aurelion_align": {
+          "effectType": "BUFF_ADJACENT_ATK",
+          "value": 0.13,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1, "FLAME": 1 },
+          "shortName": "Astral Alignment",
+          "shortNamePt": "Alinhamento Astral",
+          "description": "Grants +13% ATK to adjacent allies (← →).",
+          "descriptionPt": "Concede +13% ATK aos aliados adjacentes (← →)."
+        },
+        "s_aurelion_crown_path": {
+          "effectType": "DIRECT_BREACH_STRIKE",
+          "value": 0.48,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_AURENNA": 1, "LIGHTNING": 1 },
+          "shortName": "Celestial Rift",
+          "shortNamePt": "Fenda Celestial",
+          "description": "Auren'nna Exclusive: Unleashes +48% Direct Breach across the battlefield.",
+          "descriptionPt": "Exclusiva de Auren'nna: Desencadeia +48% de Ruptura Direta no tabuleiro."
+        },
+        "s_aurelion_firmament_collapse": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.65,
+          "unlockStar": 5,
+          "requiredSymbols": { "LIGHTNING": 1, "FLAME": 1, "VENOM": 1 },
+          "shortName": "Firmament Collapse",
+          "shortNamePt": "Colapso do Firmamento",
+          "description": "★5 Awakened (3 Runes): Deals +65% cosmic strike damage across lanes.",
+          "descriptionPt": "★5 Despertar (3 Runas): Causa +65% de dano cósmico nas faixas."
+        }
+      }
+    },
+    "c_collector_echo": {
+      "name": "The Echo Before",
+      "rarity": "COLLECTOR",
+      "region": "RUNIC_GROVE",
+      "baseAttack": 505,
+      "maxHealth": 1780,
+      "defense": 166,
+      "speed": 86,
+      "critChance": 0.26,
+      "skills": {
+        "s_echo_shatter": {
+          "effectType": "CLEANSE_HEAL_ADJACENT",
+          "value": 0.28,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 2 },
+          "shortName": "Rupture Memory",
+          "shortNamePt": "Memória da Ruptura",
+          "description": "Purifies all debuffs and heals adjacent allies (← →) for 28% max HP.",
+          "descriptionPt": "Purifica todos os debuffs e cura aliados adjacentes (← →) em 28% do HP máx."
+        },
+        "s_echo_crown_supreme": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.56,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_CARTHEEN": 1, "SWORD": 1 },
+          "shortName": "Before the Pact",
+          "shortNamePt": "Antes do Pacto",
+          "description": "Ca'rtheen Supreme Exclusive: Deals +56% primordial strike damage across all lanes.",
+          "descriptionPt": "Exclusiva Suprema de Ca'rtheen: Causa +56% de dano primordial em todas as linhas."
+        },
+        "s_echo_memory_unbound": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.32,
+          "unlockStar": 3,
+          "requiredSymbols": { "SHIELD": 3 },
+          "shortName": "Memory Unbound",
+          "shortNamePt": "Memória Desatada",
+          "description": "★3 Awakened (3× Shield): Grants +32% max HP Shield to adjacent allies (← →).",
+          "descriptionPt": "★3 Despertar (3× Escudo): Concede +32% do HP máx. em Escudo a aliados adjacentes (← →)."
+        },
+        "s_echo_eternal_root": {
+          "effectType": "CLEANSE_BUFF_ADJACENT_ATK",
+          "value": 0.2,
+          "unlockStar": 5,
+          "requiredSymbols": { "CROWN_CARTHEEN": 1, "SHIELD": 1, "SWORD": 1, "LIGHTNING": 1 },
+          "shortName": "Crownless Awakening",
+          "shortNamePt": "Despertar Sem Coroa",
+          "description": "★5 Primordial Apex (4 Runes): Purifies all debuffs and grants +20% ATK to adjacent allies (← →).",
+          "descriptionPt": "★5 Ápice Primordial (4 Runas): Purifica debuffs e concede +20% ATK aos aliados adjacentes (← →)."
+        }
+      }
+    },
+    "c_collector_star": {
+      "name": "Star Off the Chart",
+      "rarity": "COLLECTOR",
+      "region": "ECLIPSE_CITADEL",
+      "baseAttack": 530,
+      "maxHealth": 1680,
+      "defense": 152,
+      "speed": 96,
+      "critChance": 0.3,
+      "skills": {
+        "s_star_tear": {
+          "effectType": "PIERCE_DEFENSE",
+          "value": 0.48,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1, "SWORD": 1 },
+          "shortName": "Impossible Sky",
+          "shortNamePt": "Céu Impossível",
+          "description": "Ignores 48% of enemy Defense with starlight rays.",
+          "descriptionPt": "Ignora 48% da Defesa inimiga com raios estelares."
+        },
+        "s_star_crown_supreme": {
+          "effectType": "DIRECT_BREACH_STRIKE",
+          "value": 0.62,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_AURENNA": 1, "FLAME": 1 },
+          "shortName": "Uncharted Collapse",
+          "shortNamePt": "Colapso Inexplorado",
+          "description": "Auren'nna Supreme Exclusive: Unleashes +62% Direct Cosmic Breach.",
+          "descriptionPt": "Exclusiva Suprema de Auren'nna: Desencadeia +62% de Ruptura Cósmica Direta."
+        },
+        "s_star_zenith_flare": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.65,
+          "unlockStar": 3,
+          "requiredSymbols": { "LIGHTNING": 1, "FLAME": 1, "SWORD": 1 },
+          "shortName": "Zenith Flare",
+          "shortNamePt": "Clarão do Zênite",
+          "description": "★3 Awakened (3 Runes): Deals +65% astral impact damage.",
+          "descriptionPt": "★3 Despertar (3 Runas): Causa +65% de dano astral bônus."
+        },
+        "s_star_nova_beyond": {
+          "effectType": "DOUBLE_STRIKE",
+          "value": 2.0,
+          "unlockStar": 5,
+          "requiredSymbols": { "CROWN_AURENNA": 1, "LIGHTNING": 1, "FLAME": 1, "SWORD": 1 },
+          "shortName": "Nova Beyond Maps",
+          "shortNamePt": "Nova Além dos Mapas",
+          "description": "★5 Primordial Apex (4 Runes): Strikes twice (Double Strike ×2) across all lanes.",
+          "descriptionPt": "★5 Ápice Primordial (4 Runas): Ataca duas vezes (Golpe Duplo ×2) em todas as faixas."
+        }
+      }
+    },
+    "c_cartheen_alden": {
+      "name": "Alden",
+      "rarity": "UNCOMMON",
+      "region": "RUNIC_GROVE",
+      "baseAttack": 215,
+      "maxHealth": 870,
+      "defense": 90,
+      "speed": 62,
+      "critChance": 0.09,
+      "skills": {
+        "s_alden_light": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.13,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 1 },
+          "shortName": "Lantern Ward",
+          "shortNamePt": "Guarda da Lanterna",
+          "description": "Grants +13% max HP Shield to the left ally (←).",
+          "descriptionPt": "Concede +13% do HP máx. em Escudo ao aliado à esquerda (←)."
+        }
+      }
+    },
+    "c_cartheen_mira": {
+      "name": "Mira",
+      "rarity": "UNCOMMON",
+      "region": "RUNIC_GROVE",
+      "baseAttack": 0,
+      "maxHealth": 1054,
+      "defense": 92,
+      "speed": 65,
+      "critChance": 0.1,
+      "skills": {
+        "s_mira_dew": {
+          "effectType": "HEAL_ADJACENT",
+          "value": 0.16,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 1 },
+          "shortName": "Memory Dew",
+          "shortNamePt": "Orvalho da Memória",
+          "description": "Pure Support: Heals adjacent allies (← →) for 16% max HP.",
+          "descriptionPt": "Suporte Puro: Cura aliados adjacentes (← →) em 16% do HP máx."
+        }
+      }
+    },
+    "c_cartheen_fenn": {
+      "name": "Fenn",
+      "rarity": "UNCOMMON",
+      "region": "RUNIC_GROVE",
+      "baseAttack": 234,
+      "maxHealth": 830,
+      "defense": 80,
+      "speed": 72,
+      "critChance": 0.11,
+      "skills": {
+        "s_fenn_thorn": {
+          "effectType": "BLEED_TARGET",
+          "value": 1.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "BLEED": 1 },
+          "shortName": "Thorn Bleed",
+          "shortNamePt": "Espinho Sangrento",
+          "description": "Inflicts +1 Bleed stack tearing through enemy HP.",
+          "descriptionPt": "Aplica +1 acúmulo de Sangramento que rasga o HP inimigo."
+        }
+      }
+    },
+    "c_cartheen_rowan": {
+      "name": "Rowan",
+      "rarity": "COMMON",
+      "region": "RUNIC_GROVE",
+      "baseAttack": 248,
+      "maxHealth": 995,
+      "defense": 108,
+      "speed": 60,
+      "critChance": 0.1,
+      "skills": {
+        "s_rowan_wall": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.16,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 1, "SWORD": 1 },
+          "shortName": "Oak Rampart",
+          "shortNamePt": "Muralha de Carvalho",
+          "description": "Grants +16% max HP Shield to adjacent allies (← →).",
+          "descriptionPt": "Concede +16% do HP máx. em Escudo aos aliados adjacentes (← →)."
+        }
+      }
+    },
+    "c_cartheen_elara": {
+      "name": "Brog",
+      "rarity": "COMMON",
+      "region": "RUNIC_GROVE",
+      "baseAttack": 240,
+      "maxHealth": 960,
+      "defense": 96,
+      "speed": 66,
+      "critChance": 0.12,
+      "skills": {
+        "s_elara_mend": {
+          "effectType": "HEAL_ADJACENT",
+          "value": 0.15,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 2 },
+          "shortName": "Bog-Dew Balm",
+          "shortNamePt": "Bálsamo do Pântano",
+          "description": "Heals the right ally (→) for 15% max HP.",
+          "descriptionPt": "Cura o aliado à direita (→) em 15% do HP máx."
+        }
+      }
+    },
+    "c_cartheen_cervus": {
+      "name": "Ursken",
+      "rarity": "COMMON",
+      "region": "RUNIC_GROVE",
+      "baseAttack": 274,
+      "maxHealth": 950,
+      "defense": 94,
+      "speed": 74,
+      "critChance": 0.14,
+      "skills": {
+        "s_cervus_charge": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.44,
+          "unlockStar": 1,
+          "requiredSymbols": { "SWORD": 3 },
+          "shortName": "Ironbark Stampede",
+          "shortNamePt": "Investida Ferro-Casca",
+          "description": "3× Sword: Unleashes +44% heavy boar-charge impact damage.",
+          "descriptionPt": "3× Espada: Desfere +44% de dano pesado de investida."
+        }
+      }
+    },
+    "c_cartheen_cedric": {
+      "name": "Cedric",
+      "rarity": "COMMON",
+      "region": "RUNIC_GROVE",
+      "baseAttack": 252,
+      "maxHealth": 975,
+      "defense": 100,
+      "speed": 63,
+      "critChance": 0.11,
+      "skills": {
+        "s_cedric_sap": {
+          "effectType": "BUFF_ADJACENT_ATK",
+          "value": 0.11,
+          "unlockStar": 1,
+          "requiredSymbols": { "SWORD": 1, "SHIELD": 1 },
+          "shortName": "Amber Draught",
+          "shortNamePt": "Elixir de Âmbar",
+          "description": "Empowers left ally (←) with +11% ATK.",
+          "descriptionPt": "Fortalece o aliado à esquerda (←) com +11% ATQ."
+        }
+      }
+    },
+    "c_cartheen_thalia": {
+      "name": "Thalia",
+      "rarity": "RARE",
+      "region": "RUNIC_GROVE",
+      "baseAttack": 326,
+      "maxHealth": 1135,
+      "defense": 110,
+      "speed": 74,
+      "critChance": 0.16,
+      "skills": {
+        "s_thalia_venom": {
+          "effectType": "POISON_TARGET",
+          "value": 2.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "VENOM": 2 },
+          "shortName": "Amber Fang",
+          "shortNamePt": "Presa de Âmbar",
+          "description": "Inflicts +2 Venom stacks bypassing enemy Shields.",
+          "descriptionPt": "Aplica +2 acúmulos de Veneno ignorando Escudos inimigos."
+        },
+        "s_thalia_weaken": {
+          "effectType": "WEAKEN_TARGET",
+          "value": 0.16,
+          "unlockStar": 1,
+          "requiredSymbols": { "VENOM": 1, "SHIELD": 1 },
+          "shortName": "Binding Silk",
+          "shortNamePt": "Teia Paralisante",
+          "description": "Entangles targets, reducing enemy ATK by -16%.",
+          "descriptionPt": "Enreda os alvos, reduzindo o ATK inimigo em -16%."
+        }
+      }
+    },
+    "c_cartheen_kellen": {
+      "name": "Kellen",
+      "rarity": "RARE",
+      "region": "RUNIC_GROVE",
+      "baseAttack": 336,
+      "maxHealth": 1165,
+      "defense": 122,
+      "speed": 65,
+      "critChance": 0.15,
+      "skills": {
+        "s_kellen_pierce": {
+          "effectType": "PIERCE_DEFENSE",
+          "value": 0.35,
+          "unlockStar": 1,
+          "requiredSymbols": { "SWORD": 2 },
+          "shortName": "Heartwood Thrust",
+          "shortNamePt": "Estocada do Cerne",
+          "description": "Pierces 35% of enemy Defense.",
+          "descriptionPt": "Perfura 35% da Defesa inimiga."
+        },
+        "s_kellen_guard": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.19,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 2 },
+          "shortName": "Bark Phalanx",
+          "shortNamePt": "Falange de Casca",
+          "description": "Grants +19% max HP Shield to right ally (→).",
+          "descriptionPt": "Concede +19% do HP máx. em Escudo ao aliado à direita (→)."
+        }
+      }
+    },
+    "c_cartheen_verdan": {
+      "name": "Mycelion",
+      "rarity": "RARE",
+      "region": "RUNIC_GROVE",
+      "baseAttack": 342,
+      "maxHealth": 1125,
+      "defense": 110,
+      "speed": 78,
+      "critChance": 0.17,
+      "skills": {
+        "s_verdan_gore": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.26,
+          "unlockStar": 1,
+          "requiredSymbols": { "SWORD": 2 },
+          "shortName": "Mycelial Surge",
+          "shortNamePt": "Surto Micelial",
+          "description": "Deals +26% bonus strike damage.",
+          "descriptionPt": "Causa +26% de dano bônus no ataque."
+        },
+        "s_verdan_rally": {
+          "effectType": "BUFF_ADJACENT_ATK",
+          "value": 0.12,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1, "SHIELD": 1 },
+          "shortName": "Spore Chorus",
+          "shortNamePt": "Coro de Esporos",
+          "description": "Grants +12% ATK to left ally (←).",
+          "descriptionPt": "Concede +12% ATQ ao aliado à esquerda (←)."
+        }
+      }
+    },
+    "c_cartheen_elyndor": {
+      "name": "Elyndor",
+      "rarity": "EPIC",
+      "region": "RUNIC_GROVE",
+      "baseAttack": 394,
+      "maxHealth": 1360,
+      "defense": 136,
+      "speed": 70,
+      "critChance": 0.17,
+      "skills": {
+        "s_elyndor_cleave": {
+          "effectType": "PIERCE_DEFENSE",
+          "value": 0.38,
+          "unlockStar": 1,
+          "requiredSymbols": { "SWORD": 2 },
+          "shortName": "Elder Halberd",
+          "shortNamePt": "Alabarda Ancestral",
+          "description": "Sweeps his elder halberd, piercing 38% of enemy Defense.",
+          "descriptionPt": "Varre com sua alabarda ancestral, perfurando 38% da Defesa inimiga."
+        },
+        "s_elyndor_crown": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.25,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_CARTHEEN": 1, "SHIELD": 1 },
+          "shortName": "Ring-Seal Ward",
+          "shortNamePt": "Feitiço do Selo Rúnico",
+          "description": "Ca'rtheen Exclusive: Invokes the unwritten ring-seal spell, granting +25% max HP Shield to adjacent allies (← →).",
+          "descriptionPt": "Exclusiva de Ca'rtheen: Invoca o feitiço do selo rúnico, concedendo +25% do HP máx. em Escudo aos aliados adjacentes (← →)."
+        },
+        "s_elyndor_halberd_awakened": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.56,
+          "unlockStar": 4,
+          "requiredSymbols": { "SWORD": 2, "SHIELD": 1 },
+          "shortName": "Unwritten Halberd Cleave",
+          "shortNamePt": "Corte da Alabarda Oculta",
+          "description": "★4 Awakened (3 Runes): Unleashes a crushing halberd sweep for +56% bonus damage.",
+          "descriptionPt": "★4 Despertar (3 Runas): Desfere um corte devastador de alabarda causando +56% de dano bônus."
+        }
+      }
+    },
+    "c_cartheen_aethel": {
+      "name": "Aethel",
+      "rarity": "EPIC",
+      "region": "RUNIC_GROVE",
+      "baseAttack": 0,
+      "maxHealth": 1649,
+      "defense": 143,
+      "speed": 74,
+      "critChance": 0.16,
+      "skills": {
+        "s_aethel_balm": {
+          "effectType": "HEAL_ADJACENT",
+          "value": 0.22,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 1 },
+          "shortName": "Living Ink",
+          "shortNamePt": "Tinta Viva",
+          "description": "Pure Support: Heals adjacent allies (← →) for 22% max HP.",
+          "descriptionPt": "Suporte Puro: Cura aliados adjacentes (← →) em 22% do HP máx."
+        },
+        "s_aethel_crown": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.24,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_CARTHEEN": 1, "SHIELD": 1 },
+          "shortName": "Altar Seal",
+          "shortNamePt": "Selo do Altar",
+          "description": "Ca'rtheen Exclusive (2 Runes): Grants +24% max HP Shield to adjacent allies (← →).",
+          "descriptionPt": "Exclusiva de Ca'rtheen (2 Runas): Concede +24% do HP máx. em Escudo aos aliados adjacentes (← →)."
+        },
+        "s_aethel_pact_root": {
+          "effectType": "ROOT_TARGET",
+          "value": 1.0,
+          "unlockStar": 4,
+          "requiredSymbols": { "CROWN_CARTHEEN": 1, "SHIELD": 1, "LIGHTNING": 1 },
+          "shortName": "Pact Root-Bind",
+          "shortNamePt": "Prisão de Raízes do Pacto",
+          "description": "★4 Awakened (3 Runes): Roots the opposing enemy for 1 turn — locks position & silences all skills.",
+          "descriptionPt": "★4 Despertar (3 Runas): Enraíza o inimigo oposto por 1 turno — trava posição e silencia habilidades."
+        }
+      }
+    },
+    "c_cartheen_sylvanox": {
+      "name": "Sylvanox",
+      "rarity": "EPIC",
+      "region": "RUNIC_GROVE",
+      "baseAttack": 406,
+      "maxHealth": 1310,
+      "defense": 124,
+      "speed": 82,
+      "critChance": 0.19,
+      "skills": {
+        "s_sylvanox_drain": {
+          "effectType": "LIFESTEAL",
+          "value": 0.3,
+          "unlockStar": 1,
+          "requiredSymbols": { "SWORD": 1, "SHIELD": 1 },
+          "shortName": "Sap Siphon",
+          "shortNamePt": "Sifão de Seiva",
+          "description": "Drains 30% of damage dealt as Lifesteal.",
+          "descriptionPt": "Drena 30% do dano causado como Roubo de Vida."
+        },
+        "s_sylvanox_crown": {
+          "effectType": "SWAP_POSITIONS",
+          "value": 1.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_CARTHEEN": 1, "LIGHTNING": 1 },
+          "shortName": "Ancestral Charge",
+          "shortNamePt": "Investida Ancestral",
+          "description": "Ca'rtheen Exclusive: Rams with +24% ATK impact damage and swaps the struck foe out of position.",
+          "descriptionPt": "Exclusiva de Ca'rtheen: Avança causando +24% de dano de impacto (ATQ) e troca o inimigo atingido de posição."
+        },
+        "s_sylvanox_twin_flame": {
+          "effectType": "PIERCE_AND_BURN",
+          "value": 0.48,
+          "unlockStar": 4,
+          "requiredSymbols": { "SWORD": 1, "FLAME": 1, "LIGHTNING": 1 },
+          "shortName": "Echo-Antler Blaze",
+          "shortNamePt": "Chamas da Galhada",
+          "description": "★4 Awakened (3 Runes): Pierces 48% Defense and scorches struck foes with ancestral Burn (2 turns).",
+          "descriptionPt": "★4 Despertar (3 Runas): Perfura 48% da Defesa e incendeia inimigos atingidos com Queimadura ancestral (2 turnos)."
+        }
+      }
+    },
+    "c_cartheen_myrra": {
+      "name": "Myrra",
+      "rarity": "LEGENDARY",
+      "region": "RUNIC_GROVE",
+      "baseAttack": 446,
+      "maxHealth": 1580,
+      "defense": 152,
+      "speed": 76,
+      "critChance": 0.2,
+      "skills": {
+        "s_myrra_bloom": {
+          "effectType": "HEAL_ADJACENT",
+          "value": 0.28,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 2 },
+          "shortName": "Canopy Renewal",
+          "shortNamePt": "Renovação da Copa",
+          "description": "Heals adjacent allies (← →) for 28% max HP.",
+          "descriptionPt": "Cura aliados adjacentes (← →) em 28% do HP máx."
+        },
+        "s_myrra_crown": {
+          "effectType": "CLEANSE_BUFF_ADJACENT_ATK",
+          "value": 0.14,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_CARTHEEN": 1, "SHIELD": 1 },
+          "shortName": "Unbroken Memory",
+          "shortNamePt": "Memória Inquebrável",
+          "description": "Ca'rtheen Exclusive: Purifies all debuffs and empowers adjacent allies (← →) with +14% ATK.",
+          "descriptionPt": "Exclusiva de Ca'rtheen: Purifica todos os debuffs e concede +14% ATK aos aliados adjacentes (← →)."
+        },
+        "s_myrra_ancestral_choir": {
+          "effectType": "CLEANSE_HEAL_ADJACENT",
+          "value": 0.34,
+          "unlockStar": 5,
+          "requiredSymbols": { "SHIELD": 2, "LIGHTNING": 1 },
+          "shortName": "Ancestral Canopy Choir",
+          "shortNamePt": "Coro da Copa Ancestral",
+          "description": "★5 Awakened (3 Runes): Purifies all debuffs and restores 34% max HP to adjacent allies (← →).",
+          "descriptionPt": "★5 Despertar (3 Runas): Purifica todos os debuffs e restaura 34% do HP máx. dos aliados adjacentes (← →)."
+        }
+      }
+    },
+    "c_cartheen_valdris": {
+      "name": "Valdris",
+      "rarity": "LEGENDARY",
+      "region": "RUNIC_GROVE",
+      "baseAttack": 468,
+      "maxHealth": 1600,
+      "defense": 156,
+      "speed": 66,
+      "critChance": 0.21,
+      "skills": {
+        "s_valdris_strike": {
+          "effectType": "PIERCE_DEFENSE",
+          "value": 0.36,
+          "unlockStar": 1,
+          "requiredSymbols": { "SWORD": 2 },
+          "shortName": "Root Shatter",
+          "shortNamePt": "Ruptura das Raízes",
+          "description": "Ignores 36% of enemy Defense.",
+          "descriptionPt": "Ignora 36% da Defesa inimiga."
+        },
+        "s_valdris_crown": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.42,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_CARTHEEN": 1, "SWORD": 1 },
+          "shortName": "Core Preservation",
+          "shortNamePt": "Preservação do Núcleo",
+          "description": "Ca'rtheen Exclusive: Deals +42% bonus damage.",
+          "descriptionPt": "Exclusiva de Ca'rtheen: Causa +42% de dano bônus."
+        },
+        "s_valdris_moss_bastion": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.28,
+          "unlockStar": 5,
+          "requiredSymbols": { "SHIELD": 2, "SWORD": 1 },
+          "shortName": "Primordial Moss Bastion",
+          "shortNamePt": "Bastião de Musgo Primordial",
+          "description": "★5 Awakened (3 Runes): Grants +28% max HP Shield to adjacent allies (← →).",
+          "descriptionPt": "★5 Despertar (3 Runas): Concede +28% do HP máx. em Escudo aos aliados adjacentes (← →)."
+        }
+      }
+    },
+    "c_kaelor_bren": {
+      "name": "Bren",
+      "rarity": "UNCOMMON",
+      "region": "VOLCANIC_FORGE",
+      "baseAttack": 234,
+      "maxHealth": 800,
+      "defense": 72,
+      "speed": 72,
+      "critChance": 0.12,
+      "skills": {
+        "s_bren_cinder": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.17,
+          "unlockStar": 1,
+          "requiredSymbols": { "FLAME": 1 },
+          "shortName": "Cinder Toss",
+          "shortNamePt": "Lançamento de Brasas",
+          "description": "Deals +17% fiery strike damage.",
+          "descriptionPt": "Causa +17% de dano flamejante no golpe."
+        }
+      }
+    },
+    "c_kaelor_torin": {
+      "name": "Kalyra",
+      "rarity": "UNCOMMON",
+      "region": "VOLCANIC_FORGE",
+      "baseAttack": 220,
+      "maxHealth": 840,
+      "defense": 86,
+      "speed": 62,
+      "critChance": 0.1,
+      "skills": {
+        "s_torin_plate": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.13,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 1 },
+          "shortName": "Tempered Rim",
+          "shortNamePt": "Borda Temperada",
+          "description": "Grants +13% max HP Shield to left ally (←).",
+          "descriptionPt": "Concede +13% do HP máx. em Escudo ao aliado à esquerda (←)."
+        }
+      }
+    },
+    "c_kaelor_cinderling": {
+      "name": "Ignisscar",
+      "rarity": "UNCOMMON",
+      "region": "VOLCANIC_FORGE",
+      "baseAttack": 238,
+      "maxHealth": 780,
+      "defense": 68,
+      "speed": 76,
+      "critChance": 0.13,
+      "skills": {
+        "s_ashmaw_scorch": {
+          "effectType": "BURN_TARGET",
+          "value": 0.08,
+          "unlockStar": 1,
+          "requiredSymbols": { "FLAME": 1 },
+          "shortName": "Cinder Shell",
+          "shortNamePt": "Carapaça de Brasa",
+          "description": "Inflicts Burn for 2 turns.",
+          "descriptionPt": "Aplica Queimadura por 2 turnos."
+        }
+      }
+    },
+    "c_kaelor_brokk": {
+      "name": "Vorrak",
+      "rarity": "COMMON",
+      "region": "VOLCANIC_FORGE",
+      "baseAttack": 270,
+      "maxHealth": 895,
+      "defense": 98,
+      "speed": 63,
+      "critChance": 0.14,
+      "skills": {
+        "s_brokk_blow": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.22,
+          "unlockStar": 1,
+          "requiredSymbols": { "SWORD": 1, "FLAME": 1 },
+          "shortName": "Cinder Chain",
+          "shortNamePt": "Corrente de Brasas",
+          "description": "Deals +22% heavy flame-chain damage.",
+          "descriptionPt": "Causa +22% de dano pesado com correntes incandescentes."
+        }
+      }
+    },
+    "c_kaelor_ferrum": {
+      "name": "Tarnok",
+      "rarity": "COMMON",
+      "region": "VOLCANIC_FORGE",
+      "baseAttack": 255,
+      "maxHealth": 990,
+      "defense": 112,
+      "speed": 54,
+      "critChance": 0.1,
+      "skills": {
+        "s_ferrum_shield": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.16,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 2 },
+          "shortName": "Anvil Carapace",
+          "shortNamePt": "Carapaça da Bigorna",
+          "description": "Grants +16% max HP Shield to adjacent allies (← →).",
+          "descriptionPt": "Concede +16% do HP máx. em Escudo aos aliados adjacentes (← →)."
+        }
+      }
+    },
+    "c_kaelor_pyraxis": {
+      "name": "Scorchmaw",
+      "rarity": "COMMON",
+      "region": "VOLCANIC_FORGE",
+      "baseAttack": 274,
+      "maxHealth": 855,
+      "defense": 86,
+      "speed": 76,
+      "critChance": 0.16,
+      "skills": {
+        "s_pyraxis_breath": {
+          "effectType": "BURN_TARGET",
+          "value": 0.1,
+          "unlockStar": 1,
+          "requiredSymbols": { "FLAME": 2 },
+          "shortName": "Molten Bite",
+          "shortNamePt": "Mordida Fundida",
+          "description": "Inflicts Burn for 2 turns.",
+          "descriptionPt": "Aplica Queimadura por 2 turnos."
+        }
+      }
+    },
+    "c_kaelor_garrik": {
+      "name": "Korrath",
+      "rarity": "COMMON",
+      "region": "VOLCANIC_FORGE",
+      "baseAttack": 260,
+      "maxHealth": 965,
+      "defense": 102,
+      "speed": 60,
+      "critChance": 0.12,
+      "skills": {
+        "s_garrik_brace": {
+          "effectType": "BUFF_ADJACENT_ATK",
+          "value": 0.2,
+          "unlockStar": 1,
+          "requiredSymbols": { "FLAME": 1, "SHIELD": 1, "SWORD": 1 },
+          "shortName": "Tri-Gear Overcharge",
+          "shortNamePt": "Sobrecarga Tripla",
+          "description": "3 Runes (Flame + Shield + Sword): Boosts right ally (→) ATK by +20%.",
+          "descriptionPt": "3 Runas (Chama + Escudo + Espada): Fortalece o aliado à direita (→) em +20% ATQ."
+        }
+      }
+    },
+    "c_kaelor_orrin": {
+      "name": "Seraiah",
+      "rarity": "RARE",
+      "region": "VOLCANIC_FORGE",
+      "baseAttack": 336,
+      "maxHealth": 1040,
+      "defense": 112,
+      "speed": 67,
+      "critChance": 0.17,
+      "skills": {
+        "s_orrin_sunder": {
+          "effectType": "PIERCE_DEFENSE",
+          "value": 0.35,
+          "unlockStar": 1,
+          "requiredSymbols": { "SWORD": 2 },
+          "shortName": "Crucible Thread",
+          "shortNamePt": "Fio do Cadinho",
+          "description": "Pierces 35% of enemy Defense.",
+          "descriptionPt": "Perfura 35% da Defesa inimiga."
+        },
+        "s_orrin_heat": {
+          "effectType": "BUFF_ADJACENT_ATK",
+          "value": 0.14,
+          "unlockStar": 1,
+          "requiredSymbols": { "FLAME": 2 },
+          "shortName": "Molten Gold Aura",
+          "shortNamePt": "Aura de Ouro Fundido",
+          "description": "Boosts right ally (→) ATK by +14%.",
+          "descriptionPt": "Fortalece o aliado à direita (→) em +14% ATQ."
+        }
+      }
+    },
+    "c_kaelor_bastion": {
+      "name": "Kraktor",
+      "rarity": "RARE",
+      "region": "VOLCANIC_FORGE",
+      "baseAttack": 318,
+      "maxHealth": 1175,
+      "defense": 130,
+      "speed": 52,
+      "critChance": 0.12,
+      "skills": {
+        "s_bastion_aegis": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.18,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 2 },
+          "shortName": "Brazen Bulwark",
+          "shortNamePt": "Baluarte de Bronze",
+          "description": "Grants +18% max HP Shield to adjacent allies (← →).",
+          "descriptionPt": "Concede +18% do HP máx. em Escudo aos aliados adjacentes (← →)."
+        },
+        "s_bastion_scorch": {
+          "effectType": "BURN_TARGET",
+          "value": 0.1,
+          "unlockStar": 1,
+          "requiredSymbols": { "FLAME": 2 },
+          "shortName": "Crucible Gore",
+          "shortNamePt": "Investida do Cadinho",
+          "description": "Inflicts Burn for 2 turns.",
+          "descriptionPt": "Aplica Queimadura por 2 turnos."
+        }
+      }
+    },
+    "c_kaelor_ignivar": {
+      "name": "Sinderclaw",
+      "rarity": "RARE",
+      "region": "VOLCANIC_FORGE",
+      "baseAttack": 342,
+      "maxHealth": 1015,
+      "defense": 104,
+      "speed": 78,
+      "critChance": 0.19,
+      "skills": {
+        "s_ignivar_flare": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.28,
+          "unlockStar": 1,
+          "requiredSymbols": { "FLAME": 2 },
+          "shortName": "Magma Sting",
+          "shortNamePt": "Ferrão de Magma",
+          "description": "Deals +28% bonus flame damage.",
+          "descriptionPt": "Causa +28% de dano flamejante bônus."
+        },
+        "s_ignivar_breach": {
+          "effectType": "DIRECT_BREACH_STRIKE",
+          "value": 0.26,
+          "unlockStar": 1,
+          "requiredSymbols": { "SWORD": 1, "FLAME": 1 },
+          "shortName": "Obsidian Lunge",
+          "shortNamePt": "Bote de Obsidiana",
+          "description": "Deals +26% Direct Breach through open lanes.",
+          "descriptionPt": "Causa +26% de Brecha Direta em linhas abertas."
+        }
+      }
+    },
+    "c_kaelor_drakkor": {
+      "name": "Drakkor",
+      "rarity": "EPIC",
+      "region": "VOLCANIC_FORGE",
+      "baseAttack": 408,
+      "maxHealth": 1225,
+      "defense": 126,
+      "speed": 80,
+      "critChance": 0.21,
+      "skills": {
+        "s_drakkor_burn": {
+          "effectType": "BURN_TARGET",
+          "value": 0.12,
+          "unlockStar": 1,
+          "requiredSymbols": { "FLAME": 2 },
+          "shortName": "Inferno Torrent",
+          "shortNamePt": "Torrente Infernal",
+          "description": "Scorches targeted enemies with Burn.",
+          "descriptionPt": "Incendeia inimigos atingidos com Queimadura."
+        },
+        "s_drakkor_crown": {
+          "effectType": "PIERCE_AND_BURN",
+          "value": 0.42,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_KAELOR": 1, "FLAME": 1 },
+          "shortName": "Molten Ruin",
+          "shortNamePt": "Ruína Fundida",
+          "description": "Kael'or Exclusive: Pierces 42% Defense and scorches struck foes with Burn for 2 turns.",
+          "descriptionPt": "Exclusiva de Kael'or: Perfura 42% da Defesa e incendeia inimigos atingidos com Queimadura por 2 turnos."
+        },
+        "s_drakkor_tri_maw": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.56,
+          "unlockStar": 4,
+          "requiredSymbols": { "FLAME": 2, "SWORD": 1 },
+          "shortName": "Tri-Headed Detonation",
+          "shortNamePt": "Detonação das Três Cabeças",
+          "description": "★4 Awakened (3 Runes): Three magma jaws unleash +56% volcanic bonus damage.",
+          "descriptionPt": "★4 Despertar (3 Runas): As três bocas de magma desferem +56% de dano vulcânico bônus."
+        }
+      }
+    },
+    "c_kaelor_vulcanis": {
+      "name": "Vulcanis",
+      "rarity": "EPIC",
+      "region": "VOLCANIC_FORGE",
+      "baseAttack": 394,
+      "maxHealth": 1265,
+      "defense": 132,
+      "speed": 68,
+      "critChance": 0.18,
+      "skills": {
+        "s_vulcanis_anvil": {
+          "effectType": "PIERCE_AND_BURN",
+          "value": 0.36,
+          "unlockStar": 1,
+          "requiredSymbols": { "SWORD": 1, "FLAME": 1 },
+          "shortName": "Furnace Greatsword",
+          "shortNamePt": "Montante da Fornalha",
+          "description": "Cleaves straight ahead, piercing 36% Defense and scorching the target with Burn (2 turns).",
+          "descriptionPt": "Corta à frente, perfurando 36% da Defesa e incendiando o alvo com Queimadura (2 turnos)."
+        },
+        "s_vulcanis_crown": {
+          "effectType": "BUFF_ADJACENT_ATK",
+          "value": 0.14,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_KAELOR": 1, "LIGHTNING": 1 },
+          "shortName": "Masterwork Temper",
+          "shortNamePt": "Têmpera Obra-Prima",
+          "description": "Kael'or Exclusive: Grants +14% ATK to adjacent allies (← →).",
+          "descriptionPt": "Exclusiva de Kael'or: Concede +14% ATQ aos aliados adjacentes (← →)."
+        },
+        "s_vulcanis_hollow_stun": {
+          "effectType": "STUN_TARGET",
+          "value": 1.0,
+          "unlockStar": 4,
+          "requiredSymbols": { "LIGHTNING": 1, "SWORD": 1, "FLAME": 1 },
+          "shortName": "Hollow-Crown Smash",
+          "shortNamePt": "Impacto da Coroa Oca",
+          "description": "★4 Awakened (3 Runes): Stuns the front enemy for 1 turn (-12% ATK).",
+          "descriptionPt": "★4 Despertar (3 Runas): Atordoa o inimigo à frente por 1 turno (-12% ATQ)."
+        }
+      }
+    },
+    "c_kaelor_monolith": {
+      "name": "Kael-Prime",
+      "rarity": "EPIC",
+      "region": "VOLCANIC_FORGE",
+      "baseAttack": 382,
+      "maxHealth": 1375,
+      "defense": 148,
+      "speed": 56,
+      "critChance": 0.15,
+      "skills": {
+        "s_kprime_wall": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.21,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 2 },
+          "shortName": "Obsidian Curtain",
+          "shortNamePt": "Cortina de Obsidiana",
+          "description": "Grants +21% max HP Shield to adjacent allies (← →).",
+          "descriptionPt": "Concede +21% do HP máx. em Escudo aos aliados adjacentes (← →)."
+        },
+        "s_kprime_crown": {
+          "effectType": "PIERCE_DEFENSE",
+          "value": 0.48,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_KAELOR": 1, "SWORD": 1 },
+          "shortName": "Core Overload",
+          "shortNamePt": "Sobrecarga do Núcleo",
+          "description": "Kael'or Exclusive: Pierces 48% of enemy Defense.",
+          "descriptionPt": "Exclusiva de Kael'or: Perfura 48% da Defesa inimiga."
+        },
+        "s_kprime_citadel_mortar": {
+          "effectType": "WEAKEN_TARGET",
+          "value": 0.26,
+          "unlockStar": 4,
+          "requiredSymbols": { "SHIELD": 1, "FLAME": 1, "SWORD": 1 },
+          "shortName": "Siege Mortar Barrage",
+          "shortNamePt": "Bombardeio da Cidadela",
+          "description": "★4 Awakened (3 Runes): Concussive fortress fire crushes enemy ATK by -26%.",
+          "descriptionPt": "★4 Despertar (3 Runas): Disparo da fortaleza reduz o ATQ inimigo em -26%."
+        }
+      }
+    },
+    "c_kaelor_solgrim": {
+      "name": "Solgrim",
+      "rarity": "LEGENDARY",
+      "region": "VOLCANIC_FORGE",
+      "baseAttack": 472,
+      "maxHealth": 1430,
+      "defense": 144,
+      "speed": 70,
+      "critChance": 0.23,
+      "skills": {
+        "s_solgrim_pierce": {
+          "effectType": "PIERCE_DEFENSE",
+          "value": 0.38,
+          "unlockStar": 1,
+          "requiredSymbols": { "SWORD": 2 },
+          "shortName": "World-Anvil Cleave",
+          "shortNamePt": "Golpe da Bigorna-Mundo",
+          "description": "Pierces 38% of enemy Defense.",
+          "descriptionPt": "Perfura 38% da Defesa inimiga."
+        },
+        "s_solgrim_crown": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.26,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_KAELOR": 1, "SHIELD": 1 },
+          "shortName": "Foundation of ÆRAM",
+          "shortNamePt": "Fundação de ÆRAM",
+          "description": "Kael'or Exclusive: Grants +26% max HP Shield to adjacent allies (← →).",
+          "descriptionPt": "Exclusiva de Kael'or: Concede +26% do HP máx. em Escudo aos aliados adjacentes (← →)."
+        },
+        "s_solgrim_starforge": {
+          "effectType": "PIERCE_AND_BURN",
+          "value": 0.55,
+          "unlockStar": 5,
+          "requiredSymbols": { "FLAME": 2, "SWORD": 1 },
+          "shortName": "Star-Forger Sunder",
+          "shortNamePt": "Cisão Forja-Estelar",
+          "description": "★5 Awakened (3 Runes): Pierces 55% of enemy Defense and inflicts Burn for 2 turns.",
+          "descriptionPt": "★5 Despertar (3 Runas): Perfura 55% da Defesa inimiga e aplica Queimadura por 2 turnos."
+        }
+      }
+    },
+    "c_kaelor_pyrothar": {
+      "name": "Pyrothar",
+      "rarity": "LEGENDARY",
+      "region": "VOLCANIC_FORGE",
+      "baseAttack": 480,
+      "maxHealth": 1390,
+      "defense": 138,
+      "speed": 82,
+      "critChance": 0.24,
+      "skills": {
+        "s_pyrothar_breach": {
+          "effectType": "DIRECT_BREACH_STRIKE",
+          "value": 0.36,
+          "unlockStar": 1,
+          "requiredSymbols": { "FLAME": 2 },
+          "shortName": "Cinder Cataclysm",
+          "shortNamePt": "Cataclismo de Cinzas",
+          "description": "Unleashes +36% Direct Breach through open lanes.",
+          "descriptionPt": "Libera +36% de Brecha Direta por linhas abertas."
+        },
+        "s_pyrothar_crown": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.46,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_KAELOR": 1, "SWORD": 1 },
+          "shortName": "Eternal Ignition",
+          "shortNamePt": "Ignição Eterna",
+          "description": "Kael'or Exclusive: Deals +46% massive volcanic strike damage.",
+          "descriptionPt": "Exclusiva de Kael'or: Causa +46% de dano vulcânico massivo."
+        },
+        "s_pyrothar_spire_eruption": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.68,
+          "unlockStar": 5,
+          "requiredSymbols": { "FLAME": 2, "LIGHTNING": 1 },
+          "shortName": "Unbuilt Spire Eruption",
+          "shortNamePt": "Erupção do Pináculo",
+          "description": "★5 Awakened (3 Runes): Unleashes +68% catastrophic volcanic bonus damage.",
+          "descriptionPt": "★5 Despertar (3 Runas): Desencadeia +68% de dano vulcânico catastrófico."
+        }
+      }
+    },
+    "c_thaelmora_syla": {
+      "name": "Syla",
+      "rarity": "UNCOMMON",
+      "region": "STORM_PEAKS",
+      "baseAttack": 228,
+      "maxHealth": 790,
+      "defense": 66,
+      "speed": 88,
+      "critChance": 0.16,
+      "skills": {
+        "s_syla_gust": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.17,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1 },
+          "shortName": "Wing Dart",
+          "shortNamePt": "Dardo de Asa",
+          "description": "Deals +17% rapid strike damage.",
+          "descriptionPt": "Causa +17% de dano rápido no golpe."
+        }
+      }
+    },
+    "c_thaelmora_orla": {
+      "name": "Orla",
+      "rarity": "UNCOMMON",
+      "region": "STORM_PEAKS",
+      "baseAttack": 0,
+      "maxHealth": 1029,
+      "defense": 83,
+      "speed": 78,
+      "critChance": 0.12,
+      "skills": {
+        "s_orla_silk": {
+          "effectType": "HEAL_ADJACENT",
+          "value": 0.17,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 1 },
+          "shortName": "Silk Mend",
+          "shortNamePt": "Remendo de Seda",
+          "description": "Pure Support: Heals adjacent allies (← →) for 17% max HP.",
+          "descriptionPt": "Suporte Puro: Cura aliados adjacentes (← →) em 17% do HP máx."
+        }
+      }
+    },
+    "c_thaelmora_vex": {
+      "name": "Zirak",
+      "rarity": "UNCOMMON",
+      "region": "STORM_PEAKS",
+      "baseAttack": 236,
+      "maxHealth": 770,
+      "defense": 64,
+      "speed": 92,
+      "critChance": 0.18,
+      "skills": {
+        "s_vex_fang": {
+          "effectType": "POISON_TARGET",
+          "value": 1.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "VENOM": 1 },
+          "shortName": "Mantis Toxin",
+          "shortNamePt": "Toxina do Louva-a-Deus",
+          "description": "Applies +1 Venom stack bypassing shields.",
+          "descriptionPt": "Aplica +1 acúmulo de Veneno ignorando escudos."
+        }
+      }
+    },
+    "c_thaelmora_lyris": {
+      "name": "Noctwing",
+      "rarity": "COMMON",
+      "region": "STORM_PEAKS",
+      "baseAttack": 264,
+      "maxHealth": 885,
+      "defense": 76,
+      "speed": 90,
+      "critChance": 0.19,
+      "skills": {
+        "s_lyris_spiral": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.22,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1, "SWORD": 1 },
+          "shortName": "Tempest Saber",
+          "shortNamePt": "Sabre da Tempestade",
+          "description": "Deals +22% swift damage.",
+          "descriptionPt": "Causa +22% de dano veloz no ataque."
+        }
+      }
+    },
+    "c_thaelmora_maera": {
+      "name": "Sylphra",
+      "rarity": "COMMON",
+      "region": "STORM_PEAKS",
+      "baseAttack": 245,
+      "maxHealth": 930,
+      "defense": 88,
+      "speed": 76,
+      "critChance": 0.13,
+      "skills": {
+        "s_maera_nectar": {
+          "effectType": "HEAL_ADJACENT",
+          "value": 0.16,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 2 },
+          "shortName": "Nectar Renewal",
+          "shortNamePt": "Renovação de Néctar",
+          "description": "Heals adjacent allies (← →) for 16% max HP.",
+          "descriptionPt": "Cura aliados adjacentes (← →) em 16% do HP máx."
+        }
+      }
+    },
+    "c_thaelmora_kestrel": {
+      "name": "Kestrel",
+      "rarity": "COMMON",
+      "region": "STORM_PEAKS",
+      "baseAttack": 272,
+      "maxHealth": 860,
+      "defense": 74,
+      "speed": 94,
+      "critChance": 0.2,
+      "skills": {
+        "s_kestrel_pounce": {
+          "effectType": "LIFESTEAL",
+          "value": 0.22,
+          "unlockStar": 1,
+          "requiredSymbols": { "VENOM": 1, "LIGHTNING": 1 },
+          "shortName": "Molt Pounce",
+          "shortNamePt": "Salto da Muda",
+          "description": "Drains 22% of damage dealt as Lifesteal.",
+          "descriptionPt": "Drena 22% do dano causado como Roubo de Vida."
+        }
+      }
+    },
+    "c_thaelmora_talon": {
+      "name": "Talon",
+      "rarity": "COMMON",
+      "region": "STORM_PEAKS",
+      "baseAttack": 268,
+      "maxHealth": 875,
+      "defense": 75,
+      "speed": 89,
+      "critChance": 0.18,
+      "skills": {
+        "s_talon_barb": {
+          "effectType": "PIERCE_DEFENSE",
+          "value": 0.48,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1, "VENOM": 1, "SWORD": 1 },
+          "shortName": "Venom-Gale Volley",
+          "shortNamePt": "Saraivada Veneno-Vendaval",
+          "description": "3 Runes (Lightning + Venom + Sword): Pierces 48% of enemy Defense.",
+          "descriptionPt": "3 Runas (Raio + Veneno + Espada): Perfura 48% da Defesa inimiga."
+        }
+      }
+    },
+    "c_thaelmora_zephyra": {
+      "name": "Zephyra",
+      "rarity": "RARE",
+      "region": "STORM_PEAKS",
+      "baseAttack": 330,
+      "maxHealth": 1020,
+      "defense": 90,
+      "speed": 96,
+      "critChance": 0.21,
+      "skills": {
+        "s_zephyra_flash": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.26,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1, "FLAME": 1 },
+          "shortName": "Emerald Flash",
+          "shortNamePt": "Clarão Esmeralda",
+          "description": "Deals +26% bonus lightning damage.",
+          "descriptionPt": "Causa +26% de dano elétrico bônus."
+        },
+        "s_zephyra_breach": {
+          "effectType": "DIRECT_BREACH_STRIKE",
+          "value": 0.26,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1, "SWORD": 1 },
+          "shortName": "Canopy Dive",
+          "shortNamePt": "Mergulho das Copas",
+          "description": "Deals +26% Direct Breach through open lanes.",
+          "descriptionPt": "Causa +26% de Brecha Direta por linhas abertas."
+        }
+      }
+    },
+    "c_thaelmora_nymeria": {
+      "name": "Nymeria",
+      "rarity": "RARE",
+      "region": "STORM_PEAKS",
+      "baseAttack": 306,
+      "maxHealth": 1090,
+      "defense": 102,
+      "speed": 80,
+      "critChance": 0.15,
+      "skills": {
+        "s_nymeria_heal": {
+          "effectType": "HEAL_ADJACENT",
+          "value": 0.18,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 2 },
+          "shortName": "Second Skin",
+          "shortNamePt": "Segunda Pele",
+          "description": "Heals adjacent allies (← →) for 18% max HP.",
+          "descriptionPt": "Cura aliados adjacentes (← →) em 18% do HP máx."
+        },
+        "s_nymeria_buff": {
+          "effectType": "BUFF_ADJACENT_ATK",
+          "value": 0.12,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1, "SHIELD": 1 },
+          "shortName": "Evolutionary Spark",
+          "shortNamePt": "Centelha Evolutiva",
+          "description": "Boosts adjacent allies (← →) by +12% ATK.",
+          "descriptionPt": "Concede +12% ATQ aos aliados adjacentes (← →)."
+        }
+      }
+    },
+    "c_thaelmora_panthera": {
+      "name": "Virex",
+      "rarity": "RARE",
+      "region": "STORM_PEAKS",
+      "baseAttack": 338,
+      "maxHealth": 1015,
+      "defense": 88,
+      "speed": 98,
+      "critChance": 0.23,
+      "skills": {
+        "s_razeclaw_venom": {
+          "effectType": "POISON_TARGET",
+          "value": 2.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "VENOM": 2 },
+          "shortName": "Mist-Viper Fang",
+          "shortNamePt": "Presa da Víbora-Névoa",
+          "description": "Applies +2 Venom stacks bypassing shields.",
+          "descriptionPt": "Aplica +2 acúmulos de Veneno ignorando escudos."
+        },
+        "s_razeclaw_rend": {
+          "effectType": "PIERCE_DEFENSE",
+          "value": 0.35,
+          "unlockStar": 1,
+          "requiredSymbols": { "SWORD": 2 },
+          "shortName": "Coiled Ambush",
+          "shortNamePt": "Emboscada Enrolada",
+          "description": "Pierces 35% of enemy Defense.",
+          "descriptionPt": "Perfura 35% da Defesa inimiga."
+        }
+      }
+    },
+    "c_thaelmora_aurelia": {
+      "name": "Aurelia",
+      "rarity": "EPIC",
+      "region": "STORM_PEAKS",
+      "baseAttack": 392,
+      "maxHealth": 1230,
+      "defense": 106,
+      "speed": 98,
+      "critChance": 0.23,
+      "skills": {
+        "s_aurelia_rush": {
+          "effectType": "DOUBLE_STRIKE",
+          "value": 2.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1, "SWORD": 1 },
+          "shortName": "Cyclone Twin-Strike",
+          "shortNamePt": "Golpe Gêmeo do Ciclone",
+          "description": "Strikes twice (Double Strike ×2) on diagonal lanes.",
+          "descriptionPt": "Golpeia duas vezes (Golpe Duplo ×2) pelas diagonais."
+        },
+        "s_aurelia_crown": {
+          "effectType": "DOUBLE_STRIKE",
+          "value": 2.24,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_THAELMORA": 1, "LIGHTNING": 1 },
+          "shortName": "Shift-Storm",
+          "shortNamePt": "Tempestade Mutável",
+          "description": "Th'aelmora Exclusive: Strikes twice (Double Strike ×2) with +24% metamorphic cyclone bonus damage.",
+          "descriptionPt": "Exclusiva de Th'aelmora: Ataca duas vezes (Golpe Duplo ×2) com +24% de dano bônus da tempestade metamórfica."
+        },
+        "s_aurelia_rapid_bloom": {
+          "effectType": "PIERCE_DEFENSE",
+          "value": 0.54,
+          "unlockStar": 4,
+          "requiredSymbols": { "LIGHTNING": 1, "SWORD": 2 },
+          "shortName": "Rapid Bloom Gale",
+          "shortNamePt": "Vendaval da Floração",
+          "description": "★4 Awakened (3 Runes): Razor gale wings pierce 54% of enemy Defense.",
+          "descriptionPt": "★4 Despertar (3 Runas): Asas de vendaval perfuram 54% da Defesa inimiga."
+        }
+      }
+    },
+    "c_thaelmora_ysera": {
+      "name": "Ysera",
+      "rarity": "EPIC",
+      "region": "STORM_PEAKS",
+      "baseAttack": 0,
+      "maxHealth": 1605,
+      "defense": 129,
+      "speed": 84,
+      "critChance": 0.17,
+      "skills": {
+        "s_ysera_mend": {
+          "effectType": "HEAL_ADJACENT",
+          "value": 0.22,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 1 },
+          "shortName": "Silk Sanctuary",
+          "shortNamePt": "Santuário de Seda",
+          "description": "Pure Support: Heals adjacent allies (← →) for 22% max HP.",
+          "descriptionPt": "Suporte Puro: Cura aliados adjacentes (← →) em 22% do HP máx."
+        },
+        "s_ysera_crown": {
+          "effectType": "CLEANSE_BUFF_ADJACENT_ATK",
+          "value": 0.11,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_THAELMORA": 1, "SHIELD": 1 },
+          "shortName": "Chrysalis Awakening",
+          "shortNamePt": "Despertar da Crisálida",
+          "description": "Th'aelmora Exclusive: Empowers adjacent allies (← →) with +11% ATK and Purifies all debuffs.",
+          "descriptionPt": "Exclusiva de Th'aelmora: Concede +11% ATQ e purifica todos os debuffs dos aliados adjacentes (← →)."
+        },
+        "s_ysera_amber_cocoon": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.28,
+          "unlockStar": 4,
+          "requiredSymbols": { "SHIELD": 2, "LIGHTNING": 1 },
+          "shortName": "Primordial Cocoon",
+          "shortNamePt": "Casulo Primordial",
+          "description": "★4 Awakened (3 Runes): Pure Support — wraps adjacent allies (← →) in +28% max HP Shield.",
+          "descriptionPt": "★4 Despertar (3 Runas): Suporte Puro — envolve aliados adjacentes (← →) com +28% do HP máx. em Escudo."
+        }
+      }
+    },
+    "c_thaelmora_shrike": {
+      "name": "Veridion",
+      "rarity": "EPIC",
+      "region": "STORM_PEAKS",
+      "baseAttack": 402,
+      "maxHealth": 1210,
+      "defense": 102,
+      "speed": 102,
+      "critChance": 0.25,
+      "skills": {
+        "s_veridion_siphon": {
+          "effectType": "BLEED_TARGET",
+          "value": 2.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "BLEED": 2 },
+          "shortName": "Predator Bleed",
+          "shortNamePt": "Sangramento Predatório",
+          "description": "Inflicts +2 Bleed stacks on struck enemies.",
+          "descriptionPt": "Aplica +2 acúmulos de Sangramento nos inimigos atingidos."
+        },
+        "s_veridion_crown": {
+          "effectType": "PIERCE_DEFENSE",
+          "value": 0.48,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_THAELMORA": 1, "SWORD": 1 },
+          "shortName": "Apex Mutation",
+          "shortNamePt": "Mutação Alfa",
+          "description": "Th'aelmora Exclusive: Pierces 48% of enemy Defense.",
+          "descriptionPt": "Exclusiva de Th'aelmora: Perfura 48% da Defesa inimiga."
+        },
+        "s_veridion_chimera_rend": {
+          "effectType": "LIFESTEAL",
+          "value": 0.44,
+          "unlockStar": 4,
+          "requiredSymbols": { "BLEED": 1, "LIGHTNING": 1, "SWORD": 1 },
+          "shortName": "Chimera Frenzy",
+          "shortNamePt": "Frenesi da Quimera",
+          "description": "★4 Awakened (3 Runes): Adaptive fangs drain 44% of damage dealt as Lifesteal.",
+          "descriptionPt": "★4 Despertar (3 Runas): Presas mutáveis drenam 44% do dano causado como Roubo de Vida."
+        }
+      }
+    },
+    "c_thaelmora_chrysaor": {
+      "name": "Chrysaor",
+      "rarity": "LEGENDARY",
+      "region": "STORM_PEAKS",
+      "baseAttack": 456,
+      "maxHealth": 1455,
+      "defense": 124,
+      "speed": 100,
+      "critChance": 0.26,
+      "skills": {
+        "s_chrysaor_gale": {
+          "effectType": "DOUBLE_STRIKE",
+          "value": 2.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1, "BLEED": 1 },
+          "shortName": "Prismatic Gale",
+          "shortNamePt": "Vendaval Prismático",
+          "description": "Strikes twice (Double Strike ×2) across targeted lanes.",
+          "descriptionPt": "Golpeia duas vezes (Golpe Duplo ×2) nas faixas alvo."
+        },
+        "s_chrysaor_crown": {
+          "effectType": "LIFESTEAL",
+          "value": 0.44,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_THAELMORA": 1, "SWORD": 1 },
+          "shortName": "Sovereign Renewal",
+          "shortNamePt": "Renovação Soberana",
+          "description": "Th'aelmora Exclusive: Drains 44% of damage dealt as Lifesteal.",
+          "descriptionPt": "Exclusiva de Th'aelmora: Drena 44% do dano causado como Roubo de Vida."
+        },
+        "s_chrysaor_apex_wing": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.62,
+          "unlockStar": 5,
+          "requiredSymbols": { "LIGHTNING": 1, "BLEED": 1, "SWORD": 1 },
+          "shortName": "First-Winged Apex",
+          "shortNamePt": "Ápice da Primeira Asa",
+          "description": "★5 Awakened (3 Runes): Deals +62% prismatic tempest damage.",
+          "descriptionPt": "★5 Despertar (3 Runas): Causa +62% de dano prismático da tempestade."
+        }
+      }
+    },
+    "c_thaelmora_oriel": {
+      "name": "Oriel",
+      "rarity": "LEGENDARY",
+      "region": "STORM_PEAKS",
+      "baseAttack": 438,
+      "maxHealth": 1490,
+      "defense": 134,
+      "speed": 92,
+      "critChance": 0.22,
+      "skills": {
+        "s_oriel_balm": {
+          "effectType": "HEAL_ADJACENT",
+          "value": 0.23,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 2 },
+          "shortName": "Metamorphic Grace",
+          "shortNamePt": "Graça Metamórfica",
+          "description": "Heals adjacent allies (← →) for 23% max HP.",
+          "descriptionPt": "Cura aliados adjacentes (← →) em 23% do HP máx."
+        },
+        "s_oriel_crown": {
+          "effectType": "SWAP_POSITIONS",
+          "value": 1.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_THAELMORA": 1, "LIGHTNING": 1 },
+          "shortName": "Essence Rewrite",
+          "shortNamePt": "Reescrita de Essência",
+          "description": "Th'aelmora Exclusive: Deals +32% ATK impact damage and swaps the struck enemy out of position.",
+          "descriptionPt": "Exclusiva de Th'aelmora: Causa +32% de dano de impacto (ATQ) e troca o inimigo atingido de posição."
+        },
+        "s_oriel_core_rewriting": {
+          "effectType": "CLEANSE_BUFF_ADJACENT_ATK",
+          "value": 0.15,
+          "unlockStar": 5,
+          "requiredSymbols": { "SHIELD": 2, "LIGHTNING": 1 },
+          "shortName": "Core Rewriting",
+          "shortNamePt": "Reescrita do Núcleo",
+          "description": "★5 Awakened (3 Runes): Purifies all debuffs and boosts adjacent allies (← →) by +15% ATK.",
+          "descriptionPt": "★5 Despertar (3 Runas): Purifica todos os debuffs e concede +15% ATK aos aliados adjacentes (← →)."
+        }
+      }
+    },
+    "c_naevris_kieran": {
+      "name": "Kieran",
+      "rarity": "UNCOMMON",
+      "region": "GLACIAL_ABYSS",
+      "baseAttack": 214,
+      "maxHealth": 865,
+      "defense": 92,
+      "speed": 64,
+      "critChance": 0.1,
+      "skills": {
+        "s_kieran_frost": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.13,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 1 },
+          "shortName": "Rime Guard",
+          "shortNamePt": "Guarda de Geada",
+          "description": "Grants +13% max HP Shield to right ally (→).",
+          "descriptionPt": "Concede Escudo de +13% do HP máx. ao aliado à direita (→)."
+        }
+      }
+    },
+    "c_naevris_glacis": {
+      "name": "Vulpis",
+      "rarity": "UNCOMMON",
+      "region": "GLACIAL_ABYSS",
+      "baseAttack": 222,
+      "maxHealth": 800,
+      "defense": 76,
+      "speed": 82,
+      "critChance": 0.14,
+      "skills": {
+        "s_glacis_chill": {
+          "effectType": "WEAKEN_TARGET",
+          "value": 0.1,
+          "unlockStar": 1,
+          "requiredSymbols": { "VENOM": 1 },
+          "shortName": "Mirror Mirage",
+          "shortNamePt": "Miragem de Espelho",
+          "description": "Reduces targeted enemy ATK by -10%.",
+          "descriptionPt": "Reduz o ATK do inimigo atingido em -10%."
+        }
+      }
+    },
+    "c_naevris_elise": {
+      "name": "Elise",
+      "rarity": "UNCOMMON",
+      "region": "GLACIAL_ABYSS",
+      "baseAttack": 0,
+      "maxHealth": 1047,
+      "defense": 92,
+      "speed": 68,
+      "critChance": 0.11,
+      "skills": {
+        "s_elise_hush": {
+          "effectType": "HEAL_ADJACENT",
+          "value": 0.16,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 1 },
+          "shortName": "Quiet Resonance",
+          "shortNamePt": "Ressonância Silenciosa",
+          "description": "Pure Support: Heals adjacent allies (← →) for 16% max HP.",
+          "descriptionPt": "Suporte Puro: Cura aliados adjacentes (← →) em 16% do HP máx."
+        }
+      }
+    },
+    "c_naevris_darius": {
+      "name": "Darius",
+      "rarity": "COMMON",
+      "region": "GLACIAL_ABYSS",
+      "baseAttack": 258,
+      "maxHealth": 970,
+      "defense": 102,
+      "speed": 68,
+      "critChance": 0.14,
+      "skills": {
+        "s_darius_cut": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.21,
+          "unlockStar": 1,
+          "requiredSymbols": { "SWORD": 2 },
+          "shortName": "Crescent Sweep",
+          "shortNamePt": "Varredura Crescente",
+          "description": "Deals +21% crisp strike damage.",
+          "descriptionPt": "Causa +21% de dano bônus preciso."
+        }
+      }
+    },
+    "c_naevris_nyxowl": {
+      "name": "Nautilys",
+      "rarity": "COMMON",
+      "region": "GLACIAL_ABYSS",
+      "baseAttack": 262,
+      "maxHealth": 895,
+      "defense": 86,
+      "speed": 84,
+      "critChance": 0.17,
+      "skills": {
+        "s_strix_gaze": {
+          "effectType": "WEAKEN_TARGET",
+          "value": 0.14,
+          "unlockStar": 1,
+          "requiredSymbols": { "FREEZE": 1, "SHIELD": 1 },
+          "shortName": "Abyssal Chill",
+          "shortNamePt": "Calafrio Abissal",
+          "description": "Numbs enemy ATK by -14% with glacial drift.",
+          "descriptionPt": "Entorpece o ATK inimigo em -14% com névoa glacial."
+        }
+      }
+    },
+    "c_naevris_lyanne": {
+      "name": "Kryos",
+      "rarity": "COMMON",
+      "region": "GLACIAL_ABYSS",
+      "baseAttack": 246,
+      "maxHealth": 945,
+      "defense": 96,
+      "speed": 72,
+      "critChance": 0.13,
+      "skills": {
+        "s_lyanne_ward": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.23,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 3 },
+          "shortName": "Triple-Glacier Bastion",
+          "shortNamePt": "Bastião da Geleira Tripla",
+          "description": "3× Shield: Grants +23% max HP Shield to adjacent allies (← →).",
+          "descriptionPt": "3× Escudo: Concede +23% do HP máx. em Escudo aos aliados adjacentes (← →)."
+        }
+      }
+    },
+    "c_naevris_corvus": {
+      "name": "Corvus",
+      "rarity": "COMMON",
+      "region": "GLACIAL_ABYSS",
+      "baseAttack": 254,
+      "maxHealth": 920,
+      "defense": 92,
+      "speed": 74,
+      "critChance": 0.14,
+      "skills": {
+        "s_corvus_drain": {
+          "effectType": "LIFESTEAL",
+          "value": 0.22,
+          "unlockStar": 1,
+          "requiredSymbols": { "VENOM": 1, "SWORD": 1 },
+          "shortName": "Cold Siphon",
+          "shortNamePt": "Sifão Gélido",
+          "description": "Drains 22% of damage dealt as Lifesteal.",
+          "descriptionPt": "Drena 22% do dano causado como Roubo de Vida."
+        }
+      }
+    },
+    "c_naevris_valen": {
+      "name": "Valen",
+      "rarity": "RARE",
+      "region": "GLACIAL_ABYSS",
+      "baseAttack": 324,
+      "maxHealth": 1145,
+      "defense": 118,
+      "speed": 72,
+      "critChance": 0.16,
+      "skills": {
+        "s_valen_pierce": {
+          "effectType": "PIERCE_DEFENSE",
+          "value": 0.35,
+          "unlockStar": 1,
+          "requiredSymbols": { "SWORD": 2 },
+          "shortName": "Glacial Cleave",
+          "shortNamePt": "Corte Glacial",
+          "description": "Pierces 35% of enemy Defense.",
+          "descriptionPt": "Perfura 35% da Defesa inimiga."
+        },
+        "s_valen_aegis": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.19,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 2 },
+          "shortName": "Silver Crescent",
+          "shortNamePt": "Crescente Prateada",
+          "description": "Grants +19% max HP Shield to right ally (→).",
+          "descriptionPt": "Concede Escudo de +19% do HP máx. ao aliado à direita (→)."
+        }
+      }
+    },
+    "c_naevris_borealis": {
+      "name": "Fenrisha",
+      "rarity": "RARE",
+      "region": "GLACIAL_ABYSS",
+      "baseAttack": 320,
+      "maxHealth": 1065,
+      "defense": 102,
+      "speed": 88,
+      "critChance": 0.19,
+      "skills": {
+        "s_borealis_freeze": {
+          "effectType": "FREEZE_TARGET",
+          "value": 1.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "FREEZE": 2 },
+          "shortName": "Aurora Frostbite",
+          "shortNamePt": "Geada da Aurora",
+          "description": "Freezes struck foes for 1 turn (+15% Glacial Shatter).",
+          "descriptionPt": "Congela inimigos atingidos por 1 turno (+15% Estilhaço)."
+        },
+        "s_borealis_siphon": {
+          "effectType": "LIFESTEAL",
+          "value": 0.26,
+          "unlockStar": 1,
+          "requiredSymbols": { "FREEZE": 1, "SWORD": 1 },
+          "shortName": "Rime Fang",
+          "shortNamePt": "Presa de Geada",
+          "description": "Drains 26% of damage dealt as Lifesteal.",
+          "descriptionPt": "Drena 26% do dano causado como Roubo de Vida."
+        }
+      }
+    },
+    "c_naevris_isolde": {
+      "name": "Isolde",
+      "rarity": "RARE",
+      "region": "GLACIAL_ABYSS",
+      "baseAttack": 308,
+      "maxHealth": 1130,
+      "defense": 112,
+      "speed": 76,
+      "critChance": 0.15,
+      "skills": {
+        "s_isolde_heal": {
+          "effectType": "HEAL_ADJACENT",
+          "value": 0.18,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 2 },
+          "shortName": "Lunar Quiet",
+          "shortNamePt": "Silêncio Lunar",
+          "description": "Heals adjacent allies (← →) for 18% max HP.",
+          "descriptionPt": "Cura aliados adjacentes (← →) em 18% do HP máx."
+        },
+        "s_isolde_chill": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.26,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1, "SHIELD": 1 },
+          "shortName": "Frequency Cut",
+          "shortNamePt": "Corte de Frequência",
+          "description": "Deals +26% bonus strike damage.",
+          "descriptionPt": "Causa +26% de dano bônus."
+        }
+      }
+    },
+    "c_naevris_kaldor": {
+      "name": "Kaldor",
+      "rarity": "EPIC",
+      "region": "GLACIAL_ABYSS",
+      "baseAttack": 392,
+      "maxHealth": 1340,
+      "defense": 134,
+      "speed": 76,
+      "critChance": 0.19,
+      "skills": {
+        "s_kaldor_strike": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.28,
+          "unlockStar": 1,
+          "requiredSymbols": { "SWORD": 2 },
+          "shortName": "Frost Execution",
+          "shortNamePt": "Execução Glacial",
+          "description": "Deals +28% bonus strike damage.",
+          "descriptionPt": "Causa +28% de dano bônus."
+        },
+        "s_kaldor_crown": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.23,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_NAEVRIS": 1, "SHIELD": 1 },
+          "shortName": "Veil of Absence",
+          "shortNamePt": "Véu da Ausência",
+          "description": "Nae'vris Exclusive: Grants +23% max HP Shield to adjacent allies (← →).",
+          "descriptionPt": "Exclusiva de Nae'vris: Concede Escudo de +23% do HP máx. aos aliados adjacentes (← →)."
+        },
+        "s_kaldor_vanished_seal": {
+          "effectType": "FREEZE_TARGET",
+          "value": 1.0,
+          "unlockStar": 4,
+          "requiredSymbols": { "FREEZE": 1, "SWORD": 1, "SHIELD": 1 },
+          "shortName": "Vanished Gate Seal",
+          "shortNamePt": "Selo do Portão Apagado",
+          "description": "★4 Awakened (3 Runes): Freezes struck foes for 1 turn (+15% Glacial Shatter).",
+          "descriptionPt": "★4 Despertar (3 Runas): Congela inimigos atingidos por 1 turno (+15% Estilhaço Glacial)."
+        }
+      }
+    },
+    "c_naevris_lunaria": {
+      "name": "Lunaria",
+      "rarity": "EPIC",
+      "region": "GLACIAL_ABYSS",
+      "baseAttack": 0,
+      "maxHealth": 1624,
+      "defense": 138,
+      "speed": 82,
+      "critChance": 0.18,
+      "skills": {
+        "s_lunaria_mend": {
+          "effectType": "HEAL_ADJACENT",
+          "value": 0.22,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 1 },
+          "shortName": "Prism Sanctuary",
+          "shortNamePt": "Santuário Prismático",
+          "description": "Pure Support: Heals adjacent allies (← →) for 22% max HP.",
+          "descriptionPt": "Suporte Puro: Cura aliados adjacentes (← →) em 22% do HP máx."
+        },
+        "s_lunaria_crown": {
+          "effectType": "FREEZE_TARGET",
+          "value": 1.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_NAEVRIS": 1, "FREEZE": 1 },
+          "shortName": "Zero Resonance",
+          "shortNamePt": "Ressonância Zero",
+          "description": "Nae'vris Exclusive: Freezes the opposing foe for 1 turn (skips action & takes +15% Shatter damage).",
+          "descriptionPt": "Exclusiva de Nae'vris: Congela o oponente à frente por 1 turno (pula a ação e sofre +15% de Estilhaço)."
+        },
+        "s_lunaria_spire_chorus": {
+          "effectType": "CLEANSE_HEAL_ADJACENT",
+          "value": 0.3,
+          "unlockStar": 4,
+          "requiredSymbols": { "SHIELD": 2, "FREEZE": 1 },
+          "shortName": "Singing Spire Chorus",
+          "shortNamePt": "Coro dos Pináculos",
+          "description": "★4 Awakened (3 Runes): Purifies debuffs and heals adjacent allies (← →) for 30% max HP.",
+          "descriptionPt": "★4 Despertar (3 Runas): Purifica debuffs e cura aliados adjacentes (← →) em 30% do HP máx."
+        }
+      }
+    },
+    "c_naevris_nyctis": {
+      "name": "Nyctis",
+      "rarity": "EPIC",
+      "region": "GLACIAL_ABYSS",
+      "baseAttack": 398,
+      "maxHealth": 1245,
+      "defense": 116,
+      "speed": 92,
+      "critChance": 0.22,
+      "skills": {
+        "s_nyctis_venom": {
+          "effectType": "BLEED_TARGET",
+          "value": 2.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "BLEED": 2 },
+          "shortName": "Glass Bleed",
+          "shortNamePt": "Sangria de Vidro",
+          "description": "Inflicts +2 Bleed stacks on struck enemies.",
+          "descriptionPt": "Aplica +2 acúmulos de Sangramento nos inimigos atingidos."
+        },
+        "s_nyctis_crown": {
+          "effectType": "BLEED_TARGET",
+          "value": 3.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_NAEVRIS": 1, "BLEED": 1 },
+          "shortName": "Shattered Mirror",
+          "shortNamePt": "Espelho Estilhaçado",
+          "description": "Nae'vris Exclusive: Inflicts +3 Bleed stacks with razor glass shards.",
+          "descriptionPt": "Exclusiva de Nae'vris: Aplica +3 acúmulos de Sangramento com estilhaços de vidro."
+        },
+        "s_nyctis_glass_reap": {
+          "effectType": "PIERCE_DEFENSE",
+          "value": 0.56,
+          "unlockStar": 4,
+          "requiredSymbols": { "BLEED": 1, "FREEZE": 1, "SWORD": 1 },
+          "shortName": "Mirror-Gap Reap",
+          "shortNamePt": "Ceifa da Fenda de Vidro",
+          "description": "★4 Awakened (3 Runes): Slices through 56% of enemy Defense with prism talons.",
+          "descriptionPt": "★4 Despertar (3 Runas): Ignora 56% da Defesa inimiga com garras prismáticas."
+        }
+      }
+    },
+    "c_naevris_mordecai": {
+      "name": "Mordecai",
+      "rarity": "LEGENDARY",
+      "region": "GLACIAL_ABYSS",
+      "baseAttack": 452,
+      "maxHealth": 1550,
+      "defense": 150,
+      "speed": 80,
+      "critChance": 0.22,
+      "skills": {
+        "s_mordecai_pierce": {
+          "effectType": "PIERCE_DEFENSE",
+          "value": 0.38,
+          "unlockStar": 1,
+          "requiredSymbols": { "SWORD": 2 },
+          "shortName": "Absolute Frost",
+          "shortNamePt": "Geada Absoluta",
+          "description": "Pierces 38% of enemy Defense.",
+          "descriptionPt": "Perfura 38% da Defesa inimiga."
+        },
+        "s_mordecai_crown": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.44,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_NAEVRIS": 1, "SWORD": 1 },
+          "shortName": "Unseen Sovereign",
+          "shortNamePt": "Soberano Invisível",
+          "description": "Nae'vris Exclusive: Deals +44% bonus damage.",
+          "descriptionPt": "Exclusiva de Nae'vris: Causa +44% de dano bônus."
+        },
+        "s_mordecai_throne_seal": {
+          "effectType": "FREEZE_TARGET",
+          "value": 1.0,
+          "unlockStar": 5,
+          "requiredSymbols": { "FREEZE": 2, "SWORD": 1 },
+          "shortName": "Empty Throne Seal",
+          "shortNamePt": "Selo do Trono Vazio",
+          "description": "★5 Awakened (3 Runes): Freezes struck foes for 1 turn (+15% Glacial Shatter).",
+          "descriptionPt": "★5 Despertar (3 Runas): Congela inimigos atingidos por 1 turno (+15% Estilhaço Glacial)."
+        }
+      }
+    },
+    "c_naevris_evelyn": {
+      "name": "Evangeline",
+      "rarity": "LEGENDARY",
+      "region": "GLACIAL_ABYSS",
+      "baseAttack": 440,
+      "maxHealth": 1530,
+      "defense": 146,
+      "speed": 84,
+      "critChance": 0.21,
+      "skills": {
+        "s_evangeline_heal": {
+          "effectType": "HEAL_ADJACENT",
+          "value": 0.25,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 2 },
+          "shortName": "Moonlit Choir",
+          "shortNamePt": "Coro do Luar",
+          "description": "Heals adjacent allies (← →) for 25% max HP.",
+          "descriptionPt": "Cura aliados adjacentes (← →) em 25% do HP máx."
+        },
+        "s_evangeline_crown": {
+          "effectType": "BUFF_ADJACENT_ATK",
+          "value": 0.15,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_NAEVRIS": 1, "LIGHTNING": 1 },
+          "shortName": "Echo of What Is Not",
+          "shortNamePt": "Eco do Que Não Existe",
+          "description": "Nae'vris Exclusive: Empowers adjacent allies (← →) with +15% ATK.",
+          "descriptionPt": "Exclusiva de Nae'vris: Concede +15% ATK aos aliados adjacentes (← →)."
+        },
+        "s_evangeline_crystal_bastion": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.28,
+          "unlockStar": 5,
+          "requiredSymbols": { "SHIELD": 3 },
+          "shortName": "Harmonic Ice Bastion",
+          "shortNamePt": "Bastião do Acorde Gélido",
+          "description": "★5 Awakened (3× Shield): Grants +28% max HP Shield to adjacent allies (← →).",
+          "descriptionPt": "★5 Despertar (3× Escudo): Concede +28% do HP máx. em Escudo aos aliados adjacentes (← →)."
+        }
+      }
+    },
+    "c_aurenna_orion": {
+      "name": "Orion",
+      "rarity": "UNCOMMON",
+      "region": "ECLIPSE_CITADEL",
+      "baseAttack": 226,
+      "maxHealth": 795,
+      "defense": 68,
+      "speed": 82,
+      "critChance": 0.14,
+      "skills": {
+        "s_orion_arc": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.17,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1 },
+          "shortName": "Compass Flash",
+          "shortNamePt": "Clarão da Bússola",
+          "description": "Deals +17% precision damage.",
+          "descriptionPt": "Causa +17% de dano bônus preciso."
+        }
+      }
+    },
+    "c_aurenna_skye": {
+      "name": "Velastra",
+      "rarity": "UNCOMMON",
+      "region": "ECLIPSE_CITADEL",
+      "baseAttack": 234,
+      "maxHealth": 775,
+      "defense": 64,
+      "speed": 90,
+      "critChance": 0.17,
+      "skills": {
+        "s_skye_dive": {
+          "effectType": "DIRECT_BREACH_STRIKE",
+          "value": 0.18,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1 },
+          "shortName": "Nebula Glide",
+          "shortNamePt": "Voo da Nebulosa",
+          "description": "Deals +18% Direct Breach through open lanes.",
+          "descriptionPt": "Causa +18% de Brecha Direta por faixas livres."
+        }
+      }
+    },
+    "c_aurenna_talia": {
+      "name": "Talia",
+      "rarity": "UNCOMMON",
+      "region": "ECLIPSE_CITADEL",
+      "baseAttack": 218,
+      "maxHealth": 820,
+      "defense": 76,
+      "speed": 76,
+      "critChance": 0.13,
+      "skills": {
+        "s_talia_lens": {
+          "effectType": "BUFF_ADJACENT_ATK",
+          "value": 0.1,
+          "unlockStar": 1,
+          "requiredSymbols": { "FLAME": 1 },
+          "shortName": "Starlight Focus",
+          "shortNamePt": "Foco Estelar",
+          "description": "Boosts right ally (→) ATK by +10%.",
+          "descriptionPt": "Aumenta o ATK do aliado à direita (→) em +10%."
+        }
+      }
+    },
+    "c_aurenna_cassian": {
+      "name": "Cassian",
+      "rarity": "COMMON",
+      "region": "ECLIPSE_CITADEL",
+      "baseAttack": 264,
+      "maxHealth": 915,
+      "defense": 86,
+      "speed": 80,
+      "critChance": 0.16,
+      "skills": {
+        "s_cassian_lance": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.42,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1, "FLAME": 1, "SWORD": 1 },
+          "shortName": "Astral Triad Thrust",
+          "shortNamePt": "Estocada da Tríade Astral",
+          "description": "3 Runes (Lightning + Flame + Sword): Deals +42% piercing astral damage.",
+          "descriptionPt": "3 Runas (Raio + Chama + Espada): Causa +42% de dano astral bônus."
+        }
+      }
+    },
+    "c_aurenna_aquila": {
+      "name": "Solstix",
+      "rarity": "COMMON",
+      "region": "ECLIPSE_CITADEL",
+      "baseAttack": 270,
+      "maxHealth": 865,
+      "defense": 76,
+      "speed": 94,
+      "critChance": 0.2,
+      "skills": {
+        "s_aquila_comet": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.23,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1, "SWORD": 1 },
+          "shortName": "Solar Pounce",
+          "shortNamePt": "Salto Solar",
+          "description": "Deals +23% swift strike damage.",
+          "descriptionPt": "Causa +23% de dano bônus veloz."
+        }
+      }
+    },
+    "c_aurenna_selene": {
+      "name": "Vesper",
+      "rarity": "COMMON",
+      "region": "ECLIPSE_CITADEL",
+      "baseAttack": 252,
+      "maxHealth": 905,
+      "defense": 84,
+      "speed": 78,
+      "critChance": 0.15,
+      "skills": {
+        "s_vesper_shield": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.16,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 2 },
+          "shortName": "Orbital Ward",
+          "shortNamePt": "Proteção Orbital",
+          "description": "Grants +16% max HP Shield to adjacent allies (← →).",
+          "descriptionPt": "Concede Escudo de +16% do HP máx. aos aliados adjacentes (← →)."
+        }
+      }
+    },
+    "c_aurenna_cyrus": {
+      "name": "Cyrus",
+      "rarity": "COMMON",
+      "region": "ECLIPSE_CITADEL",
+      "baseAttack": 268,
+      "maxHealth": 875,
+      "defense": 74,
+      "speed": 92,
+      "critChance": 0.18,
+      "skills": {
+        "s_cyrus_blink": {
+          "effectType": "SWAP_POSITIONS",
+          "value": 1.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1 },
+          "shortName": "Folded Step",
+          "shortNamePt": "Passo Dobrado",
+          "description": "Deals +10% ATK impact and swaps the struck enemy with an adjacent slot.",
+          "descriptionPt": "Causa +10% de impacto (ATK) e troca o inimigo atingido de posição com uma faixa adjacente."
+        }
+      }
+    },
+    "c_aurenna_altair": {
+      "name": "Aetherion",
+      "rarity": "RARE",
+      "region": "ECLIPSE_CITADEL",
+      "baseAttack": 340,
+      "maxHealth": 1015,
+      "defense": 88,
+      "speed": 98,
+      "critChance": 0.23,
+      "skills": {
+        "s_altair_strike": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.28,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1, "SWORD": 1 },
+          "shortName": "Star-Hoof Charge",
+          "shortNamePt": "Investida Estelar",
+          "description": "Deals +28% bonus strike damage.",
+          "descriptionPt": "Causa +28% de dano bônus."
+        },
+        "s_altair_breach": {
+          "effectType": "DIRECT_BREACH_STRIKE",
+          "value": 0.28,
+          "unlockStar": 1,
+          "requiredSymbols": { "FLAME": 1, "LIGHTNING": 1 },
+          "shortName": "Eclipse Gallop",
+          "shortNamePt": "Galope do Eclipse",
+          "description": "Deals +28% Direct Breach through open lanes.",
+          "descriptionPt": "Causa +28% de Brecha Direta por faixas livres."
+        }
+      }
+    },
+    "c_aurenna_helion": {
+      "name": "Helion",
+      "rarity": "RARE",
+      "region": "ECLIPSE_CITADEL",
+      "baseAttack": 322,
+      "maxHealth": 1080,
+      "defense": 100,
+      "speed": 84,
+      "critChance": 0.18,
+      "skills": {
+        "s_helion_buff": {
+          "effectType": "BUFF_ADJACENT_ATK",
+          "value": 0.12,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1 },
+          "shortName": "Constellation Link",
+          "shortNamePt": "Elo Constelar",
+          "description": "Boosts adjacent allies (← →) by +12% ATK.",
+          "descriptionPt": "Concede +12% ATK aos aliados adjacentes (← →)."
+        },
+        "s_helion_burn": {
+          "effectType": "BURN_TARGET",
+          "value": 0.1,
+          "unlockStar": 1,
+          "requiredSymbols": { "FLAME": 2 },
+          "shortName": "Solar Flare",
+          "shortNamePt": "Erupção Solar",
+          "description": "Inflicts Burn for 2 turns.",
+          "descriptionPt": "Aplica Queimadura por 2 turnos."
+        }
+      }
+    },
+    "c_aurenna_solara": {
+      "name": "Solara",
+      "rarity": "RARE",
+      "region": "ECLIPSE_CITADEL",
+      "baseAttack": 336,
+      "maxHealth": 1045,
+      "defense": 92,
+      "speed": 92,
+      "critChance": 0.21,
+      "skills": {
+        "s_solara_pierce": {
+          "effectType": "DOUBLE_STRIKE",
+          "value": 2.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "SWORD": 2 },
+          "shortName": "Twin Horizon",
+          "shortNamePt": "Horizonte Gêmeo",
+          "description": "Strikes twice (Double Strike ×2) across diagonal lanes.",
+          "descriptionPt": "Ataca duas vezes (Golpe Duplo ×2) nas faixas diagonais."
+        },
+        "s_solara_siphon": {
+          "effectType": "LIFESTEAL",
+          "value": 0.25,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1, "VENOM": 1 },
+          "shortName": "Starlit Ebb",
+          "shortNamePt": "Refluxo Estelar",
+          "description": "Drains 25% of damage dealt as Lifesteal.",
+          "descriptionPt": "Drena 25% do dano causado como Roubo de Vida."
+        }
+      }
+    },
+    "c_aurenna_celestior": {
+      "name": "Celestior",
+      "rarity": "EPIC",
+      "region": "ECLIPSE_CITADEL",
+      "baseAttack": 408,
+      "maxHealth": 1240,
+      "defense": 110,
+      "speed": 100,
+      "critChance": 0.25,
+      "skills": {
+        "s_celestior_nova": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.3,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1, "BLEED": 1 },
+          "shortName": "Stardust Dive",
+          "shortNamePt": "Mergulho Estelar",
+          "description": "Deals +30% bonus strike damage.",
+          "descriptionPt": "Causa +30% de dano bônus."
+        },
+        "s_celestior_crown": {
+          "effectType": "PIERCE_DEFENSE",
+          "value": 0.5,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_AURENNA": 1, "SWORD": 1 },
+          "shortName": "Zero Distance",
+          "shortNamePt": "Distância Zero",
+          "description": "Auren'nna Exclusive: Pierces 50% of enemy Defense.",
+          "descriptionPt": "Exclusiva de Auren'nna: Perfura 50% da Defesa inimiga."
+        },
+        "s_celestior_astral_breach": {
+          "effectType": "DIRECT_BREACH_STRIKE",
+          "value": 0.52,
+          "unlockStar": 4,
+          "requiredSymbols": { "LIGHTNING": 1, "SWORD": 2 },
+          "shortName": "Constellation Breach",
+          "shortNamePt": "Brecha da Constelação",
+          "description": "★4 Awakened (3 Runes): Unleashes +52% Direct Breach through open lanes.",
+          "descriptionPt": "★4 Despertar (3 Runas): Desencadeia +52% de Brecha Direta em faixas livres."
+        }
+      }
+    },
+    "c_aurenna_valeria": {
+      "name": "Valeria",
+      "rarity": "EPIC",
+      "region": "ECLIPSE_CITADEL",
+      "baseAttack": 0,
+      "maxHealth": 1605,
+      "defense": 134,
+      "speed": 86,
+      "critChance": 0.2,
+      "skills": {
+        "s_valeria_ward": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.22,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 1 },
+          "shortName": "Astrolabe Aegis",
+          "shortNamePt": "Égide do Astrolábio",
+          "description": "Pure Support: Grants +22% max HP Shield to adjacent allies (← →).",
+          "descriptionPt": "Suporte Puro: Concede Escudo de +22% do HP máx. aos aliados adjacentes (← →)."
+        },
+        "s_valeria_crown": {
+          "effectType": "SWAP_POSITIONS",
+          "value": 0.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_AURENNA": 1, "LIGHTNING": 1 },
+          "shortName": "Charted Destiny",
+          "shortNamePt": "Destino Cartografado",
+          "description": "Auren'nna Exclusive (Pure Support): Realigns the opposing foe into an adjacent lane without attacking.",
+          "descriptionPt": "Exclusiva de Auren'nna (Suporte Puro): Realinha o oponente à frente para uma faixa adjacente sem atacar."
+        },
+        "s_valeria_eclipse_chart": {
+          "effectType": "CLEANSE_BUFF_ADJACENT_ATK",
+          "value": 0.14,
+          "unlockStar": 4,
+          "requiredSymbols": { "SHIELD": 1, "LIGHTNING": 1, "FLAME": 1 },
+          "shortName": "Eclipse Alignment",
+          "shortNamePt": "Alinhamento do Eclipse",
+          "description": "★4 Awakened (3 Runes): Purifies debuffs and grants +14% ATK to adjacent allies (← →).",
+          "descriptionPt": "★4 Despertar (3 Runas): Purifica debuffs e concede +14% ATK aos aliados adjacentes (← →)."
+        }
+      }
+    },
+    "c_aurenna_kaelith": {
+      "name": "Kaelith",
+      "rarity": "EPIC",
+      "region": "ECLIPSE_CITADEL",
+      "baseAttack": 412,
+      "maxHealth": 1265,
+      "defense": 114,
+      "speed": 94,
+      "critChance": 0.23,
+      "skills": {
+        "s_kaelith_burn": {
+          "effectType": "SWAP_POSITIONS",
+          "value": 1.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1, "FLAME": 1 },
+          "shortName": "Rift Swap",
+          "shortNamePt": "Troca de Fenda",
+          "description": "Deals +24% ATK impact and swaps the struck enemy into an adjacent lane.",
+          "descriptionPt": "Causa +24% de impacto (ATK) e troca o inimigo atingido para uma faixa adjacente."
+        },
+        "s_kaelith_crown": {
+          "effectType": "DIRECT_BREACH_STRIKE",
+          "value": 0.44,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_AURENNA": 1, "SWORD": 1 },
+          "shortName": "Rift Collapse",
+          "shortNamePt": "Colapso da Fenda",
+          "description": "Auren'nna Exclusive: Deals +44% Direct Breach through open lanes.",
+          "descriptionPt": "Exclusiva de Auren'nna: Causa +44% de Brecha Direta por faixas livres."
+        },
+        "s_kaelith_folded_cut": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.56,
+          "unlockStar": 4,
+          "requiredSymbols": { "LIGHTNING": 1, "FLAME": 1, "SWORD": 1 },
+          "shortName": "Folded Sky Severance",
+          "shortNamePt": "Corte do Céu Dobrado",
+          "description": "★4 Awakened (3 Runes): Deals +56% rift-execution bonus damage.",
+          "descriptionPt": "★4 Despertar (3 Runas): Causa +56% de dano bônus de execução dimensional."
+        }
+      }
+    },
+    "c_aurenna_seraphiel": {
+      "name": "Seraphiel",
+      "rarity": "LEGENDARY",
+      "region": "ECLIPSE_CITADEL",
+      "baseAttack": 468,
+      "maxHealth": 1495,
+      "defense": 136,
+      "speed": 94,
+      "critChance": 0.26,
+      "skills": {
+        "s_seraphiel_pierce": {
+          "effectType": "PIERCE_DEFENSE",
+          "value": 0.4,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1, "SWORD": 1 },
+          "shortName": "Starbridge Lance",
+          "shortNamePt": "Lança Ponte-Estelar",
+          "description": "Pierces 40% of enemy Defense.",
+          "descriptionPt": "Perfura 40% da Defesa inimiga."
+        },
+        "s_seraphiel_crown": {
+          "effectType": "BUFF_ADJACENT_ATK",
+          "value": 0.15,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_AURENNA": 1, "LIGHTNING": 1 },
+          "shortName": "Bridge of Eight",
+          "shortNamePt": "Ponte dos Oito",
+          "description": "Auren'nna Exclusive: Empowers adjacent allies (← →) with +15% ATK.",
+          "descriptionPt": "Exclusiva de Auren'nna: Concede +15% ATK aos aliados adjacentes (← →)."
+        },
+        "s_seraphiel_horizon_lance": {
+          "effectType": "DIRECT_BREACH_STRIKE",
+          "value": 0.58,
+          "unlockStar": 5,
+          "requiredSymbols": { "LIGHTNING": 1, "SWORD": 2 },
+          "shortName": "Eight-Crown Horizon Spear",
+          "shortNamePt": "Lança das Oito Coroas",
+          "description": "★5 Awakened (3 Runes): Unleashes +58% Direct Breach through open lanes.",
+          "descriptionPt": "★5 Despertar (3 Runas): Desencadeia +58% de Brecha Direta em faixas livres."
+        }
+      }
+    },
+    "c_aurenna_nyxion": {
+      "name": "Nyxion",
+      "rarity": "LEGENDARY",
+      "region": "ECLIPSE_CITADEL",
+      "baseAttack": 476,
+      "maxHealth": 1460,
+      "defense": 130,
+      "speed": 102,
+      "critChance": 0.28,
+      "skills": {
+        "s_nyxion_nova": {
+          "effectType": "DOUBLE_STRIKE",
+          "value": 2.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1, "FLAME": 1 },
+          "shortName": "Eclipse Dive",
+          "shortNamePt": "Mergulho do Eclipse",
+          "description": "Strikes twice (Double Strike ×2) across diagonal lanes.",
+          "descriptionPt": "Ataca duas vezes (Golpe Duplo ×2) nas faixas diagonais."
+        },
+        "s_nyxion_crown": {
+          "effectType": "DIRECT_BREACH_STRIKE",
+          "value": 0.5,
+          "unlockStar": 1,
+          "requiredSymbols": { "CROWN_AURENNA": 1, "SWORD": 1 },
+          "shortName": "Horizon Shatter",
+          "shortNamePt": "Estilhaço do Horizonte",
+          "description": "Auren'nna Exclusive: Unleashes +50% Direct Breach across the arena.",
+          "descriptionPt": "Exclusiva de Auren'nna: Libera +50% de Brecha Direta pela arena."
+        },
+        "s_nyxion_twilight_rend": {
+          "effectType": "PIERCE_DEFENSE",
+          "value": 0.62,
+          "unlockStar": 5,
+          "requiredSymbols": { "LIGHTNING": 1, "FLAME": 1, "SWORD": 1 },
+          "shortName": "Twilight Horizon Rend",
+          "shortNamePt": "Rasgo do Crepúsculo",
+          "description": "★5 Awakened (3 Runes): Ignores 62% of enemy Defense.",
+          "descriptionPt": "★5 Despertar (3 Runas): Ignora 62% da Defesa inimiga."
+        }
+      }
+    },
+    "c_collector_unetik": {
+      "name": "The Erased Pillar",
+      "rarity": "COLLECTOR",
+      "region": "VOLCANIC_FORGE",
+      "baseAttack": 518,
+      "maxHealth": 1740,
+      "defense": 160,
+      "speed": 88,
+      "critChance": 0.27,
+      "skills": {
+        "s_unetik_scorch": {
+          "effectType": "PIERCE_DEFENSE",
+          "value": 0.48,
+          "unlockStar": 1,
+          "requiredSymbols": { "SWORD": 2 },
+          "shortName": "Forgotten Foundation",
+          "shortNamePt": "Fundação Esquecida",
+          "description": "Pierces 48% of enemy Defense.",
+          "descriptionPt": "Perfura 48% da Defesa inimiga."
+        },
+        "s_unetik_crown": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.56,
+          "unlockStar": 2,
+          "requiredSymbols": { "CROWN_KAELOR": 1, "FLAME": 1, "SWORD": 1 },
+          "shortName": "Expunged Seal",
+          "shortNamePt": "Selo Apagado",
+          "description": "★2 Kael'or Supreme (3 Runes): Deals +56% primordial strike damage across all lanes.",
+          "descriptionPt": "★2 Supremo de Kael'or (3 Runas): Causa +56% de dano primordial em todas as faixas."
+        },
+        "s_unetik_molten_breach": {
+          "effectType": "PIERCE_AND_BURN",
+          "value": 0.62,
+          "unlockStar": 4,
+          "requiredSymbols": { "FLAME": 2, "SWORD": 1 },
+          "shortName": "Obelisk Meltdown",
+          "shortNamePt": "Fusão do Obelisco",
+          "description": "★4 Awakened (3 Runes): Pierces 62% Defense and inflicts Burn for 2 turns.",
+          "descriptionPt": "★4 Despertar (3 Runas): Perfura 62% da Defesa e aplica Queimadura por 2 turnos."
+        },
+        "s_unetik_erased_titan": {
+          "effectType": "DIRECT_BREACH_STRIKE",
+          "value": 0.78,
+          "unlockStar": 5,
+          "requiredSymbols": { "CROWN_KAELOR": 1, "FLAME": 1, "SWORD": 1, "SHIELD": 1 },
+          "shortName": "Un'Etik Cataclysm",
+          "shortNamePt": "Cataclismo de Un'Etik",
+          "description": "★5 Primordial Apex (4 Runes): Unleashes +78% Direct Breach across the battlefield.",
+          "descriptionPt": "★5 Ápice Primordial (4 Runas): Libera +78% de Brecha Direta pelo campo."
+        }
+      }
+    },
+    "c_collector_eethareal": {
+      "name": "Paradox of Eethareal",
+      "rarity": "COLLECTOR",
+      "region": "GLACIAL_ABYSS",
+      "baseAttack": 512,
+      "maxHealth": 1760,
+      "defense": 164,
+      "speed": 92,
+      "critChance": 0.28,
+      "skills": {
+        "s_eethareal_drain": {
+          "effectType": "LIFESTEAL",
+          "value": 0.48,
+          "unlockStar": 1,
+          "requiredSymbols": { "VENOM": 2 },
+          "shortName": "Refracted Reality",
+          "shortNamePt": "Realidade Refratada",
+          "description": "Drains 48% of damage dealt as Lifesteal.",
+          "descriptionPt": "Drena 48% do dano causado como Roubo de Vida."
+        },
+        "s_eethareal_crown": {
+          "effectType": "WEAKEN_TARGET",
+          "value": 0.34,
+          "unlockStar": 2,
+          "requiredSymbols": { "CROWN_NAEVRIS": 1, "SHIELD": 1, "FREEZE": 1 },
+          "shortName": "Impossible Frequency",
+          "shortNamePt": "Frequência Impossível",
+          "description": "★2 Nae'vris Supreme (3 Runes): Crushes enemy ATK by -34%.",
+          "descriptionPt": "★2 Supremo de Nae'vris (3 Runas): Reduz o ATK inimigo em -34%."
+        },
+        "s_eethareal_paradox_lock": {
+          "effectType": "FREEZE_TARGET",
+          "value": 1.0,
+          "unlockStar": 4,
+          "requiredSymbols": { "FREEZE": 2, "SHIELD": 1 },
+          "shortName": "Absolute Zero Paradox",
+          "shortNamePt": "Paradoxo Zero Absoluto",
+          "description": "★4 Awakened (3 Runes): Freezes struck foes for 1 turn (+15% Glacial Shatter).",
+          "descriptionPt": "★4 Despertar (3 Runas): Congela inimigos por 1 turno (+15% Estilhaço)."
+        },
+        "s_eethareal_prism_shatter": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.78,
+          "unlockStar": 5,
+          "requiredSymbols": { "CROWN_NAEVRIS": 1, "FREEZE": 1, "VENOM": 1, "SWORD": 1 },
+          "shortName": "Prism Lawbreaker",
+          "shortNamePt": "Quebra-Lei Prismático",
+          "description": "★5 Primordial Apex (4 Runes): Deals +78% void-shattering bonus damage.",
+          "descriptionPt": "★5 Ápice Primordial (4 Runas): Causa +78% de dano abissal bônus."
+        }
+      }
+    },
+    "c_collector_rupture": {
+      "name": "The First Fracture",
+      "rarity": "COLLECTOR",
+      "region": "STORM_PEAKS",
+      "baseAttack": 526,
+      "maxHealth": 1710,
+      "defense": 156,
+      "speed": 98,
+      "critChance": 0.29,
+      "skills": {
+        "s_rupture_venom": {
+          "effectType": "POISON_TARGET",
+          "value": 3.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "VENOM": 2 },
+          "shortName": "Discordant Essence",
+          "shortNamePt": "Essência Discordante",
+          "description": "Applies +3 Venom stacks bypassing all Shields.",
+          "descriptionPt": "Aplica +3 acúmulos de Veneno ignorando todos os Escudos."
+        },
+        "s_rupture_crown": {
+          "effectType": "BUFF_ADJACENT_ATK",
+          "value": 0.18,
+          "unlockStar": 2,
+          "requiredSymbols": { "CROWN_THAELMORA": 1, "LIGHTNING": 1, "SHIELD": 1 },
+          "shortName": "Primordial Convergence",
+          "shortNamePt": "Convergência Primordial",
+          "description": "★2 Th'aelmora Supreme (3 Runes): Empowers adjacent allies (← →) with +18% ATK.",
+          "descriptionPt": "★2 Supremo de Th'aelmora (3 Runas): Concede +18% ATK aos aliados adjacentes (← →)."
+        },
+        "s_rupture_rift_bleed": {
+          "effectType": "BLEED_TARGET",
+          "value": 4.0,
+          "unlockStar": 4,
+          "requiredSymbols": { "VENOM": 1, "BLEED": 1, "LIGHTNING": 1 },
+          "shortName": "Splintering Tide",
+          "shortNamePt": "Maré Estilhaçada",
+          "description": "★4 Awakened (3 Runes): Inflicts +4 Bleed stacks ripping through enemy defenses.",
+          "descriptionPt": "★4 Despertar (3 Runas): Aplica +4 acúmulos de Sangramento nos inimigos."
+        },
+        "s_rupture_eight_essences": {
+          "effectType": "DOUBLE_STRIKE",
+          "value": 2.0,
+          "unlockStar": 5,
+          "requiredSymbols": { "CROWN_THAELMORA": 1, "LIGHTNING": 1, "FLAME": 1, "SWORD": 1 },
+          "shortName": "Eight-Essence Rupture",
+          "shortNamePt": "Ruptura das Oito Essências",
+          "description": "★5 Primordial Apex (4 Runes): Unleashes a Double Strike (×2) across every lane.",
+          "descriptionPt": "★5 Ápice Primordial (4 Runas): Desfere Golpe Duplo (×2) em todas as faixas."
+        }
+      }
+    },
+    "col_aldreen_vaelmir": {
+      "name": "Sovyr'al",
+      "rarity": "COLLECTOR",
+      "region": "IDENTITY_SANCTUM",
+      "baseAttack": 510,
+      "maxHealth": 1740,
+      "defense": 160,
+      "speed": 92,
+      "critChance": 0.24,
+      "skills": {
+        "s_vaelmir_1": {
+          "effectType": "BLEED_TARGET",
+          "value": 3.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "BLEED": 2, "LIGHTNING": 1 },
+          "shortName": "First-Name Seal",
+          "shortNamePt": "Selo do Primeiro Nome",
+          "description": "Inflicts deep Bleed (+3 stacks) and carves open the foe's lineage guard.",
+          "descriptionPt": "Aplica Sangramento profundo (+3 acúmulos) e abre a guarda da linhagem inimiga."
+        },
+        "s_vaelmir_crown": {
+          "effectType": "BLOOD_SIPHON",
+          "value": 0.46,
+          "unlockStar": 2,
+          "requiredSymbols": { "CROWN_ALDREEN": 1, "BLEED": 1, "SWORD": 1 },
+          "shortName": "Verdict of Crimson Siphon",
+          "shortNamePt": "Sifão Soberano de Al'dreen",
+          "description": "★2 Al'dreen Supreme (3 Runes): Crimson Siphon — inflicts Bleed, drains 46% dmg (+12%/Bleed), and turns overheal into Blood Shield.",
+          "descriptionPt": "★2 Suprema Al'dreen (3 Runas): Sifão Carmesim — aplica Sangramento, drena 46% do dano (+12%/Sangr.) e converte excesso em Escudo de Sangue."
+        },
+        "s_vaelmir_stun": {
+          "effectType": "STUN_TARGET",
+          "value": 1.0,
+          "unlockStar": 4,
+          "requiredSymbols": { "CROWN_ALDREEN": 1, "LIGHTNING": 1, "SHIELD": 1 },
+          "shortName": "Still Mirror",
+          "shortNamePt": "Espelho Imóvel",
+          "description": "★4 Al'dreen Awakened (3 Runes): Stuns the target for 1 turn by sealing its name.",
+          "descriptionPt": "★4 Despertar Al'dreen (3 Runas): Atordoa o alvo por 1 turno ao selar seu nome."
+        },
+        "s_vaelmir_mirror_verdict": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.78,
+          "unlockStar": 5,
+          "requiredSymbols": { "CROWN_ALDREEN": 1, "BLEED": 1, "LIGHTNING": 1, "SWORD": 1 },
+          "shortName": "Sovereign First-Name",
+          "shortNamePt": "Veredito do Primeiro Nome",
+          "description": "★5 Primordial Apex (4 Runes): Deals +78% cataclysmic lineage damage across all targeted lanes.",
+          "descriptionPt": "★5 Ápice Primordial (4 Runas): Causa +78% de dano catastrófico em todas as faixas atingidas."
+        }
+      }
+    },
+    "leg_aldreen_dravenkor": {
+      "name": "Balthor",
+      "rarity": "LEGENDARY",
+      "region": "IDENTITY_SANCTUM",
+      "baseAttack": 462,
+      "maxHealth": 1520,
+      "defense": 142,
+      "speed": 86,
+      "critChance": 0.22,
+      "skills": {
+        "s_dravenkor_1": {
+          "effectType": "BLOOD_SIPHON",
+          "value": 0.36,
+          "unlockStar": 1,
+          "requiredSymbols": { "SWORD": 1, "BLEED": 2 },
+          "shortName": "Sovereign Blood-Drink",
+          "shortNamePt": "Sorvo do Soberano",
+          "description": "Crimson Siphon: Inflicts Bleed, drains 36% dmg (+12%/Bleed), and converts overheal into Blood Shield.",
+          "descriptionPt": "Sifão Carmesim: Aplica Sangramento, drena 36% do dano (+12%/Sangr.) e converte excesso em Escudo de Sangue."
+        },
+        "s_dravenkor_crown": {
+          "effectType": "DOUBLE_STRIKE",
+          "value": 1.0,
+          "unlockStar": 2,
+          "requiredSymbols": { "CROWN_ALDREEN": 1, "SWORD": 1 },
+          "shortName": "Sovereign Twin-Slash",
+          "shortNamePt": "Golpe Duplo Soberano",
+          "description": "Al'dreen Exclusive: Executes a Double Strike (×2) with ancestral blood-forged greatswords.",
+          "descriptionPt": "Exclusiva Al'dreen: Executa Golpe Duplo (×2) com lâminas ancestrais forjadas em sangue."
+        },
+        "s_dravenkor_blood_oath": {
+          "effectType": "LIFESTEAL",
+          "value": 0.42,
+          "unlockStar": 4,
+          "requiredSymbols": { "BLEED": 1, "SWORD": 1 },
+          "shortName": "Crimson Lineage Drain",
+          "shortNamePt": "Sede da Linhagem",
+          "description": "★4 Awakened (2 Runes): Vampiric mastery drains 42% of damage dealt as Lifesteal.",
+          "descriptionPt": "★4 Despertar (2 Runas): Maestria vampírica drena 42% do dano causado como Roubo de Vida."
+        },
+        "s_dravenkor_blood_crest": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.64,
+          "unlockStar": 5,
+          "requiredSymbols": { "BLEED": 1, "SWORD": 1, "FLAME": 1 },
+          "shortName": "Crimson Crest Cleave",
+          "shortNamePt": "Talho do Brasão Carmesim",
+          "description": "★5 Awakened (3 Runes): Deals +64% primordial lineage strike damage.",
+          "descriptionPt": "★5 Despertar (3 Runas): Causa +64% de dano primordial da linhagem no golpe."
+        }
+      }
+    },
+    "leg_aldreen_seraphina": {
+      "name": "Solenne",
+      "rarity": "LEGENDARY",
+      "region": "IDENTITY_SANCTUM",
+      "baseAttack": 436,
+      "maxHealth": 1545,
+      "defense": 148,
+      "speed": 94,
+      "critChance": 0.18,
+      "skills": {
+        "s_seraphina_1": {
+          "effectType": "HEAL_ADJACENT",
+          "value": 0.2,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 2 },
+          "shortName": "Restoring Archive",
+          "shortNamePt": "Arquivo Restaurador",
+          "description": "Heals adjacent allies (← →) for 20% of their Max HP.",
+          "descriptionPt": "Cura aliados adjacentes (← →) em 20% da Vida Máxima."
+        },
+        "s_seraphina_crown": {
+          "effectType": "BLOOD_SIPHON",
+          "value": 0.34,
+          "unlockStar": 2,
+          "requiredSymbols": { "CROWN_ALDREEN": 1, "BLEED": 1 },
+          "shortName": "Crimson Archive Siphon",
+          "shortNamePt": "Sifão do Arquivo Rubro",
+          "description": "Al'dreen Exclusive: Crimson Siphon — inflicts Bleed, drains 34% dmg (+12%/Bleed), and turns overheal into Blood Shield.",
+          "descriptionPt": "Exclusiva Al'dreen: Sifão Carmesim — aplica Sangramento, drena 34% do dano (+12%/Sangr.) e gera Escudo de Sangue."
+        },
+        "s_seraphina_blood_seal": {
+          "effectType": "LIFESTEAL",
+          "value": 0.4,
+          "unlockStar": 4,
+          "requiredSymbols": { "BLEED": 1, "SHIELD": 1 },
+          "shortName": "Crimson Seal Drain",
+          "shortNamePt": "Selo Vampírico",
+          "description": "★4 Awakened (2 Runes): Drains 40% of damage dealt as vampiric Lifesteal.",
+          "descriptionPt": "★4 Despertar (2 Runas): Drena 40% do dano causado como Roubo de Vida vampírico."
+        },
+        "s_seraphina_seal_absolution": {
+          "effectType": "CLEANSE_HEAL_ADJACENT",
+          "value": 0.32,
+          "unlockStar": 5,
+          "requiredSymbols": { "SHIELD": 2, "LIGHTNING": 1 },
+          "shortName": "Archive Absolution",
+          "shortNamePt": "Absolvição do Arquivo",
+          "description": "★5 Awakened (3 Runes): Purifies all debuffs and heals adjacent allies (← →) for 32% Max HP.",
+          "descriptionPt": "★5 Despertar (3 Runas): Purifica todos os debuffs e cura aliados adjacentes (← →) em 32% do HP máx."
+        }
+      }
+    },
+    "leg_aldreen_kaelvorn": {
+      "name": "Rhovan",
+      "rarity": "LEGENDARY",
+      "region": "IDENTITY_SANCTUM",
+      "baseAttack": 468,
+      "maxHealth": 1465,
+      "defense": 132,
+      "speed": 97,
+      "critChance": 0.25,
+      "skills": {
+        "s_kaelvorn_1": {
+          "effectType": "DIRECT_BREACH_STRIKE",
+          "value": 0.38,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1, "SWORD": 2 },
+          "shortName": "Fracture Halberd",
+          "shortNamePt": "Alabarda da Fratura",
+          "description": "Surges through open lanes for +38% Direct Breach damage to the Evoker.",
+          "descriptionPt": "Avança pelas brechas causando +38% de dano direto ao Evocador inimigo."
+        },
+        "s_kaelvorn_crown": {
+          "effectType": "BLOOD_SIPHON",
+          "value": 0.38,
+          "unlockStar": 2,
+          "requiredSymbols": { "CROWN_ALDREEN": 1, "BLEED": 1 },
+          "shortName": "Ninth Warden's Siphon",
+          "shortNamePt": "Sifão do Nono Guardião",
+          "description": "Al'dreen Exclusive: Crimson Siphon — inflicts Bleed, drains 38% dmg (+12%/Bleed), and turns overheal into Blood Shield.",
+          "descriptionPt": "Exclusiva Al'dreen: Sifão Carmesim — aplica Sangramento, drena 38% do dano (+12%/Sangr.) e gera Escudo de Sangue."
+        },
+        "s_kaelvorn_ninth_verdict": {
+          "effectType": "PIERCE_DEFENSE",
+          "value": 0.58,
+          "unlockStar": 5,
+          "requiredSymbols": { "LIGHTNING": 1, "SWORD": 1, "BLEED": 1 },
+          "shortName": "Ninth Verdict",
+          "shortNamePt": "Nono Veredito",
+          "description": "★5 Awakened (3 Runes): Pierces 58% of enemy Defense with the Ninth Warden's halberd.",
+          "descriptionPt": "★5 Despertar (3 Runas): Perfura 58% da Defesa inimiga com a alabarda do Nono Guardião."
+        }
+      }
+    },
+    "leg_aldreen_malakor": {
+      "name": "Malakor",
+      "rarity": "LEGENDARY",
+      "region": "IDENTITY_SANCTUM",
+      "baseAttack": 446,
+      "maxHealth": 1560,
+      "defense": 150,
+      "speed": 82,
+      "critChance": 0.19,
+      "skills": {
+        "s_malakor_1": {
+          "effectType": "BLOOD_SIPHON",
+          "value": 0.3,
+          "unlockStar": 1,
+          "requiredSymbols": { "BLEED": 1, "SHIELD": 1 },
+          "shortName": "Inquisitor's Siphon",
+          "shortNamePt": "Sifão do Inquisidor",
+          "description": "Crimson Siphon: Inflicts Bleed, drains 30% dmg (+12%/Bleed), and converts overheal into Blood Shield.",
+          "descriptionPt": "Sifão Carmesim: Aplica Sangramento, drena 30% do dano (+12%/Sangr.) e converte excesso em Escudo de Sangue."
+        },
+        "s_malakor_shackle_weaken": {
+          "effectType": "WEAKEN_TARGET",
+          "value": 0.2,
+          "unlockStar": 2,
+          "requiredSymbols": { "SHIELD": 1, "BLEED": 1 },
+          "shortName": "Chain of Oblivion",
+          "shortNamePt": "Grilhão do Esquecimento",
+          "description": "★2 Awakened (2 Runes): Binds the enemy's crest, reducing its ATK by -20%.",
+          "descriptionPt": "★2 Despertar (2 Runas): Acorrenta o brasão inimigo, reduzindo seu ATK em -20%."
+        },
+        "s_malakor_crown": {
+          "effectType": "STUN_TARGET",
+          "value": 1.0,
+          "unlockStar": 4,
+          "requiredSymbols": { "CROWN_ALDREEN": 1, "LIGHTNING": 1 },
+          "shortName": "Judgment of Three Crowns",
+          "shortNamePt": "Juízo das Três Coroas",
+          "description": "★4 Al'dreen Exclusive: Stuns the opposing enemy for 1 turn and weakens ATK by -12%.",
+          "descriptionPt": "★4 Exclusiva Al'dreen: Atordoa o inimigo oposto por 1 turno e reduz seu ATK em -12%."
+        },
+        "s_malakor_crimson_feast": {
+          "effectType": "LIFESTEAL",
+          "value": 0.45,
+          "unlockStar": 5,
+          "requiredSymbols": { "BLEED": 2, "SWORD": 1 },
+          "shortName": "Abyssal Crown Drain",
+          "shortNamePt": "Banquete da Coroa Rubra",
+          "description": "★5 Awakened (3 Runes): Unleashes Malakor's true thirst, draining 45% of damage dealt as Lifesteal.",
+          "descriptionPt": "★5 Despertar (3 Runas): Libera a sede real de Malakor, drenando 45% do dano como Roubo de Vida."
+        }
+      }
+    },
+    "ep_aldreen_nyssara": {
+      "name": "Zelira",
+      "rarity": "EPIC",
+      "region": "IDENTITY_SANCTUM",
+      "baseAttack": 402,
+      "maxHealth": 1310,
+      "defense": 116,
+      "speed": 95,
+      "critChance": 0.23,
+      "skills": {
+        "s_nyssara_1": {
+          "effectType": "BLEED_TARGET",
+          "value": 2.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "BLEED": 2 },
+          "shortName": "Blood-Sabre Slash",
+          "shortNamePt": "Corte do Sabre Rubro",
+          "description": "Inflicts Bleed (+2 stacks) with curved crimson vampiric blades.",
+          "descriptionPt": "Aplica Sangramento (+2 acúmulos) com sabres vampíricos curvos de sangue."
+        },
+        "s_nyssara_crown": {
+          "effectType": "BLOOD_SIPHON",
+          "value": 0.34,
+          "unlockStar": 2,
+          "requiredSymbols": { "CROWN_ALDREEN": 1, "BLEED": 1 },
+          "shortName": "Vampiric Siphon Waltz",
+          "shortNamePt": "Valsa do Sifão Vampírico",
+          "description": "Al'dreen Exclusive: Crimson Siphon — inflicts Bleed, drains 34% dmg (+12%/Bleed), and turns overheal into Blood Shield.",
+          "descriptionPt": "Exclusiva Al'dreen: Sifão Carmesim — aplica Sangramento, drena 34% do dano (+12%/Sangr.) e gera Escudo de Sangue."
+        },
+        "s_nyssara_crimson_thirst": {
+          "effectType": "LIFESTEAL",
+          "value": 0.42,
+          "unlockStar": 5,
+          "requiredSymbols": { "BLEED": 1, "LIGHTNING": 1 },
+          "shortName": "Sanguine Feast",
+          "shortNamePt": "Sede dos Sabres",
+          "description": "★5 Awakened (2 Runes): Vampiric frenzy drains 42% of damage dealt as Lifesteal.",
+          "descriptionPt": "★5 Despertar (2 Runas): Frenesi vampírico drena 42% do dano causado como Roubo de Vida."
+        }
+      }
+    },
+    "ep_aldreen_torvash": {
+      "name": "Torvash",
+      "rarity": "EPIC",
+      "region": "IDENTITY_SANCTUM",
+      "baseAttack": 376,
+      "maxHealth": 1445,
+      "defense": 140,
+      "speed": 74,
+      "critChance": 0.12,
+      "skills": {
+        "s_torvash_1": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.21,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 2 },
+          "shortName": "Crest Rampart",
+          "shortNamePt": "Muralha do Brasão",
+          "description": "Grants +21% max HP Shield to adjacent allies (← →).",
+          "descriptionPt": "Concede +21% do HP máx. em Escudo aos aliados adjacentes (← →)."
+        },
+        "s_torvash_crown": {
+          "effectType": "BUFF_ADJACENT_ATK",
+          "value": 0.2,
+          "unlockStar": 2,
+          "requiredSymbols": { "CROWN_ALDREEN": 1, "LIGHTNING": 1 },
+          "shortName": "Unbroken Oath",
+          "shortNamePt": "Juramento Inquebrável",
+          "description": "Al'dreen Exclusive: Bolsters adjacent allies (← →) with +20% ATK.",
+          "descriptionPt": "Exclusiva Al'dreen: Reforça aliados adjacentes (← →) com +20% ATQ."
+        },
+        "s_torvash_crimson_vanguard": {
+          "effectType": "CLEANSE_HEAL_ADJACENT",
+          "value": 0.28,
+          "unlockStar": 4,
+          "requiredSymbols": { "SHIELD": 2, "SWORD": 1 },
+          "shortName": "Crimson Banner Decree",
+          "shortNamePt": "Decreto do Estandarte",
+          "description": "★4 Awakened (3 Runes): Purifies all debuffs and restores 28% max HP to adjacent allies (← →).",
+          "descriptionPt": "★4 Despertar (3 Runas): Purifica todos os debuffs e restaura 28% do HP máx. dos aliados adjacentes (← →)."
+        }
+      }
+    },
+    "ep_aldreen_lyraen": {
+      "name": "Tessara",
+      "rarity": "EPIC",
+      "region": "IDENTITY_SANCTUM",
+      "baseAttack": 386,
+      "maxHealth": 1365,
+      "defense": 124,
+      "speed": 88,
+      "critChance": 0.16,
+      "skills": {
+        "s_lyraen_1": {
+          "effectType": "BLOOD_SIPHON",
+          "value": 0.3,
+          "unlockStar": 1,
+          "requiredSymbols": { "BLEED": 2 },
+          "shortName": "Crimson Thread Siphon",
+          "shortNamePt": "Sifão do Fio Rubro",
+          "description": "Crimson Siphon: Inflicts Bleed, drains 30% dmg (+12%/Bleed), and turns overheal into Blood Shield.",
+          "descriptionPt": "Sifão Carmesim: Aplica Sangramento, drena 30% do dano (+12%/Sangr.) e converte excesso em Escudo de Sangue."
+        },
+        "s_lyraen_crown": {
+          "effectType": "HEAL_ADJACENT",
+          "value": 0.18,
+          "unlockStar": 2,
+          "requiredSymbols": { "CROWN_ALDREEN": 1, "SHIELD": 1 },
+          "shortName": "Chalice of Lineage",
+          "shortNamePt": "Cálice da Linhagem",
+          "description": "Al'dreen Exclusive: Heals adjacent allies for 18% of Max HP.",
+          "descriptionPt": "Exclusiva Al'dreen: Cura aliados adjacentes em 18% da Vida Máxima."
+        },
+        "s_lyraen_chalice_drain": {
+          "effectType": "LIFESTEAL",
+          "value": 0.38,
+          "unlockStar": 4,
+          "requiredSymbols": { "BLEED": 1, "SHIELD": 1 },
+          "shortName": "Crimson Chalice Leech",
+          "shortNamePt": "Sorvo do Cálice Carmesim",
+          "description": "★4 Awakened (2 Runes): Drains 38% of damage dealt as vampiric Lifesteal.",
+          "descriptionPt": "★4 Despertar (2 Runas): Drena 38% do dano causado como Roubo de Vida vampírico."
+        }
+      }
+    },
+    "ep_aldreen_bramwell": {
+      "name": "Gormund",
+      "rarity": "EPIC",
+      "region": "IDENTITY_SANCTUM",
+      "baseAttack": 396,
+      "maxHealth": 1380,
+      "defense": 132,
+      "speed": 79,
+      "critChance": 0.15,
+      "skills": {
+        "s_bramwell_1": {
+          "effectType": "PIERCE_AND_BURN",
+          "value": 0.38,
+          "unlockStar": 1,
+          "requiredSymbols": { "FLAME": 2 },
+          "shortName": "Porcelain Kiln",
+          "shortNamePt": "Forja de Porcelana",
+          "description": "Pierces 38% Defense and inflicts searing Burn (2 turns) with a molten rune-hammer.",
+          "descriptionPt": "Perfura 38% da Defesa e aplica Queimadura ardente (2 turnos) com o martelo rúnico incandescente."
+        },
+        "s_bramwell_crown": {
+          "effectType": "PIERCE_AND_BURN",
+          "value": 0.52,
+          "unlockStar": 2,
+          "requiredSymbols": { "CROWN_ALDREEN": 1, "SWORD": 1 },
+          "shortName": "Temper of Al'dreen",
+          "shortNamePt": "Têmpera de Al'dreen",
+          "description": "Al'dreen Exclusive: Pierces 52% of enemy Defense and sears foes with molten Burn (2 turns).",
+          "descriptionPt": "Exclusiva Al'dreen: Perfura 52% da Defesa inimiga e incendeia os alvos com Queimadura fundida (2 turnos)."
+        },
+        "s_bramwell_kiln_shatter": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.56,
+          "unlockStar": 4,
+          "requiredSymbols": { "FLAME": 2, "SWORD": 1 },
+          "shortName": "Red-Clay Cataclysm",
+          "shortNamePt": "Cataclismo da Argila Rubra",
+          "description": "★4 Awakened (3 Runes): Shatters molten clay seals for +56% heavy hammer damage.",
+          "descriptionPt": "★4 Despertar (3 Runes): Estilhaça selos incandescentes causando +56% de dano pesado de martelo."
+        }
+      }
+    },
+    "ep_aldreen_calyx": {
+      "name": "Drazek",
+      "rarity": "EPIC",
+      "region": "IDENTITY_SANCTUM",
+      "baseAttack": 408,
+      "maxHealth": 1280,
+      "defense": 112,
+      "speed": 96,
+      "critChance": 0.24,
+      "skills": {
+        "s_calyx_1": {
+          "effectType": "BLOOD_SIPHON",
+          "value": 0.32,
+          "unlockStar": 1,
+          "requiredSymbols": { "SWORD": 1, "BLEED": 1 },
+          "shortName": "Crimson Talon Feast",
+          "shortNamePt": "Banquete de Garras",
+          "description": "Crimson Siphon: Inflicts Bleed, drains 32% dmg (+12%/Bleed), and turns overheal into Blood Shield.",
+          "descriptionPt": "Sifão Carmesim: Aplica Sangramento, drena 32% do dano (+12%/Sangr.) e converte excesso em Escudo de Sangue."
+        },
+        "s_calyx_crown": {
+          "effectType": "DIRECT_BREACH_STRIKE",
+          "value": 0.42,
+          "unlockStar": 2,
+          "requiredSymbols": { "CROWN_ALDREEN": 1, "SWORD": 1 },
+          "shortName": "Sovereign Crest Swoop",
+          "shortNamePt": "Investida do Brasão",
+          "description": "Al'dreen Exclusive: Deals +42% Direct Breach damage to the enemy Evoker.",
+          "descriptionPt": "Exclusiva Al'dreen: Causa +42% de dano direto de brecha ao Evocador inimigo."
+        },
+        "s_calyx_mirror_rend": {
+          "effectType": "PIERCE_DEFENSE",
+          "value": 0.56,
+          "unlockStar": 4,
+          "requiredSymbols": { "BLEED": 1, "SWORD": 1, "LIGHTNING": 1 },
+          "shortName": "Mirror-Feather Rend",
+          "shortNamePt": "Rasgo das Plumas Espelhadas",
+          "description": "★4 Awakened (3 Runes): Mirrored talons shred 56% of enemy Defense.",
+          "descriptionPt": "★4 Despertar (3 Runas): Garras espelhadas dilaceram 56% da Defesa inimiga."
+        }
+      }
+    },
+    "r_aldreen_valen": {
+      "name": "Hadrian",
+      "rarity": "RARE",
+      "region": "IDENTITY_SANCTUM",
+      "baseAttack": 326,
+      "maxHealth": 1090,
+      "defense": 106,
+      "speed": 84,
+      "critChance": 0.16,
+      "skills": {
+        "s_valen_1": {
+          "effectType": "BONUS_DAMAGE",
+          "value": 0.26,
+          "unlockStar": 1,
+          "requiredSymbols": { "SWORD": 2 },
+          "shortName": "Gilded Plume Flare",
+          "shortNamePt": "Clarão de Plumas",
+          "description": "Amplifies strike damage by +26% in a blinding mirror fan.",
+          "descriptionPt": "Amplia o golpe em +26% com um leque ofuscante de espelhos."
+        },
+        "s_valen_2": {
+          "effectType": "PIERCE_AND_BURN",
+          "value": 0.26,
+          "unlockStar": 2,
+          "requiredSymbols": { "FLAME": 2 },
+          "shortName": "Heraldic Ember",
+          "shortNamePt": "Brasa Heráldica",
+          "description": "Pierces 26% Defense and inflicts Burn (2 turns) upon the struck foe.",
+          "descriptionPt": "Perfura 26% da Defesa e aplica Queimadura (2 turnos) no inimigo atingido."
+        }
+      }
+    },
+    "r_aldreen_mira": {
+      "name": "Noctra",
+      "rarity": "RARE",
+      "region": "IDENTITY_SANCTUM",
+      "baseAttack": 308,
+      "maxHealth": 1140,
+      "defense": 116,
+      "speed": 87,
+      "critChance": 0.13,
+      "skills": {
+        "s_mira_1": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.18,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 1, "LIGHTNING": 1 },
+          "shortName": "Stillwater Ward",
+          "shortNamePt": "Escudo do Lago-Espelho",
+          "description": "Grants +18% max HP Shield to adjacent allies (← →).",
+          "descriptionPt": "Concede +18% do HP máx. em Escudo aos aliados adjacentes (← →)."
+        },
+        "s_mira_2": {
+          "effectType": "WEAKEN_TARGET",
+          "value": 0.18,
+          "unlockStar": 2,
+          "requiredSymbols": { "VENOM": 1 },
+          "shortName": "Inverted Reflection",
+          "shortNamePt": "Reflexo Invertido",
+          "description": "Weakens the opposing foe by -18% ATK.",
+          "descriptionPt": "Enfraquece o inimigo oposto em -18% ATQ."
+        }
+      }
+    },
+    "r_aldreen_darius": {
+      "name": "Leander",
+      "rarity": "RARE",
+      "region": "IDENTITY_SANCTUM",
+      "baseAttack": 332,
+      "maxHealth": 1070,
+      "defense": 100,
+      "speed": 91,
+      "critChance": 0.19,
+      "skills": {
+        "s_darius_1": {
+          "effectType": "BLEED_TARGET",
+          "value": 2.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "BLEED": 1, "LIGHTNING": 1 },
+          "shortName": "Blood-Spear Thrust",
+          "shortNamePt": "Estocada da Lança Rubra",
+          "description": "Inflicts Bleed (+2 stacks) with a vampiric obsidian-silver spear.",
+          "descriptionPt": "Aplica Sangramento (+2 acúmulos) com sua lança vampírica de prata e obsidiana."
+        },
+        "s_darius_2": {
+          "effectType": "BLOOD_SIPHON",
+          "value": 0.28,
+          "unlockStar": 2,
+          "requiredSymbols": { "BLEED": 1, "SWORD": 1 },
+          "shortName": "Night-Guard Siphon",
+          "shortNamePt": "Sifão do Guarda Noturno",
+          "description": "Crimson Siphon: Inflicts Bleed, drains 28% dmg (+12%/Bleed), and turns overheal into Blood Shield.",
+          "descriptionPt": "Sifão Carmesim: Aplica Sangramento, drena 28% do dano (+12%/Sangr.) e gera Escudo de Sangue."
+        },
+        "s_darius_nocturne_drain": {
+          "effectType": "LIFESTEAL",
+          "value": 0.36,
+          "unlockStar": 4,
+          "requiredSymbols": { "BLEED": 1, "SWORD": 1 },
+          "shortName": "Nocturnal Blood Drink",
+          "shortNamePt": "Gole Noturno",
+          "description": "★4 Awakened (2 Runes): Night-guard thirst drains 36% of damage dealt as Lifesteal.",
+          "descriptionPt": "★4 Despertar (2 Runas): Sede da guarda noturna drena 36% do dano como Roubo de Vida."
+        }
+      }
+    },
+    "r_aldreen_isolde": {
+      "name": "Camilla",
+      "rarity": "RARE",
+      "region": "IDENTITY_SANCTUM",
+      "baseAttack": 322,
+      "maxHealth": 1085,
+      "defense": 104,
+      "speed": 90,
+      "critChance": 0.18,
+      "skills": {
+        "s_isolde_1": {
+          "effectType": "BLOOD_SIPHON",
+          "value": 0.28,
+          "unlockStar": 1,
+          "requiredSymbols": { "BLEED": 2 },
+          "shortName": "Crimson Masquerade",
+          "shortNamePt": "Beijo Carmesim",
+          "description": "Crimson Siphon: Inflicts Bleed, drains 28% dmg (+12%/Bleed), and turns overheal into Blood Shield.",
+          "descriptionPt": "Sifão Carmesim: Aplica Sangramento, drena 28% do dano (+12%/Sangr.) e gera Escudo de Sangue."
+        },
+        "s_isolde_2": {
+          "effectType": "SWAP_POSITIONS",
+          "value": 1.0,
+          "unlockStar": 2,
+          "requiredSymbols": { "LIGHTNING": 1 },
+          "shortName": "Masquerade Waltz",
+          "shortNamePt": "Valsa do Reflexo",
+          "description": "Deals +16% ATK impact damage and swaps the opposing enemy's lane position.",
+          "descriptionPt": "Causa +16% de dano de impacto (ATQ) e troca a posição do inimigo oposto na arena."
+        }
+      }
+    },
+    "r_aldreen_gideon": {
+      "name": "Gideon",
+      "rarity": "RARE",
+      "region": "IDENTITY_SANCTUM",
+      "baseAttack": 314,
+      "maxHealth": 1165,
+      "defense": 118,
+      "speed": 73,
+      "critChance": 0.12,
+      "skills": {
+        "s_gideon_1": {
+          "effectType": "HEAL_ADJACENT",
+          "value": 0.14,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 2 },
+          "shortName": "Crypt Vigil",
+          "shortNamePt": "Vigília da Cripta",
+          "description": "Heals adjacent allies (← →) for 14% of Max HP.",
+          "descriptionPt": "Cura aliados adjacentes (← →) em 14% da Vida Máxima."
+        },
+        "s_gideon_2": {
+          "effectType": "BLOOD_SIPHON",
+          "value": 0.3,
+          "unlockStar": 2,
+          "requiredSymbols": { "BLEED": 1, "SHIELD": 1 },
+          "shortName": "Blood-Lantern Siphon",
+          "shortNamePt": "Sifão da Lanterna Rubra",
+          "description": "Crimson Siphon: Inflicts Bleed, drains 30% dmg (+12%/Bleed), and turns overheal into Blood Shield.",
+          "descriptionPt": "Sifão Carmesim: Aplica Sangramento, drena 30% do dano (+12%/Sangr.) e gera Escudo de Sangue."
+        },
+        "s_gideon_crypt_thirst": {
+          "effectType": "LIFESTEAL",
+          "value": 0.35,
+          "unlockStar": 4,
+          "requiredSymbols": { "BLEED": 1, "SHIELD": 1 },
+          "shortName": "Seneschal's Crimson Sip",
+          "shortNamePt": "Sede da Cripta",
+          "description": "★4 Awakened (2 Runes): Drains 35% of damage dealt as vampiric Lifesteal.",
+          "descriptionPt": "★4 Despertar (2 Runas): Drena 35% do dano causado como Roubo de Vida vampírico."
+        }
+      }
+    },
+    "c_aldreen_espadachim": {
+      "name": "Oris",
+      "rarity": "COMMON",
+      "region": "IDENTITY_SANCTUM",
+      "baseAttack": 258,
+      "maxHealth": 925,
+      "defense": 90,
+      "speed": 82,
+      "critChance": 0.14,
+      "skills": {
+        "s_ald_esp_1": {
+          "effectType": "BURN_TARGET",
+          "value": 1.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "FLAME": 1 },
+          "shortName": "Crimson Ripple",
+          "shortNamePt": "Onda Carmesim",
+          "description": "Inflicts Burn (2 turns) — ideal for Cauterize & Toxic combos.",
+          "descriptionPt": "Aplica Queimadura (2 turnos) — ideal para combos de Cauterização e Explosão."
+        }
+      }
+    },
+    "c_aldreen_vidraceiro": {
+      "name": "Tavi",
+      "rarity": "COMMON",
+      "region": "IDENTITY_SANCTUM",
+      "baseAttack": 262,
+      "maxHealth": 895,
+      "defense": 82,
+      "speed": 89,
+      "critChance": 0.16,
+      "skills": {
+        "s_ald_vid_1": {
+          "effectType": "BLEED_TARGET",
+          "value": 1.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "BLEED": 1 },
+          "shortName": "Chalice Slash",
+          "shortNamePt": "Corte do Cálice",
+          "description": "Inflicts Bleed (+1 stack) across diagonal lanes for the Crimson Court.",
+          "descriptionPt": "Aplica Sangramento (+1 acúmulo) em alvos diagonais para a Corte Carmesim."
+        }
+      }
+    },
+    "c_aldreen_escriba": {
+      "name": "Soraia",
+      "rarity": "COMMON",
+      "region": "IDENTITY_SANCTUM",
+      "baseAttack": 246,
+      "maxHealth": 945,
+      "defense": 94,
+      "speed": 85,
+      "critChance": 0.11,
+      "skills": {
+        "s_ald_esc_1": {
+          "effectType": "BLOOD_SIPHON",
+          "value": 0.24,
+          "unlockStar": 1,
+          "requiredSymbols": { "BLEED": 1 },
+          "shortName": "Scarlet Veil Siphon",
+          "shortNamePt": "Sifão do Véu Escarlate",
+          "description": "Crimson Siphon: Inflicts Bleed, drains 24% dmg (+12%/Bleed), and turns overheal into Blood Shield.",
+          "descriptionPt": "Sifão Carmesim: Aplica Sangramento, drena 24% do dano (+12%/Sangr.) e gera Escudo de Sangue."
+        }
+      }
+    },
+    "c_aldreen_mascarado": {
+      "name": "Benoit",
+      "rarity": "COMMON",
+      "region": "IDENTITY_SANCTUM",
+      "baseAttack": 250,
+      "maxHealth": 965,
+      "defense": 98,
+      "speed": 76,
+      "critChance": 0.1,
+      "skills": {
+        "s_ald_mas_1": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.15,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 1 },
+          "shortName": "Wax-Crest Ward",
+          "shortNamePt": "Guarda de Lacre",
+          "description": "Grants +15% max HP Shield to the right ally (→).",
+          "descriptionPt": "Concede +15% do HP máx. em Escudo ao aliado à direita (→)."
+        }
+      }
+    },
+    "c_aldreen_rastreia": {
+      "name": "Maren",
+      "rarity": "COMMON",
+      "region": "IDENTITY_SANCTUM",
+      "baseAttack": 264,
+      "maxHealth": 885,
+      "defense": 80,
+      "speed": 92,
+      "critChance": 0.17,
+      "skills": {
+        "s_ald_ras_1": {
+          "effectType": "PIERCE_DEFENSE",
+          "value": 0.3,
+          "unlockStar": 1,
+          "requiredSymbols": { "LIGHTNING": 1 },
+          "shortName": "Shard Piercer",
+          "shortNamePt": "Estilhaço Perfurante",
+          "description": "Pierces 30% of enemy Defense — deadly with Giant-Slayer Mastery.",
+          "descriptionPt": "Perfura 30% da Defesa inimiga — letal com Maestria Quebra-Gigantes."
+        }
+      }
+    },
+    "u_aldreen_escudeiro": {
+      "name": "Pip",
+      "rarity": "UNCOMMON",
+      "region": "IDENTITY_SANCTUM",
+      "baseAttack": 220,
+      "maxHealth": 855,
+      "defense": 82,
+      "speed": 86,
+      "critChance": 0.1,
+      "skills": {
+        "s_ald_u1": {
+          "effectType": "SHIELD_ADJACENT",
+          "value": 0.12,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 1 },
+          "shortName": "Velvet Paw Ward",
+          "shortNamePt": "Guarda de Veludo",
+          "description": "Grants +12% max HP Shield to adjacent allies (← →).",
+          "descriptionPt": "Concede +12% do HP máx. em Escudo aos aliados adjacentes (← →)."
+        }
+      }
+    },
+    "u_aldreen_pajem": {
+      "name": "Nilo",
+      "rarity": "UNCOMMON",
+      "region": "IDENTITY_SANCTUM",
+      "baseAttack": 226,
+      "maxHealth": 805,
+      "defense": 72,
+      "speed": 94,
+      "critChance": 0.14,
+      "skills": {
+        "s_ald_u2": {
+          "effectType": "BUFF_ADJACENT_ATK",
+          "value": 0.14,
+          "unlockStar": 1,
+          "requiredSymbols": { "SWORD": 1 },
+          "shortName": "Heraldic Tailwind",
+          "shortNamePt": "Brisa do Estandarte",
+          "description": "Boosts adjacent allies (← →) by +14% ATK.",
+          "descriptionPt": "Fortalece aliados adjacentes (← →) em +14% ATQ."
+        }
+      }
+    },
+    "u_aldreen_aprendiz": {
+      "name": "Lina",
+      "rarity": "UNCOMMON",
+      "region": "IDENTITY_SANCTUM",
+      "baseAttack": 228,
+      "maxHealth": 820,
+      "defense": 76,
+      "speed": 88,
+      "critChance": 0.12,
+      "skills": {
+        "s_ald_u3": {
+          "effectType": "BURN_TARGET",
+          "value": 1.0,
+          "unlockStar": 1,
+          "requiredSymbols": { "FLAME": 1 },
+          "shortName": "Kiln Spark",
+          "shortNamePt": "Fagulha do Forno",
+          "description": "Inflicts Burn (2 turns) for just 1 Flame die.",
+          "descriptionPt": "Aplica Queimadura (2 turnos) por apenas 1 dado de Chama."
+        }
+      }
+    },
+    "u_aldreen_novica": {
+      "name": "Tomas",
+      "rarity": "UNCOMMON",
+      "region": "IDENTITY_SANCTUM",
+      "baseAttack": 216,
+      "maxHealth": 850,
+      "defense": 80,
+      "speed": 89,
+      "critChance": 0.1,
+      "skills": {
+        "s_ald_u4": {
+          "effectType": "HEAL_ADJACENT",
+          "value": 0.11,
+          "unlockStar": 1,
+          "requiredSymbols": { "SHIELD": 1 },
+          "shortName": "Beacon Balm",
+          "shortNamePt": "Luz do Farol",
+          "description": "Heals adjacent allies (← →) for 11% of Max HP.",
+          "descriptionPt": "Cura aliados adjacentes (← →) em 11% da Vida Máxima."
+        }
+      }
+    },
+    "u_aldreen_sombra": {
+      "name": "Yuna",
+      "rarity": "UNCOMMON",
+      "region": "IDENTITY_SANCTUM",
+      "baseAttack": 230,
+      "maxHealth": 795,
+      "defense": 70,
+      "speed": 93,
+      "critChance": 0.15,
+      "skills": {
+        "s_ald_u5": {
+          "effectType": "LIFESTEAL",
+          "value": 0.24,
+          "unlockStar": 1,
+          "requiredSymbols": { "BLEED": 1 },
+          "shortName": "Crimson Pennant Drain",
+          "shortNamePt": "Dreno da Flâmula Rubra",
+          "description": "Drains 24% of damage dealt as vampiric healing for just 1 Bleed die.",
+          "descriptionPt": "Drena 24% do dano causado como cura vampírica por apenas 1 dado de Sangramento."
+        }
+      }
+    }
+  }
+}
