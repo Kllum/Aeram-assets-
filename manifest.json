@@ -1,302 +1,1553 @@
 {
-  "version": 40,
-  "description": "ÆRAM Remote HD Artwork Manifest — Place high-res .webp/.png card overrides in this folder using the exact drawable resource name (e.g. img_aeram_leg_myrra_s4) and push to GitHub/CDN.",
+  "version": 48,
+  "description": "ÆRAM HD CDN Manifest v46 — 100% Collectors & Legendaries HD + All 6 Aldreen Crimson Ink in True Oxidized Blood-on-Papyrus + Sovyr'al Manga v2 + Chests/Emblems OTA",
   "assets": {
-    "aeram_cinematic_intro": { "file": "aeram_cinematic_intro.mp4", "sha256": "9a64fa2e2ff75418f59776f2e25e1a7d1eb46e0ff2a785d177147721ee53f60c", "bytes": 19594109 },
-    "anim_card_balthor": { "file": "anim_card_balthor.mp4", "sha256": "971d1840f9bfd721b6d256142998e6a7dc6ac771c50a4c059b10c2ca340177ef", "bytes": 6503828 },
-    "anim_card_solenne": { "file": "anim_card_solenne.mp4", "sha256": "1dd359772ed710db8da544f30a0feddd81ac7f43d2055861a61fe5c5f97dfead", "bytes": 10244299 },
-    "img_aeram_aethel": { "file": "img_aeram_aethel.webp", "sha256": "1160e150dd45d22d15e9181316648568a7e9f1f35d4201793fbe00675199ad57", "bytes": 201708 },
-    "img_aeram_aldreen_c_benoit": { "file": "img_aeram_aldreen_c_benoit.webp", "sha256": "eebe5f615a3bf1ad588062207208203b52e55340c58401112f770fe7c8e3199e", "bytes": 146596 },
-    "img_aeram_aldreen_c_maren": { "file": "img_aeram_aldreen_c_maren.webp", "sha256": "333b9505eb33faf0365da1fa639dde8c4631d44464759457fa30144f9e4b8f09", "bytes": 105292 },
-    "img_aeram_aldreen_c_oris": { "file": "img_aeram_aldreen_c_oris.webp", "sha256": "38221b2694a33ff26567d2035b474e54897a8084a9649a880a5b4bd3ededbcf4", "bytes": 193938 },
-    "img_aeram_aldreen_c_soraia": { "file": "img_aeram_aldreen_c_soraia.webp", "sha256": "581babe8f212e3400411909d73fdddf10f861fabeb3b22eeb1e17efb26cce0f1", "bytes": 179282 },
-    "img_aeram_aldreen_c_tavi": { "file": "img_aeram_aldreen_c_tavi.webp", "sha256": "f454016f6b444222e5a1dd2989ff9e31374327ea79e0708734943d7e37d5936d", "bytes": 141736 },
-    "img_aeram_aldreen_col_vaelmir": { "file": "img_aeram_aldreen_col_vaelmir.webp", "sha256": "208f89925cd4445eecb2e939317560ddbb05b1f230b51c91c44f3abe230c6ac3", "bytes": 189464 },
-    "img_aeram_aldreen_col_vaelmir_s4": { "file": "img_aeram_aldreen_col_vaelmir_s4.webp", "sha256": "165e54f62ed25230aa499892c6ce7257d34fab288c20fc29273356f5a8416512", "bytes": 253536 },
-    "img_aeram_aldreen_col_vaelmir_s5": { "file": "img_aeram_aldreen_col_vaelmir_s5.webp", "sha256": "dd2171ea0d40196b0532c3467a7d2dc525c948f99308f68d465e1f6220e22c65", "bytes": 499818 },
-    "img_aeram_aldreen_ep_bramwell": { "file": "img_aeram_aldreen_ep_bramwell.webp", "sha256": "ba42c209cbbaeb54e8ddf2db8b3bdcfc6398eb58f9f16fb5f1ce1c3db53c8211", "bytes": 199526 },
-    "img_aeram_aldreen_ep_bramwell_s4": { "file": "img_aeram_aldreen_ep_bramwell_s4.webp", "sha256": "e6dac01693736e0823e15997ee6b2e8a023b711f0d340d5485959c2f5980fc03", "bytes": 141920 },
-    "img_aeram_aldreen_ep_bramwell_s5": { "file": "img_aeram_aldreen_ep_bramwell_s5.webp", "sha256": "d98ce6686fe6b5ff94f600d89177918477e4341b6fcddd8f9ea835013061dc22", "bytes": 211642 },
-    "img_aeram_aldreen_ep_calyx": { "file": "img_aeram_aldreen_ep_calyx.webp", "sha256": "1109ff2249467a237cbd2c7ce553d47e625bda6707d62752c74b9f07013a9d8b", "bytes": 212576 },
-    "img_aeram_aldreen_ep_calyx_s4": { "file": "img_aeram_aldreen_ep_calyx_s4.webp", "sha256": "f1a909f1e2bbc5dd600787356d7dd68ff7bb0e4e2f2ff84fe503cef62e43e598", "bytes": 163734 },
-    "img_aeram_aldreen_ep_calyx_s5": { "file": "img_aeram_aldreen_ep_calyx_s5.webp", "sha256": "534d16469f8249b4195ec45443c34be19d41497f267cb50be4a931221c0ef2a9", "bytes": 225780 },
-    "img_aeram_aldreen_ep_lyraen": { "file": "img_aeram_aldreen_ep_lyraen.webp", "sha256": "aab3da727eef6c17c5778fa399f087c72be2f0c11b78f28bfb79b6e70e0e05c1", "bytes": 165674 },
-    "img_aeram_aldreen_ep_lyraen_s4": { "file": "img_aeram_aldreen_ep_lyraen_s4.webp", "sha256": "20c969fa22dcea935593a606e62ab92047402fdca6f0765e422645788ec041ec", "bytes": 197970 },
-    "img_aeram_aldreen_ep_lyraen_s5": { "file": "img_aeram_aldreen_ep_lyraen_s5.webp", "sha256": "526bcd3969460062343ec5ac65ded7d9f68bc7efc642ba63eb420f6b752fea53", "bytes": 195078 },
-    "img_aeram_aldreen_ep_nyssara": { "file": "img_aeram_aldreen_ep_nyssara.webp", "sha256": "7e36b363f69b3f3b063bca3b1ff5065414b3282c90b090ac495584ae73a19374", "bytes": 160644 },
-    "img_aeram_aldreen_ep_nyssara_s4": { "file": "img_aeram_aldreen_ep_nyssara_s4.webp", "sha256": "55fb668ca95414f262d4e211076b783973252a4e8611fe3ec891c5444c0eab14", "bytes": 139028 },
-    "img_aeram_aldreen_ep_nyssara_s5": { "file": "img_aeram_aldreen_ep_nyssara_s5.webp", "sha256": "48f03ee1fc39e8bace5587584bbbb95855058d106e5128f6050f435a34c51a12", "bytes": 109964 },
-    "img_aeram_aldreen_ep_torvash": { "file": "img_aeram_aldreen_ep_torvash.webp", "sha256": "1779627e14b58deea30ae27063c1c745a8c830a66dd9c916b3b89cd2ac5b5dcd", "bytes": 173054 },
-    "img_aeram_aldreen_ep_torvash_s4": { "file": "img_aeram_aldreen_ep_torvash_s4.webp", "sha256": "a10d9fd5492213388114e7c89b55254235d8675cc5d4fbe7c09e9fa09fc4484f", "bytes": 235222 },
-    "img_aeram_aldreen_ep_torvash_s5": { "file": "img_aeram_aldreen_ep_torvash_s5.webp", "sha256": "6dfa82a51bd5a100543f01a55e622875abed525e4a57429233d0a0c37c3277d6", "bytes": 377250 },
-    "img_aeram_aldreen_leg_dravenkor": { "file": "img_aeram_aldreen_leg_dravenkor.webp", "sha256": "1cd05961ad7829500f4bd27e0d914535bdd7ff2169850163b2729dc11af65faf", "bytes": 125508 },
-    "img_aeram_aldreen_leg_dravenkor_s4": { "file": "img_aeram_aldreen_leg_dravenkor_s4.webp", "sha256": "b993a8d06495f4b6b0f844542707dc535d476994c2fa80d4a5b8ea6f13f35c19", "bytes": 147828 },
-    "img_aeram_aldreen_leg_dravenkor_s5": { "file": "img_aeram_aldreen_leg_dravenkor_s5.webp", "sha256": "2e889e4b88e8926fc998c7ec13c4e358b68fe86da1857d209c45df53495e582b", "bytes": 318778 },
-    "img_aeram_aldreen_leg_kaelvorn": { "file": "img_aeram_aldreen_leg_kaelvorn.webp", "sha256": "d547cd85c858f465194302550eb89b14eef91ac5f8123e12017dac341d059b05", "bytes": 205326 },
-    "img_aeram_aldreen_leg_kaelvorn_s4": { "file": "img_aeram_aldreen_leg_kaelvorn_s4.webp", "sha256": "4f565f4a9ac5357c51cf6c6280815e5f2bb5b30087467894857342efbe912543", "bytes": 338848 },
-    "img_aeram_aldreen_leg_kaelvorn_s5": { "file": "img_aeram_aldreen_leg_kaelvorn_s5.webp", "sha256": "6f1cbd7c4fe16ad0b7a52790c726011ae9a1c433a65ed344e1faf6129836b8d8", "bytes": 164044 },
-    "img_aeram_aldreen_leg_malakor": { "file": "img_aeram_aldreen_leg_malakor.webp", "sha256": "290de2e184947b147fc3896907c957f3807c52b549265f008292b9492218f72f", "bytes": 194460 },
-    "img_aeram_aldreen_leg_malakor_s4": { "file": "img_aeram_aldreen_leg_malakor_s4.webp", "sha256": "2ffbd4ee2c94bd2025554688d6ef9db8e3ba3b30208a51876dcb9dbf8efbeb09", "bytes": 277236 },
-    "img_aeram_aldreen_leg_malakor_s5": { "file": "img_aeram_aldreen_leg_malakor_s5.webp", "sha256": "64c1919f43dfa4ae0cb3f52f647e2f160e8212cf8350cf87e56075bc87af97dd", "bytes": 137918 },
-    "img_aeram_aldreen_leg_seraphina": { "file": "img_aeram_aldreen_leg_seraphina.webp", "sha256": "1e37c5463a82f758c4b88b5b341d76c5fdf44f1da4ab6e0cbd66801c2b84a336", "bytes": 213944 },
-    "img_aeram_aldreen_leg_seraphina_s4": { "file": "img_aeram_aldreen_leg_seraphina_s4.webp", "sha256": "a8f7145054057fd07a0c98963b56ba694bdba4ece8934b1440d4712d18f31c30", "bytes": 239076 },
-    "img_aeram_aldreen_leg_seraphina_s5": { "file": "img_aeram_aldreen_leg_seraphina_s5.webp", "sha256": "822720fc8e8006ee2e1ae9dde856add95f96095e12eae1de745ae4ec59d34990", "bytes": 147320 },
-    "img_aeram_aldreen_r_camilla": { "file": "img_aeram_aldreen_r_camilla.webp", "sha256": "4ef6f96ce0533f5ded986d5182cc9e55854995300f572daa329a61a246669c8b", "bytes": 215928 },
-    "img_aeram_aldreen_r_camilla_s4": { "file": "img_aeram_aldreen_r_camilla_s4.webp", "sha256": "e7af461070dc2840c61b2da01e42237eda3523649cd5cb7d4934bf95fc8d12ae", "bytes": 214364 },
-    "img_aeram_aldreen_r_gideon": { "file": "img_aeram_aldreen_r_gideon.webp", "sha256": "5e05bf2a5b618e34b13d5bb4765505cc44d07aca02a27c5cd2afe202a6abae43", "bytes": 161194 },
-    "img_aeram_aldreen_r_gideon_s4": { "file": "img_aeram_aldreen_r_gideon_s4.webp", "sha256": "1c47a78a6a5ce17e598041b16c81512f64f163e02ebdd01becc08f1111577e8c", "bytes": 200144 },
-    "img_aeram_aldreen_r_hadrian": { "file": "img_aeram_aldreen_r_hadrian.webp", "sha256": "12c24159f5f1c4a5f813a51f65f66aa4f9572a4cd74cb5744ffa4c14d92a4543", "bytes": 215600 },
-    "img_aeram_aldreen_r_hadrian_s4": { "file": "img_aeram_aldreen_r_hadrian_s4.webp", "sha256": "368d16f39fbebd12a072c26c53139168d1fac09aaee35bf3d21660adab39edc5", "bytes": 179072 },
-    "img_aeram_aldreen_r_leander": { "file": "img_aeram_aldreen_r_leander.webp", "sha256": "4a3e72f205e60aa4371378b722ee614730bca9762323fa63a6ce3e0ad98e7605", "bytes": 154246 },
-    "img_aeram_aldreen_r_leander_s4": { "file": "img_aeram_aldreen_r_leander_s4.webp", "sha256": "552294e25fcd10aeeea75ea1f839caa6b5493d751c889a8813451a7182e716fc", "bytes": 242788 },
-    "img_aeram_aldreen_r_odette": { "file": "img_aeram_aldreen_r_odette.webp", "sha256": "9ff16da97e39fcf9eb6b2162f2cd5edbd765b7bb52e2a4057ea1107dba4783ba", "bytes": 171164 },
-    "img_aeram_aldreen_r_odette_s4": { "file": "img_aeram_aldreen_r_odette_s4.webp", "sha256": "c5954f7ee540a0a73737dd9600c36a9639928bae4e21bb2f0691dae56836c803", "bytes": 314764 },
-    "img_aeram_aldreen_u_lina": { "file": "img_aeram_aldreen_u_lina.webp", "sha256": "a2f11ba09452dbf7a344ea7cf661a38559400d03ae27f2f90174177cb880c896", "bytes": 127446 },
-    "img_aeram_aldreen_u_nilo": { "file": "img_aeram_aldreen_u_nilo.webp", "sha256": "86c250bfdafa1cb5194fbf1d7daa934ddb143eaf929d6c0d6507a7cb2dd50574", "bytes": 220272 },
-    "img_aeram_aldreen_u_pip": { "file": "img_aeram_aldreen_u_pip.webp", "sha256": "e8caf6ed18f3127a92aff13aefcc71e92d49412c04f16aa98bc53db42bd1cf34", "bytes": 176036 },
-    "img_aeram_aldreen_u_tomas": { "file": "img_aeram_aldreen_u_tomas.webp", "sha256": "a8805917aff0cc83d4f60736361f9217df39d00e882cb9c88a989a0635322299", "bytes": 128554 },
-    "img_aeram_aldreen_u_yuna": { "file": "img_aeram_aldreen_u_yuna.webp", "sha256": "c5cbd6621978a3b2fbe778b89388b0f9fe4855f5d8ace12b5f1e6107c81722aa", "bytes": 124918 },
-    "img_aeram_altair": { "file": "img_aeram_altair.webp", "sha256": "af8831cae107a471ba21a18a105e3c008a944bdb8e29661a5cb007994d81ab88", "bytes": 267578 },
-    "img_aeram_antique_world_map": { "file": "img_aeram_antique_world_map.webp", "sha256": "44b099399b21a4dc58a49f00ca9d002174e22a75b23985120b0e205e0b3479cd", "bytes": 391084 },
-    "img_aeram_aquila": { "file": "img_aeram_aquila.webp", "sha256": "272ba88886f4be1cb62358560e971f84e241644130fa7a9c8550f918772f6eaa", "bytes": 215684 },
-    "img_aeram_astralis": { "file": "img_aeram_astralis.webp", "sha256": "e74f23b794e4f10e1e2d6716ffb3aa81d4e8084d70835d3e46dcd42278bfd554", "bytes": 172076 },
-    "img_aeram_aur_falcon": { "file": "img_aeram_aur_falcon.webp", "sha256": "49eba1c25d7c5de7e22b955c15d71bf5a35d38f29e4dd08a606a44e77d8928ad", "bytes": 202780 },
-    "img_aeram_aurelia": { "file": "img_aeram_aurelia.webp", "sha256": "070d83eadb866029b42d54acc64f3dbc84e9b8e8e107215b1aec18959c3167b0", "bytes": 157334 },
-    "img_aeram_aurelion": { "file": "img_aeram_aurelion.webp", "sha256": "6050f0b159c51d9588353e35ac6342c1a0094dd8f88a16acd26b58d398740e25", "bytes": 213028 },
-    "img_aeram_bastion": { "file": "img_aeram_bastion.webp", "sha256": "7e31096de7e71cbb632e36f2d732230edefb04731a009b6eeff88c9e2b88504c", "bytes": 181926 },
-    "img_aeram_borealis": { "file": "img_aeram_borealis.webp", "sha256": "4f601f4772946e0bd93d70fe7492a9ad5be7df6d6428fde480d57024eea3a1a7", "bytes": 173370 },
-    "img_aeram_bram": { "file": "img_aeram_bram.webp", "sha256": "76eb9009f1c1d845f3582b81b99ee1e6d2c21d5653e6ead22f7245e790f339f7", "bytes": 152010 },
-    "img_aeram_bren": { "file": "img_aeram_bren.webp", "sha256": "0fd17c7c5b1f188f11c5e406c6fd6edce0c0064d6af3fbdbe32b5381bc147548", "bytes": 207882 },
-    "img_aeram_brokk": { "file": "img_aeram_brokk.webp", "sha256": "4269e951fcbb4ca4f2133161b1741901f82be210053285f5c7113862187d7102", "bytes": 202528 },
-    "img_aeram_caelum": { "file": "img_aeram_caelum.webp", "sha256": "cb3c624eb9ebd29777346a9ba474366250f597b47ff51f43121ecbd5c891c811", "bytes": 185600 },
-    "img_aeram_car_scribe": { "file": "img_aeram_car_scribe.webp", "sha256": "d8969bfcb9da5512977431e761b131647429d704dad104c58de9d8120e77418b", "bytes": 197266 },
-    "img_aeram_car_sentinel": { "file": "img_aeram_car_sentinel.webp", "sha256": "2dde6961774e4ea7ed712ce6974c4a6a6dd25ebf741730aee4bf669a51fd90ea", "bytes": 170744 },
-    "img_aeram_car_stag": { "file": "img_aeram_car_stag.webp", "sha256": "97176c884a80515a62419bf6e06fb50395b450a051460263067b0d8a3892d41c", "bytes": 189288 },
-    "img_aeram_card_back_plate": { "file": "img_aeram_card_back_plate.webp", "sha256": "be074351d5acd9d8ac0f7c6f68ffa8fd22260ad8a9cb96786769cc3f7b68a62c", "bytes": 141486 },
-    "img_aeram_cartheen_antique_map": { "file": "img_aeram_cartheen_antique_map.webp", "sha256": "47725a8f50f6ccf506e08de3b05aab014301de0f159f534e6838d73e7451115f", "bytes": 347268 },
-    "img_aeram_cassian": { "file": "img_aeram_cassian.webp", "sha256": "6668f94392dc3fd461071f8f782d8b8fd34bcb0617915104b1a6270a6c154714", "bytes": 125656 },
-    "img_aeram_cedric": { "file": "img_aeram_cedric.webp", "sha256": "48ae2501c951bbe67ac357b31720bb39a88637743f4869946790deb854bce777", "bytes": 194320 },
-    "img_aeram_celestior": { "file": "img_aeram_celestior.webp", "sha256": "093a5d36ad7e717223f2ea422081c61fde5701c3a293a4861d29b5ed1bcc806a", "bytes": 217772 },
-    "img_aeram_chrysaor": { "file": "img_aeram_chrysaor.webp", "sha256": "02ce54d359fed12e8e562971d14f71c141e297f99cc77de1324901a6cb2db73f", "bytes": 138128 },
-    "img_aeram_col_eethareal": { "file": "img_aeram_col_eethareal.webp", "sha256": "a2ac64c02b0e3539396f4cd343e72b5eae0785772a2c11da2e1c1eedab31fbbf", "bytes": 254400 },
-    "img_aeram_col_eethareal_s4": { "file": "img_aeram_col_eethareal_s4.webp", "sha256": "497ad5e4202878359a743448251838005744caddda235f35c3dbcaa879b7a582", "bytes": 308394 },
-    "img_aeram_col_eethareal_s5": { "file": "img_aeram_col_eethareal_s5.webp", "sha256": "af68c901aaa002997db8ec18c3f39538d1c2e4dce8002375de82a8a985cffb83", "bytes": 465666 },
-    "img_aeram_col_fracture": { "file": "img_aeram_col_fracture.webp", "sha256": "01ac11f0125e12e30b5b3a1792367741bdd129d2230ef2af58b95a028cedc390", "bytes": 212466 },
-    "img_aeram_col_fracture_s4": { "file": "img_aeram_col_fracture_s4.webp", "sha256": "7d4130ec91a92d35852a8d575cc8014a5064800d4f742dd6a1a7bf761932f046", "bytes": 227314 },
-    "img_aeram_col_fracture_s5": { "file": "img_aeram_col_fracture_s5.webp", "sha256": "8292454bd096c756a5a75c88c6dc5fbb3c2f06f95d4bb4dd5b275f0cafdbc048", "bytes": 538192 },
-    "img_aeram_col_unetik": { "file": "img_aeram_col_unetik.webp", "sha256": "fbc18e851e490624ea98411e6943da86e37149469deb48fb2962f81fe84122ac", "bytes": 120144 },
-    "img_aeram_col_unetik_s4": { "file": "img_aeram_col_unetik_s4.webp", "sha256": "6e655a85bbcc33866f7797152e2424de32a36d1de05e67afa893cfb816fa3a20", "bytes": 137764 },
-    "img_aeram_col_unetik_s5": { "file": "img_aeram_col_unetik_s5.webp", "sha256": "ec966a32b9cde254945cc82e65593f286764efde6b57cd833daad4af35616ca9", "bytes": 463550 },
-    "img_aeram_corvus": { "file": "img_aeram_corvus.webp", "sha256": "386aa65ce52b09474afa112fde68df184b9d9f1e2b5fbcbd355d2615ff6ba7d7", "bytes": 102680 },
-    "img_aeram_cyrus": { "file": "img_aeram_cyrus.webp", "sha256": "1b655a9b77fa3a6d03436202bf3fbfec07c922acfa04c9d6613eb5e2b08203ab", "bytes": 170630 },
-    "img_aeram_darius": { "file": "img_aeram_darius.webp", "sha256": "ed9b29a5fe7bd9e2b9e11845fb223f2a3edf88b4f4cd31cf10737e77e61e0bd1", "bytes": 154318 },
-    "img_aeram_doran": { "file": "img_aeram_doran.webp", "sha256": "0c70fd6e55dcd65750461aa8394a5248ead2fbd2b0e8752533bac4859ff463b3", "bytes": 204092 },
-    "img_aeram_doran_s4": { "file": "img_aeram_doran_s4.webp", "sha256": "49b67f9bb1a9f9014b882f96eae006fb7a9830742c3c8a31c0dcea1eb6d7b68c", "bytes": 146440 },
-    "img_aeram_doran_s5": { "file": "img_aeram_doran_s5.webp", "sha256": "d86cc98083fbbd7d920b5838d157c7c08c012bd29444e7f6c9e7834e3255f104", "bytes": 198586 },
-    "img_aeram_drakkor": { "file": "img_aeram_drakkor.webp", "sha256": "75a087d461417f90a251cdea2c1e4293b104de5873a1f764e59fa64535ead4a4", "bytes": 136492 },
-    "img_aeram_echo_rupture": { "file": "img_aeram_echo_rupture.webp", "sha256": "8eddbedc54b8924d6facfd6f22faa3824f5ef904ed46caa5e48fecb601b28aa4", "bytes": 193242 },
-    "img_aeram_echo_rupture_s4": { "file": "img_aeram_echo_rupture_s4.webp", "sha256": "b3113acec3aed22fc1b97a2d42dbed88f506d2d04c5a8ffac0d37ad36594df70", "bytes": 200378 },
-    "img_aeram_echo_rupture_s5": { "file": "img_aeram_echo_rupture_s5.webp", "sha256": "3620053ef7be80d3b53914f2fe1f9d3a982b83732593aafa5b7a156c7c6a07fd", "bytes": 443350 },
-    "img_aeram_elara": { "file": "img_aeram_elara.webp", "sha256": "8e9ceda03965813a358dbd0807ed1772868b27e9deb4a77f81653994628b1cf2", "bytes": 150814 },
-    "img_aeram_elyndor": { "file": "img_aeram_elyndor.webp", "sha256": "f10a04bffa84e346ece68d595a8d683d909da343d06f354ca5d801e58a69d6c8", "bytes": 195596 },
-    "img_aeram_epi_aethel_s4": { "file": "img_aeram_epi_aethel_s4.webp", "sha256": "ea8b1737579cddc22d751cb32913b027cf7d37b0ae7c4335eabc4d166bf61e95", "bytes": 258342 },
-    "img_aeram_epi_aethel_s5": { "file": "img_aeram_epi_aethel_s5.webp", "sha256": "2d8770ab4f09324ec4cd06600bd0bf8bdb025b9e748a09164e7e6e8e6efe12ad", "bytes": 406324 },
-    "img_aeram_epi_astralis_s4": { "file": "img_aeram_epi_astralis_s4.webp", "sha256": "736b4716e04ccb945a95b536ba16f0216815013ac46511e8ad09292f1e4a2725", "bytes": 194800 },
-    "img_aeram_epi_astralis_s5": { "file": "img_aeram_epi_astralis_s5.webp", "sha256": "b06313ea1753ac2022bf5e06b3c5b40eabcf4e1c6331c50c1389dc0ec907e4a4", "bytes": 237080 },
-    "img_aeram_epi_aurelia_s4": { "file": "img_aeram_epi_aurelia_s4.webp", "sha256": "a4e68e1b75d124f538cc5e9de10799eca2c07f5d746fa3f5c89eb0a588d3fcdc", "bytes": 424668 },
-    "img_aeram_epi_aurelia_s5": { "file": "img_aeram_epi_aurelia_s5.webp", "sha256": "557bd3b91c8f0d39ce37c53846a54c215444ed9c63766254f2cbf1e278071556", "bytes": 242802 },
-    "img_aeram_epi_celestior_s4": { "file": "img_aeram_epi_celestior_s4.webp", "sha256": "56552934c020a592861f27690ab4c326e5f6db5c0ea0b5b7400a0833d124f042", "bytes": 181494 },
-    "img_aeram_epi_celestior_s5": { "file": "img_aeram_epi_celestior_s5.webp", "sha256": "b8c3da15b98253e2883f87ab4b967d3bef54ac5ba91efe53de4eb49687933842", "bytes": 252910 },
-    "img_aeram_epi_drakkor_s4": { "file": "img_aeram_epi_drakkor_s4.webp", "sha256": "4f006eeb65f44b00082d6ebde14c9bc71173b3c84ddbe5d29fe670151c7582d8", "bytes": 154592 },
-    "img_aeram_epi_drakkor_s5": { "file": "img_aeram_epi_drakkor_s5.webp", "sha256": "1846c2574569b5745663861c22a2c131758ad8e1cd2b90411725aa25b42ff702", "bytes": 231870 },
-    "img_aeram_epi_elyndor_s4": { "file": "img_aeram_epi_elyndor_s4.webp", "sha256": "2828078e6ad28a5a38205c9ec14a405d65fbcbb3349c01086a55bce30c21e4ed", "bytes": 396230 },
-    "img_aeram_epi_elyndor_s5": { "file": "img_aeram_epi_elyndor_s5.webp", "sha256": "f913917efebe419b60c575af32365a2c1a39ac753aa15a4b6b443f871c62b5d9", "bytes": 246476 },
-    "img_aeram_epi_kaelith_s4": { "file": "img_aeram_epi_kaelith_s4.webp", "sha256": "04fe5dc39f1f1ce1de8e124322866823f5822331577f2dd662b9480469a21381", "bytes": 249290 },
-    "img_aeram_epi_kaelith_s5": { "file": "img_aeram_epi_kaelith_s5.webp", "sha256": "1a831de1abf2e68cbee083df9c8838eca92d2fd6d7fdb9eafb2ef0b78e7746b5", "bytes": 230718 },
-    "img_aeram_epi_kaldor_s4": { "file": "img_aeram_epi_kaldor_s4.webp", "sha256": "b95950862dc38c775e17cd1c5f6d7c7c48b86522e2238516b99303f1a860f723", "bytes": 191788 },
-    "img_aeram_epi_kaldor_s5": { "file": "img_aeram_epi_kaldor_s5.webp", "sha256": "e4ccddad309cd6ff5a65312550cf3ce7d4d90f318d3fbac9c67c0a81209a407e", "bytes": 170918 },
-    "img_aeram_epi_kprime_s4": { "file": "img_aeram_epi_kprime_s4.webp", "sha256": "a6acce05c58e12ab06d98ddfc66e714ec589effbfa69b95d17e6f8161a767c73", "bytes": 197740 },
-    "img_aeram_epi_kprime_s5": { "file": "img_aeram_epi_kprime_s5.webp", "sha256": "aeefbb81a351b5b1278016cdbbb124fb7e8062040d5e4744ec9fda5484b9b611", "bytes": 335706 },
-    "img_aeram_epi_lunaria_s4": { "file": "img_aeram_epi_lunaria_s4.webp", "sha256": "564dbcffcf300ae374592191d768138e081788b7935365fb1d2062d562f40baa", "bytes": 274518 },
-    "img_aeram_epi_lunaria_s5": { "file": "img_aeram_epi_lunaria_s5.webp", "sha256": "27f836625e305c9b0a89cd6d6dfe9f33a862a5426689dfadad575fd30d963df1", "bytes": 162944 },
-    "img_aeram_epi_nocthal_s4": { "file": "img_aeram_epi_nocthal_s4.webp", "sha256": "1252e1c35d49b004c67db1c85c918da9f7c3af8c3fe66cc7f6249ce3f0a1e031", "bytes": 239850 },
-    "img_aeram_epi_nocthal_s5": { "file": "img_aeram_epi_nocthal_s5.webp", "sha256": "4ab2feed7fb38daa1c1d4530df9b7b1472bc1489f86b3215f26716ee7bb2f156", "bytes": 385260 },
-    "img_aeram_epi_nyctis_s4": { "file": "img_aeram_epi_nyctis_s4.webp", "sha256": "0c3db429727af13f71190ff62290b9bad00c5ff316ceb32db1283004ee2dc1f8", "bytes": 421524 },
-    "img_aeram_epi_nyctis_s5": { "file": "img_aeram_epi_nyctis_s5.webp", "sha256": "b23d07b8d6894e3c907fbd206e2a345be1c5304139be4c7c9810b938e29f1d2c", "bytes": 254274 },
-    "img_aeram_epi_seraphis_s4": { "file": "img_aeram_epi_seraphis_s4.webp", "sha256": "135824c01d664441d790f4911450170db1e0e71dcc4594012a5dabcda6e2b9ef", "bytes": 276346 },
-    "img_aeram_epi_seraphis_s5": { "file": "img_aeram_epi_seraphis_s5.webp", "sha256": "5c1521d4f2f7a63832e2e5ed90b54580220ef2340ac19a4eb97ccd6fc45f8a3c", "bytes": 250690 },
-    "img_aeram_epi_sylvanox_s4": { "file": "img_aeram_epi_sylvanox_s4.webp", "sha256": "985880ac482e22652d392e7232fb1c88bb43ecb7d2852828a91ca76664b0e5fe", "bytes": 283282 },
-    "img_aeram_epi_sylvanox_s5": { "file": "img_aeram_epi_sylvanox_s5.webp", "sha256": "9c038173eddb93b8b6f83ffe0f805423149843adb381056b80ad1146194837b4", "bytes": 400912 },
-    "img_aeram_epi_sylvara_s4": { "file": "img_aeram_epi_sylvara_s4.webp", "sha256": "bcb25479f0395df946f78333b988ce07ffebe073467dead70d1b2e232a6085f7", "bytes": 318650 },
-    "img_aeram_epi_sylvara_s5": { "file": "img_aeram_epi_sylvara_s5.webp", "sha256": "e6eaf9780d8369d50888966eb1854ed9fa9ae18c6294632f9a240c739d6d650e", "bytes": 284690 },
-    "img_aeram_epi_valeria_s4": { "file": "img_aeram_epi_valeria_s4.webp", "sha256": "fb8d5d77567a03c767098f3c48f1d11f4c55528740bb5a978bcf3493588c22c0", "bytes": 409626 },
-    "img_aeram_epi_valeria_s5": { "file": "img_aeram_epi_valeria_s5.webp", "sha256": "4eb75a525197862b2198312980d093cfbd711c4f10a7261318318ca860cb2852", "bytes": 212216 },
-    "img_aeram_epi_valkor_s4": { "file": "img_aeram_epi_valkor_s4.webp", "sha256": "dd52dd21ccfbfd7f95d2eacaa001fe6704b31f83d485357540dcea0aaf8c6c24", "bytes": 159070 },
-    "img_aeram_epi_valkor_s5": { "file": "img_aeram_epi_valkor_s5.webp", "sha256": "0c0a09401e99ce27451f64bc0d813ec9d29d252a418add02d77cc8334ab1c34a", "bytes": 259848 },
-    "img_aeram_epi_veridion_s4": { "file": "img_aeram_epi_veridion_s4.webp", "sha256": "f88dbd4f3b5c7938d38f02d4034c8108844a58d6c1d12811e85d12d12dfa1779", "bytes": 376878 },
-    "img_aeram_epi_veridion_s5": { "file": "img_aeram_epi_veridion_s5.webp", "sha256": "85048ddc4f7275d9e8c1536c00aeb09061416157c4c15c915ba53fd0a3747430", "bytes": 212142 },
-    "img_aeram_epi_vulcanis_s4": { "file": "img_aeram_epi_vulcanis_s4.webp", "sha256": "9407f503ac4e6e2835dfd393e5ac86c9da7e02634861b09ce2de68d1d0d0f6c4", "bytes": 209576 },
-    "img_aeram_epi_vulcanis_s5": { "file": "img_aeram_epi_vulcanis_s5.webp", "sha256": "54908188dc19146c4117d394e0662efeb01007febfe2540a6f32745f4113f8d2", "bytes": 154896 },
-    "img_aeram_epi_ysera_s4": { "file": "img_aeram_epi_ysera_s4.webp", "sha256": "bf0744d6b9b9bdcbd922383a23b980e01e9d6ff32c4ed2c32758bac6bcb93ca3", "bytes": 315078 },
-    "img_aeram_epi_ysera_s5": { "file": "img_aeram_epi_ysera_s5.webp", "sha256": "11cdf758995110892f1d2f010dd68b0d092caa66d8edf717326fd6f09321c60e", "bytes": 293154 },
-    "img_aeram_evangeline": { "file": "img_aeram_evangeline.webp", "sha256": "92834161557a8a928e83c03b983a4de50d2c74c44051d03096f6ff02beaa0ef9", "bytes": 237796 },
-    "img_aeram_fenn": { "file": "img_aeram_fenn.webp", "sha256": "ac063805464d97d016e3d563156cf186b209286590ec8fb892567cef57dc02af", "bytes": 129182 },
-    "img_aeram_garrik": { "file": "img_aeram_garrik.webp", "sha256": "036215d1cd35cf15e8726969fe961dbc4b669f8168598306a836799fc3b8f2aa", "bytes": 208460 },
-    "img_aeram_helion": { "file": "img_aeram_helion.webp", "sha256": "bfface7a284fd396292540a7c911c3a650def9ec289197750041d280c10b9289", "bytes": 216168 },
-    "img_aeram_icon_fg": { "file": "img_aeram_icon_fg.webp", "sha256": "3910d7b7f3ad506a05c04ceeaea42d00de66f783fec80fdc0202ac58fed19d16", "bytes": 89424 },
-    "img_aeram_ignivar": { "file": "img_aeram_ignivar.webp", "sha256": "c004755241e09b63a5f917e869fbd8b12f88a3adb9c1e765648a5a9eca0b9494", "bytes": 158420 },
-    "img_aeram_ilya": { "file": "img_aeram_ilya.webp", "sha256": "58f3cf09844cefbc473fd11f575c65d578e9ae9918dc105b066484725015cd0f", "bytes": 178752 },
-    "img_aeram_ilya_s4": { "file": "img_aeram_ilya_s4.webp", "sha256": "72f153f188e8d4d6773001381c8f2d709a0d799087f2ab0f17aadac1bc108eae", "bytes": 169690 },
-    "img_aeram_ilya_s5": { "file": "img_aeram_ilya_s5.webp", "sha256": "1c6429792da321a5f09b0ca23f9fb8fa5c32d8726881d1f31728a108ef696bbe", "bytes": 237232 },
-    "img_aeram_isolde": { "file": "img_aeram_isolde.webp", "sha256": "caf78c3a4df092073eabde1ff67ecf28876fb4d74c0798061859619b5a580357", "bytes": 181110 },
-    "img_aeram_kae_drake": { "file": "img_aeram_kae_drake.webp", "sha256": "77d329d390e3f165d29ae09386d937a7634b7cbab3b0ffbfc6623fbde713d91e", "bytes": 149766 },
-    "img_aeram_kae_golem": { "file": "img_aeram_kae_golem.webp", "sha256": "6ac0459a45457f8342234d2d1b2000a493c1020e52b8ace4fbf5fbec7080dc54", "bytes": 148518 },
-    "img_aeram_kae_smith": { "file": "img_aeram_kae_smith.webp", "sha256": "33bbc0b197e4edbb8a0340e46cecd9491d82865bacf03ed5b1e1edaa52e6e63c", "bytes": 187286 },
-    "img_aeram_kaelis": { "file": "img_aeram_kaelis.webp", "sha256": "b63120dc312483740828a41d25cbdc32e1f0e84a61635b402723a5a09dc7f91a", "bytes": 172012 },
-    "img_aeram_kaelith": { "file": "img_aeram_kaelith.webp", "sha256": "9a90f27827b9e86ecc0a2205c53d7b442217a0c726d4f245a1d16772aa3d2c3a", "bytes": 139292 },
-    "img_aeram_kaldor": { "file": "img_aeram_kaldor.webp", "sha256": "36059a7359e542d15effdf1b21cb3ac6f2be44e9680c4c5974c5e2c2e7a047a7", "bytes": 198064 },
-    "img_aeram_kellen": { "file": "img_aeram_kellen.webp", "sha256": "a5a914390d6e70002248bb0a531ac347c526c68d0edc426747831ee54ea920ae", "bytes": 170860 },
-    "img_aeram_kestrel": { "file": "img_aeram_kestrel.webp", "sha256": "4ca0cbb598d5c414a4b8cfcd816e8172cd51e938f4f5184b05083a06b584c99e", "bytes": 139064 },
-    "img_aeram_kprime": { "file": "img_aeram_kprime.webp", "sha256": "4e2e75f92f483f832138de9e933bae5112e598a70a843314e37c6864d126f9a0", "bytes": 162130 },
-    "img_aeram_krag": { "file": "img_aeram_krag.webp", "sha256": "6f18cc46f6791407fbd029ef1997d9273763874632fa097be4b6b46ced56f64b", "bytes": 158590 },
-    "img_aeram_leg_aurelion_s4": { "file": "img_aeram_leg_aurelion_s4.webp", "sha256": "aba50bb19dd660066137d5cde9b4840c856a6000d563c209f8cf2a0b59b4887f", "bytes": 284452 },
-    "img_aeram_leg_aurelion_s5": { "file": "img_aeram_leg_aurelion_s5.webp", "sha256": "868280fcbb67f4b38f62596632160ce838d5cb8799b044d71e5a774cb26e8145", "bytes": 429322 },
-    "img_aeram_leg_chrysaor_s4": { "file": "img_aeram_leg_chrysaor_s4.webp", "sha256": "4e17100fb87c8820f7d47ac73ea9116d2ed0bb27ccdfaf968ea035d2d3fe397d", "bytes": 221632 },
-    "img_aeram_leg_chrysaor_s5": { "file": "img_aeram_leg_chrysaor_s5.webp", "sha256": "5562d0c4905c6a09a5db9748fea3380f66b642b4e1fcf81b9a9e34b20314057a", "bytes": 239712 },
-    "img_aeram_leg_evangeline_s4": { "file": "img_aeram_leg_evangeline_s4.webp", "sha256": "85834a9547b59d0720520da9361f4bfaac8c336aad9ce4599527bb822f33f037", "bytes": 363846 },
-    "img_aeram_leg_evangeline_s5": { "file": "img_aeram_leg_evangeline_s5.webp", "sha256": "e4b7d6061263424dacdf5c75e0f56b5d25577e4b542bee028eb9f56ceb52aca6", "bytes": 177870 },
-    "img_aeram_leg_mordecai_s4": { "file": "img_aeram_leg_mordecai_s4.webp", "sha256": "1805edcfb755ff03ad1435c07a92b3f558412bf6b23ae05feb787f2bd92fee9b", "bytes": 134822 },
-    "img_aeram_leg_mordecai_s5": { "file": "img_aeram_leg_mordecai_s5.webp", "sha256": "7b71941f7de4fb9e8c9bc6641dd7021579a7dc54f80cdab1a9aca54d32468a72", "bytes": 198034 },
-    "img_aeram_leg_morveth_s4": { "file": "img_aeram_leg_morveth_s4.webp", "sha256": "8ecf9218fdcd497c5936eb6026318bb4ca4a33fb202bacbaa519549fa8d6d3f0", "bytes": 296108 },
-    "img_aeram_leg_morveth_s5": { "file": "img_aeram_leg_morveth_s5.webp", "sha256": "6df98204ff9ac0215025eda59e0c77d33372b822681fc4e133006f1a9aaae5c7", "bytes": 478642 },
-    "img_aeram_leg_myrra_s4": { "file": "img_aeram_leg_myrra_s4.webp", "sha256": "19d6bc5877fe1a487d8e79103e3565e4fc5bd4efe3c4a2f5dd7ba3af71b919ce", "bytes": 225722 },
-    "img_aeram_leg_myrra_s5": { "file": "img_aeram_leg_myrra_s5.webp", "sha256": "53cc81c3a0cca1bcd602d313ef5ecc0842fcd0d22164098d5032928849b15317", "bytes": 206800 },
-    "img_aeram_leg_nyxion_s4": { "file": "img_aeram_leg_nyxion_s4.webp", "sha256": "d2ecb6ee8173aa9ab7af2fa2b010a3b2af74b0f2f9146265db66560480e72cd0", "bytes": 314206 },
-    "img_aeram_leg_nyxion_s5": { "file": "img_aeram_leg_nyxion_s5.webp", "sha256": "8936b3932730470d7b6b1992e7e574d9a6d0927ac09af1342e8e0cefcc76822e", "bytes": 165928 },
-    "img_aeram_leg_orenthal_s4": { "file": "img_aeram_leg_orenthal_s4.webp", "sha256": "2140e19d197ba3f8b1feae096a83c0c35fedb48113973d4f453ed7e53f3041db", "bytes": 424150 },
-    "img_aeram_leg_orenthal_s5": { "file": "img_aeram_leg_orenthal_s5.webp", "sha256": "9795765e7ae4f026cdb4c3d5ac2a459fd0abe36e97a0d6b73b044eeebce8b74e", "bytes": 452336 },
-    "img_aeram_leg_oriel_s4": { "file": "img_aeram_leg_oriel_s4.webp", "sha256": "b04d13dbef7b121b292deeb586c6bff770adcd7bb55889680174b861910a59f8", "bytes": 177180 },
-    "img_aeram_leg_oriel_s5": { "file": "img_aeram_leg_oriel_s5.webp", "sha256": "472d9b3c21cbd7845467677c62525e0543e5bacb96c8350fdf3e7718f2ddafaf", "bytes": 157574 },
-    "img_aeram_leg_pyrothar_s4": { "file": "img_aeram_leg_pyrothar_s4.webp", "sha256": "df9b27a6169c7bcf92d1da5cf13023bdb37d5e14101fd9f7961037f7678cb2eb", "bytes": 221834 },
-    "img_aeram_leg_pyrothar_s5": { "file": "img_aeram_leg_pyrothar_s5.webp", "sha256": "fa8272f13fe68a3def062945a5fab2c39b1c29bde3cb59b18f0b124960f5662b", "bytes": 362114 },
-    "img_aeram_leg_selenevor_s4": { "file": "img_aeram_leg_selenevor_s4.webp", "sha256": "99b0d35cf60be22a45a5bb3c87934d6ca2d2ff8fa7aee338dd2817565dba2ab1", "bytes": 195090 },
-    "img_aeram_leg_selenevor_s5": { "file": "img_aeram_leg_selenevor_s5.webp", "sha256": "5cf6bf0653e19c820ea5751ea850fb5591da8469bc09b8ddca6719bcd953bbb4", "bytes": 291862 },
-    "img_aeram_leg_seraphiel_s4": { "file": "img_aeram_leg_seraphiel_s4.webp", "sha256": "6b27d2caac6a54cf5ea2653ddd3af8c79f8ed55427efdf8352a3affc0f7acb74", "bytes": 361928 },
-    "img_aeram_leg_seraphiel_s5": { "file": "img_aeram_leg_seraphiel_s5.webp", "sha256": "5363ce04e89f0fddebabeab4c1201e5fe90dc25debbd3e8f5a710d4e95f0d895", "bytes": 258582 },
-    "img_aeram_leg_solgrim_s4": { "file": "img_aeram_leg_solgrim_s4.webp", "sha256": "e80cdba95218afedd2e78142abd98a7071c7e3fc8141433844ddd687e2e420f9", "bytes": 284258 },
-    "img_aeram_leg_solgrim_s5": { "file": "img_aeram_leg_solgrim_s5.webp", "sha256": "fc6e7fd4f0d85c85ddde442c95f70902c204f1835a6078a09585e60e6dbdcc2c", "bytes": 200172 },
-    "img_aeram_leg_thalgrun_s4": { "file": "img_aeram_leg_thalgrun_s4.webp", "sha256": "19f4613f5193d334e2dcda44fd421ed7e9966a9aec0d6c7239ec83917e484ca0", "bytes": 148718 },
-    "img_aeram_leg_thalgrun_s5": { "file": "img_aeram_leg_thalgrun_s5.webp", "sha256": "3c887ee199859e116983c28ede7363d617b008c60176123b01665466227e55da", "bytes": 458510 },
-    "img_aeram_leg_valdris_s4": { "file": "img_aeram_leg_valdris_s4.webp", "sha256": "bda0cd8e7cad7cae5894a0588de9a49dcf855e7da8a3f95005d91b92685f6851", "bytes": 494258 },
-    "img_aeram_leg_valdris_s5": { "file": "img_aeram_leg_valdris_s5.webp", "sha256": "db6020550e1d2861872c6989461945aec6dda9a8f7d3d9c7356224a2ae52b116", "bytes": 205446 },
-    "img_aeram_liora": { "file": "img_aeram_liora.webp", "sha256": "2892a5d3538d4eee120ab14a96cf4fe6c77d2a49971278923ea3bed10994c1b5", "bytes": 160822 },
-    "img_aeram_loading_portal": { "file": "img_aeram_loading_portal.webp", "sha256": "2fad8b0ec74e5d5969e045d7c5e5afa56221a5bdaaa522c20796c3f430d66998", "bytes": 68804 },
-    "img_aeram_lunaria": { "file": "img_aeram_lunaria.webp", "sha256": "d8ca1b74b078df1cf86bbde1d63ffceafd6cdf2c0f43ba577deee6bd471f2bae", "bytes": 182754 },
-    "img_aeram_lyanne": { "file": "img_aeram_lyanne.webp", "sha256": "e9e7c567a80945b4f5fdb61095badc60f45060feea1b45ae75ce7d7b8d5d2ef2", "bytes": 162046 },
-    "img_aeram_lyra": { "file": "img_aeram_lyra.webp", "sha256": "f1b9cbfd7a615277b898a87128db86ebd4c33e7b1310e52ac7ae91d4f4738783", "bytes": 227474 },
-    "img_aeram_lyra_s4": { "file": "img_aeram_lyra_s4.webp", "sha256": "448a5cad2ee3b2fe04750e3644b34af16288ed3c22d69c902f852e0bbea2a8c9", "bytes": 157078 },
-    "img_aeram_lyra_s5": { "file": "img_aeram_lyra_s5.webp", "sha256": "ffee2b711885ab257cd113e8bac1382bde02021659cf3f696a1b2644c0aad0bf", "bytes": 207346 },
-    "img_aeram_lyris": { "file": "img_aeram_lyris.webp", "sha256": "cdd6b9e427bff2812099d5779591096ee1884842bc0f1ba5915bf72f27f05443", "bytes": 116814 },
-    "img_aeram_maera": { "file": "img_aeram_maera.webp", "sha256": "1d289379725e9923a6a5ff508f1b58fbfe07bb669378ae14c0e3e5946750e56e", "bytes": 131250 },
-    "img_aeram_mirek": { "file": "img_aeram_mirek.webp", "sha256": "6d56d5aae16df56b78958ee534502e85807aa7d3e87cceb7df24cc3e51c4495b", "bytes": 136720 },
-    "img_aeram_mordecai": { "file": "img_aeram_mordecai.webp", "sha256": "d8dc0a3faeb835ee00736fac356a1d267b0ed18b3f84cb96b30d4c6de32eb185", "bytes": 158342 },
-    "img_aeram_morveth": { "file": "img_aeram_morveth.webp", "sha256": "6a6955afd3823a4dcc7aedf010675bf9698f287b163631fc4105c392b603cf8f", "bytes": 201786 },
-    "img_aeram_myrra": { "file": "img_aeram_myrra.webp", "sha256": "ef0543656250849000f0c5a036302bc5922f03d73a339661f5f5237c4be7f1a5", "bytes": 207888 },
-    "img_aeram_nae_owl": { "file": "img_aeram_nae_owl.webp", "sha256": "aa6a1fbbaf600b2fad0b4d80a4ee9896503c23ee65f3e753a35d9e89d2d39c0e", "bytes": 154408 },
-    "img_aeram_nae_singer": { "file": "img_aeram_nae_singer.webp", "sha256": "f06de7b1e2150f4f933657e6e37838a843616999fef728c8cb55fb2d1e3b12da", "bytes": 234574 },
-    "img_aeram_nae_warden": { "file": "img_aeram_nae_warden.webp", "sha256": "b82c8df58505c68585e9a0ba4c105f151bb44081889b8d589e81a4e03d4be56e", "bytes": 182172 },
-    "img_aeram_nocthal": { "file": "img_aeram_nocthal.webp", "sha256": "0c7ff44ef8972847e49e57bd96697869fed33da1d60d88f8a012e7c1d2c7150f", "bytes": 196130 },
-    "img_aeram_nyctis": { "file": "img_aeram_nyctis.webp", "sha256": "cec046d7315dd02669b297e778a4cd65f1be3828d5b66e1a4442fc6e6fe75f5f", "bytes": 236192 },
-    "img_aeram_nymeria": { "file": "img_aeram_nymeria.webp", "sha256": "9646bd5633c7a50820ec2b34ea1aa7c9d30fc507046a45828c3034c21ced364f", "bytes": 261024 },
-    "img_aeram_nyxion": { "file": "img_aeram_nyxion.webp", "sha256": "094ade7bd628336e0277ebde0ca1f5d0dbb60ac35f42fdc663684dd884c45da4", "bytes": 245148 },
-    "img_aeram_nyxis": { "file": "img_aeram_nyxis.webp", "sha256": "037c7935154a02fb5e8ff6a1c11fc28cbf9171d8d6a8c14fa1ad8c450722ef06", "bytes": 215768 },
-    "img_aeram_orenthal": { "file": "img_aeram_orenthal.webp", "sha256": "3e4fb1fe85e43246bc4ca70f9b675e5c4c5f1068e28fc6881ecf95883cfb4fbe", "bytes": 179568 },
-    "img_aeram_oriel": { "file": "img_aeram_oriel.webp", "sha256": "f95bbcace6589377a82790c5a5f08189b5f9d3cb5bf61788a831f0ade6100397", "bytes": 179740 },
-    "img_aeram_orion": { "file": "img_aeram_orion.webp", "sha256": "e749d1a2b6fad357ef87678b2e14c4b9965d45918b49565105ebb79818d16d06", "bytes": 221244 },
-    "img_aeram_orrin": { "file": "img_aeram_orrin.webp", "sha256": "134feda4a1e8cfa1e9091d20716b88ac4a20d194378022956e434cacb887257b", "bytes": 193700 },
-    "img_aeram_parchment_tex": { "file": "img_aeram_parchment_tex.webp", "sha256": "b8bb94ce3b51c8c3e2658132be753d89e6f4bc9f4148ab589a81a275cc3e0b01", "bytes": 70010 },
-    "img_aeram_pyraxis": { "file": "img_aeram_pyraxis.webp", "sha256": "d3e7ea25f5d2fb595d12c3f5989768b9e0bf8a9052bddeadfb4fa8cf9cab426b", "bytes": 132358 },
-    "img_aeram_pyrothar": { "file": "img_aeram_pyrothar.webp", "sha256": "f6162210775e34dd1cb1d3d78895381277a94009a65aec3bfcc5a4d8eead4446", "bytes": 232108 },
-    "img_aeram_rar_altair_s4": { "file": "img_aeram_rar_altair_s4.webp", "sha256": "ec852c4aa558947e00f882e3186787730fc6a2d14ce2e02dffd909bf29848671", "bytes": 298970 },
-    "img_aeram_rar_bastion_s4": { "file": "img_aeram_rar_bastion_s4.webp", "sha256": "92ad9fc29ad76b77fa91955a6f7814c9bbcd7c31e92bae105ea229e8ace59c28", "bytes": 266782 },
-    "img_aeram_rar_borealis_s4": { "file": "img_aeram_rar_borealis_s4.webp", "sha256": "61e235bd0efe3096a779496ecee12a06eb86213549714821d04df8efece7b5ed", "bytes": 306306 },
-    "img_aeram_rar_bram_s4": { "file": "img_aeram_rar_bram_s4.webp", "sha256": "8826b294b0c3fa44a9d0bf7a907e6e691546fffcc2686d3717f9a984a37b2299", "bytes": 206932 },
-    "img_aeram_rar_helion_s4": { "file": "img_aeram_rar_helion_s4.webp", "sha256": "b83d99f8a00ce5887ef09fedbac6c163ae6d51ef3e1682e1a27dc2fde0cdfcaf", "bytes": 238808 },
-    "img_aeram_rar_ignivar_s4": { "file": "img_aeram_rar_ignivar_s4.webp", "sha256": "abef10e2394c1227fe851d3028e902905f6a0ade6ee6eece0480cd328d92626b", "bytes": 227788 },
-    "img_aeram_rar_isolde_s4": { "file": "img_aeram_rar_isolde_s4.webp", "sha256": "92d3145391281a885e39e3603b2a92ffd416b3247f8d1f579c30ee0333494c65", "bytes": 252554 },
-    "img_aeram_rar_kaelis_s4": { "file": "img_aeram_rar_kaelis_s4.webp", "sha256": "02901db2a08bcf572ad748b37ed4fef3e62303e9be1e7bcc5b5898f0fb2ff6eb", "bytes": 254360 },
-    "img_aeram_rar_kellen_s4": { "file": "img_aeram_rar_kellen_s4.webp", "sha256": "f248d3a03de1fc3b17b5d70090b57cb25f1f674a0220233a1e550860362950ee", "bytes": 184538 },
-    "img_aeram_rar_mirek_s4": { "file": "img_aeram_rar_mirek_s4.webp", "sha256": "a0ae6ce994468d081d207732095a38e2d83361d6e3dcb4dfda37c930ee4a441d", "bytes": 129392 },
-    "img_aeram_rar_nymeria_s4": { "file": "img_aeram_rar_nymeria_s4.webp", "sha256": "53be67649449cc50c01f7eafa62a018f76b55d880d3ca3364e94d95cc371148c", "bytes": 265292 },
-    "img_aeram_rar_orrin_s4": { "file": "img_aeram_rar_orrin_s4.webp", "sha256": "6cd7826ebed1e1a2bf7be69cf144c479c923f0b368d1166b7124c1badd156cd7", "bytes": 135162 },
-    "img_aeram_rar_razeclaw_s4": { "file": "img_aeram_rar_razeclaw_s4.webp", "sha256": "62a61974a7c13e9564e2f6f0ec9440143a65bc9e7634567fb80964afd05a0305", "bytes": 260694 },
-    "img_aeram_rar_solara_s4": { "file": "img_aeram_rar_solara_s4.webp", "sha256": "e6f3953e9bdd13e65a1ddcaeff26a1e8e39818665a2270f4eaa34a2ab387a619", "bytes": 218338 },
-    "img_aeram_rar_thalia_s4": { "file": "img_aeram_rar_thalia_s4.webp", "sha256": "055f4041d6da4355205632d14375573d7c7f14cdb739bfc72c41f35788bf3751", "bytes": 250778 },
-    "img_aeram_rar_valen_s4": { "file": "img_aeram_rar_valen_s4.webp", "sha256": "41817a5ac4611787a83a3e5c46212395e6524aa6e2ad1659643547ef5120b382", "bytes": 261140 },
-    "img_aeram_rar_verdan_s4": { "file": "img_aeram_rar_verdan_s4.webp", "sha256": "e190441bf8261ee384af52904e0e5c3a916ee442c4049ea407cc41269464e91e", "bytes": 225260 },
-    "img_aeram_rar_vespera_s4": { "file": "img_aeram_rar_vespera_s4.webp", "sha256": "153453d779bbd119fa85f145f8324c699b76841863280ffb0d00bba9ea10b4e4", "bytes": 237302 },
-    "img_aeram_rar_zephyra_s4": { "file": "img_aeram_rar_zephyra_s4.webp", "sha256": "ee895922fae191293a48274fef7ab09f9ea215f96380edc2685744b36c7561a1", "bytes": 212390 },
-    "img_aeram_rar_zephyrus_s4": { "file": "img_aeram_rar_zephyrus_s4.webp", "sha256": "8a8baa449186e526c1068de0397d272b18d97809bf8c23ab14c681ddbdd8acec", "bytes": 237892 },
-    "img_aeram_razeclaw": { "file": "img_aeram_razeclaw.webp", "sha256": "7c30577000a289411ea33319eb3712493a6c4422c358797731f914c736bb9d75", "bytes": 161868 },
-    "img_aeram_rowan": { "file": "img_aeram_rowan.webp", "sha256": "4ba1130a6143c205e436704296b3a6ec38ed6687e84a42f0c76254ee67458b1e", "bytes": 172498 },
-    "img_aeram_selenevor": { "file": "img_aeram_selenevor.webp", "sha256": "fa37c45dae06dc19dfd702a80f50042d80ece4cade03cb8bad4cfdce201e238d", "bytes": 236556 },
-    "img_aeram_seraphiel": { "file": "img_aeram_seraphiel.webp", "sha256": "a0c00e74dd80e176be81ed8fe0ccec05a40895d926231ceeef917df0f198f3b5", "bytes": 207634 },
-    "img_aeram_seraphis": { "file": "img_aeram_seraphis.webp", "sha256": "7809dc0a9d16874a89d4efdcbffb1afcb7c002f4ff2125acaa62ed6b0c31a778", "bytes": 169390 },
-    "img_aeram_solara": { "file": "img_aeram_solara.webp", "sha256": "f9df915167310c6d2e32e985c904b34ffdf0c4ab40e37d96560d32b0b879e066", "bytes": 113516 },
-    "img_aeram_solgrim": { "file": "img_aeram_solgrim.webp", "sha256": "e93367afad5fff31e436a9be8e27a48ce5c8cb98a35066d506f8f65accbfc446", "bytes": 177506 },
-    "img_aeram_soren": { "file": "img_aeram_soren.webp", "sha256": "ba95d2f144ac871c07a34791538697c814def27c1254a97d24ae07d9d7061b7d", "bytes": 187106 },
-    "img_aeram_star_off_chart": { "file": "img_aeram_star_off_chart.webp", "sha256": "825edd297600074e0cc098eabb55793a71f74b2e3c43ba541f8f6c5fb419c6cc", "bytes": 151598 },
-    "img_aeram_star_off_chart_s4": { "file": "img_aeram_star_off_chart_s4.webp", "sha256": "e1d96085871164b6fa89458f71f3fca528e5b3bce765cd5ada71206844c2918b", "bytes": 274638 },
-    "img_aeram_star_off_chart_s5": { "file": "img_aeram_star_off_chart_s5.webp", "sha256": "9841a401ce63ecddbb7236b8c8d197a0914cf2fdd6e58fa6ae2248df47d05f80", "bytes": 419256 },
-    "img_aeram_stone_texture": { "file": "img_aeram_stone_texture.webp", "sha256": "38ef98829d00baa573829125ab3567400ed80c6cccfedafc15d94192c17b8dde", "bytes": 124038 },
-    "img_aeram_strix": { "file": "img_aeram_strix.webp", "sha256": "20642b07350cc0b3fec50449af8c8dae6a7a745caaead795a7794efb0370d03a", "bytes": 133198 },
-    "img_aeram_sylvanox": { "file": "img_aeram_sylvanox.webp", "sha256": "bd316ce95939f257ca7e1fdc30c81ca58339c45ccc9bc826780c1c8734c3e32f", "bytes": 183558 },
-    "img_aeram_sylvara": { "file": "img_aeram_sylvara.webp", "sha256": "42db6608373151180a8f9a777a20ac778d9cc7dacd4dc9ffc7ff2c2fc2d749f5", "bytes": 190682 },
-    "img_aeram_talia": { "file": "img_aeram_talia.webp", "sha256": "6cfbf79bee133420a2ca39dcec7acf5faf150f556b268e85bcbf6c7de8071d1c", "bytes": 135330 },
-    "img_aeram_talon": { "file": "img_aeram_talon.webp", "sha256": "ac703b7460a4cb00c50d8f0c3aeddc5200e129398e4b7462a6de3835845cda5c", "bytes": 143090 },
-    "img_aeram_tarin": { "file": "img_aeram_tarin.webp", "sha256": "232b1fe60001a6bfb0ac6d28d538eb3c55db921610548cfdf7af64189cbccf65", "bytes": 265148 },
-    "img_aeram_tarin_s4": { "file": "img_aeram_tarin_s4.webp", "sha256": "4009e7da0f9b8a398b1a6cd1c1d099c72c529ef79cec7f3da328c297631e07e8", "bytes": 192696 },
-    "img_aeram_tarin_s5": { "file": "img_aeram_tarin_s5.webp", "sha256": "3262f4da6c30f2dc2a2624fbae36873ab273487d0772f095614816cf52df401f", "bytes": 224474 },
-    "img_aeram_tha_dancer": { "file": "img_aeram_tha_dancer.webp", "sha256": "6b055afd49c72a67c08b8863532ab91a6206482f2d1208eb448a2284839ab9ec", "bytes": 127934 },
-    "img_aeram_tha_stalker": { "file": "img_aeram_tha_stalker.webp", "sha256": "54011674ad455324446d30ba1a92ffca4e580f888bf256254811c14c28772dda", "bytes": 130538 },
-    "img_aeram_tha_weaver": { "file": "img_aeram_tha_weaver.webp", "sha256": "54a2b8f3e25bfd305e601c47aa0593a9cf350fc08aff237da7549cef690a02e8", "bytes": 207362 },
-    "img_aeram_thalgrun": { "file": "img_aeram_thalgrun.webp", "sha256": "f777243025ddd77da2f6f9ff825e122d63b0e65e0499ac3edac044e7a090b7d2", "bytes": 156498 },
-    "img_aeram_thalia": { "file": "img_aeram_thalia.webp", "sha256": "d907af70c62d11ed5b30ed2b24a3ccbe53e930826920499314fe0c85d00ea931", "bytes": 144072 },
-    "img_aeram_vaelen": { "file": "img_aeram_vaelen.webp", "sha256": "147ef6f77d7606d9cdc3eb976e555d38fa09cfdd2d82a78c4055e600fa8ca5cc", "bytes": 181228 },
-    "img_aeram_vaelen_s4": { "file": "img_aeram_vaelen_s4.webp", "sha256": "5342781457ebdd0f5c0c7dc7e1b33bab08c527215c9bda5b4a9845ad5ebd83dd", "bytes": 134534 },
-    "img_aeram_vaelen_s5": { "file": "img_aeram_vaelen_s5.webp", "sha256": "449e8698c4ecdf72096ef9034cdefc811d4d2613e3b8c4d7fb61e9254d8b43d1", "bytes": 194244 },
-    "img_aeram_valdris": { "file": "img_aeram_valdris.webp", "sha256": "4ed004e554db040ee8474e89596fcaa844f36bf6b00439815f179aef7d8622d7", "bytes": 174178 },
-    "img_aeram_valen": { "file": "img_aeram_valen.webp", "sha256": "e1950d0b34dbcd15d52e7bc6fe8d4d4144f59492698a06ba0966dbef10fd0e2c", "bytes": 111024 },
-    "img_aeram_valeria": { "file": "img_aeram_valeria.webp", "sha256": "1b51d5718f43e9ded6dd85f21bdf2d861edccd8af38a8c33bfdf5c6df1855d77", "bytes": 226434 },
-    "img_aeram_valkor": { "file": "img_aeram_valkor.webp", "sha256": "0a4c530977479398f8adea03e9bfb3e08bb2ed4b0f5a25c57511c1f3b647e5f5", "bytes": 143644 },
-    "img_aeram_verdan": { "file": "img_aeram_verdan.webp", "sha256": "d06b9a5a8f8ca11d6d5a162bd3ba500c8ea8b2e19ec36c6da59214dadccb0a55", "bytes": 181704 },
-    "img_aeram_veridion": { "file": "img_aeram_veridion.webp", "sha256": "688a983de13ab35cf5262ee1371bf8a433b26019b765256f830d563ace3e7727", "bytes": 160930 },
-    "img_aeram_vesper": { "file": "img_aeram_vesper.webp", "sha256": "8fc3532b01972e27027435793fa5c30ad186310563e783f165d8a30aeecbb929", "bytes": 147002 },
-    "img_aeram_vespera": { "file": "img_aeram_vespera.webp", "sha256": "79b5d4dc3bc9f40632e7eae52588c3ce6f277d6c3f5a41109069f182f01669ea", "bytes": 165258 },
-    "img_aeram_vulcanis": { "file": "img_aeram_vulcanis.webp", "sha256": "5940a5cec6c98f682dbdf48e349256c4597bab3168f64bdb1ddd8167811e1944", "bytes": 129838 },
-    "img_aeram_world_map": { "file": "img_aeram_world_map.webp", "sha256": "44b099399b21a4dc58a49f00ca9d002174e22a75b23985120b0e205e0b3479cd", "bytes": 391084 },
-    "img_aeram_ysera": { "file": "img_aeram_ysera.webp", "sha256": "afe9f24b301c40757b7b978db64009e41fa4097b73aaa393ced0ddf3841b1042", "bytes": 151680 },
-    "img_aeram_zephyra": { "file": "img_aeram_zephyra.webp", "sha256": "e2fe2edc9d8a19267e817365cbdde2164e2ac9209ec6bdecc96e55b4d123dd6c", "bytes": 160366 },
-    "img_aeram_zephyrus": { "file": "img_aeram_zephyrus.webp", "sha256": "895e878fcb452166c5b59270a0b81fd2f529feec90acbe13b1dede3cb52a436d", "bytes": 206746 },
-    "img_balthor_living_poster": { "file": "img_balthor_living_poster.webp", "sha256": "614f98261d60111e3d321c4c5a8a44e1bbf5d8d22b8eee2d8a9026d0a76b388e", "bytes": 176352 },
-    "img_chrysaor_living_poster": { "file": "img_chrysaor_living_poster.webp", "sha256": "515adb36a7dfe30ee9acc18a142a554eb4431723f24b8b9ccd7f979a8705dc0f", "bytes": 201686 },
-    "img_evangeline_living_poster": { "file": "img_evangeline_living_poster.webp", "sha256": "d723776d5e4f0a9fc9f46b99129612bea102275547116d2d6522df4ef1c45f60", "bytes": 53470 },
-    "img_kprime_living_poster": { "file": "img_kprime_living_poster.webp", "sha256": "1e8971787605f7053901c9263d04e1325ac1605e45ffcdcdfe8ae2de03bc86a2", "bytes": 198104 },
-    "img_mordecai_living_poster": { "file": "img_mordecai_living_poster.webp", "sha256": "f45a5830add9e09d5995b63f89a6275156d8fbef4a1d7aada2ce559faac84ebf", "bytes": 49066 },
-    "img_morveth_living_poster": { "file": "img_morveth_living_poster.webp", "sha256": "3682a1f81fdc5b655972324910bc3584719c07a8139c1842b0722f84827efd91", "bytes": 134688 },
-    "img_myrra_living_poster": { "file": "img_myrra_living_poster.webp", "sha256": "74b0b9206c031d04b50a41234075ab9ec28b3b685603af6ca17263531b700be6", "bytes": 232392 },
-    "img_nocthal_living_poster": { "file": "img_nocthal_living_poster.webp", "sha256": "5c058ffc7404c80b5549ae9005d1cf7000b8a6c66fc748f7d9e26adeed13b60e", "bytes": 48068 },
-    "img_nyctis_living_poster": { "file": "img_nyctis_living_poster.webp", "sha256": "b79b749e9bfcd3d889fa309f8c476c7871ff682e47936af6076b1e2efbfb2c28", "bytes": 61654 },
-    "img_orenthal_living_poster": { "file": "img_orenthal_living_poster.webp", "sha256": "071c7951b625799f9556b5e354704754cc0e89fe69fa176170e96ca412b140ec", "bytes": 114886 },
-    "img_oriel_living_poster": { "file": "img_oriel_living_poster.webp", "sha256": "3083d7e354588c291b5a18ddb3db37678687741b55ccb4b441c07c007ae2531e", "bytes": 216294 },
-    "img_pyrothar_living_poster": { "file": "img_pyrothar_living_poster.webp", "sha256": "183ad6ae62911ff6e7d4c5ae207291ed474cb79c15fd516f48204303b0b986f4", "bytes": 240288 },
-    "img_selenevor_living_poster": { "file": "img_selenevor_living_poster.webp", "sha256": "4e527d26dc31d32f7c24c1df78ef0587b56c7ebef0377bdbd602f2f5c6f72356", "bytes": 46314 },
-    "img_solenne_living_poster": { "file": "img_solenne_living_poster.webp", "sha256": "47e572b8ca986c0dbb13982c2b4646388cacfef1b9133aea182b88f556ef26ba", "bytes": 208794 },
-    "img_solgrim_living_poster": { "file": "img_solgrim_living_poster.webp", "sha256": "d3efc3c77a3e602483175db3caabfdd1d8cc6ac02acd386deba53ad6effeee6a", "bytes": 220594 },
-    "img_sylvanox_living_poster": { "file": "img_sylvanox_living_poster.webp", "sha256": "e9b792577a979c0698f57aceda44ca8fa4321d0732be69de5aab84ec422cf744", "bytes": 128148 },
-    "img_thalgrun_living_poster": { "file": "img_thalgrun_living_poster.webp", "sha256": "b55fd71cfbca6f5a521711c01b4f9abd190d6b6d0aa489a01f08c3fef54c07c0", "bytes": 198318 },
-    "img_thalia_living_poster": { "file": "img_thalia_living_poster.webp", "sha256": "faaea5e2a73829890dd4f5deafe6b33e11d096917abe1c8c249cf5d584a82668", "bytes": 107888 },
-    "img_valdris_living_poster": { "file": "img_valdris_living_poster.webp", "sha256": "d0ff35357581690380ccd6660a4040fe48f772b554de4afef70498633446fd22", "bytes": 123576 },
-    "img_ysera_living_poster": { "file": "img_ysera_living_poster.webp", "sha256": "fc384ab90f7a2755c207a795febc221c0afdac9d7e8a8793d933fb4ba7785b38", "bytes": 193598 }
+    "aeram_cinematic_intro": {
+      "file": "aeram_cinematic_intro.mp4",
+      "sha256": "9a64fa2e2ff75418f59776f2e25e1a7d1eb46e0ff2a785d177147721ee53f60c",
+      "bytes": 19594109
+    },
+    "anim_card_balthor": {
+      "file": "anim_card_balthor.mp4",
+      "sha256": "971d1840f9bfd721b6d256142998e6a7dc6ac771c50a4c059b10c2ca340177ef",
+      "bytes": 6503828
+    },
+    "anim_card_orenthal": {
+      "file": "anim_card_orenthal.mp4",
+      "sha256": "faa07c0b9aabe540fd6f7033dbcdbefcb0a9036759df1beddb8fb7b8725a062d",
+      "bytes": 10231805
+    },
+    "anim_card_solenne": {
+      "file": "anim_card_solenne.mp4",
+      "sha256": "1dd359772ed710db8da544f30a0feddd81ac7f43d2055861a61fe5c5f97dfead",
+      "bytes": 10244299
+    },
+    "img_aeram_aethel": {
+      "file": "img_aeram_aethel.webp",
+      "sha256": "1dbbd198ba56a52ae91f982051c97f7fe518bb73e92a62f3232ef9ce476c5997",
+      "bytes": 298696
+    },
+    "img_aeram_aldreen_c_benoit": {
+      "file": "img_aeram_aldreen_c_benoit.webp",
+      "sha256": "eebe5f615a3bf1ad588062207208203b52e55340c58401112f770fe7c8e3199e",
+      "bytes": 146596
+    },
+    "img_aeram_aldreen_c_maren": {
+      "file": "img_aeram_aldreen_c_maren.webp",
+      "sha256": "333b9505eb33faf0365da1fa639dde8c4631d44464759457fa30144f9e4b8f09",
+      "bytes": 105292
+    },
+    "img_aeram_aldreen_c_oris": {
+      "file": "img_aeram_aldreen_c_oris.webp",
+      "sha256": "38221b2694a33ff26567d2035b474e54897a8084a9649a880a5b4bd3ededbcf4",
+      "bytes": 193938
+    },
+    "img_aeram_aldreen_c_soraia": {
+      "file": "img_aeram_aldreen_c_soraia.webp",
+      "sha256": "581babe8f212e3400411909d73fdddf10f861fabeb3b22eeb1e17efb26cce0f1",
+      "bytes": 179282
+    },
+    "img_aeram_aldreen_c_tavi": {
+      "file": "img_aeram_aldreen_c_tavi.webp",
+      "sha256": "f454016f6b444222e5a1dd2989ff9e31374327ea79e0708734943d7e37d5936d",
+      "bytes": 141736
+    },
+    "img_aeram_aldreen_col_vaelmir": {
+      "file": "img_aeram_aldreen_col_vaelmir.webp",
+      "sha256": "208f89925cd4445eecb2e939317560ddbb05b1f230b51c91c44f3abe230c6ac3",
+      "bytes": 189464
+    },
+    "img_aeram_aldreen_col_vaelmir_s4": {
+      "file": "img_aeram_aldreen_col_vaelmir_s4.webp",
+      "sha256": "35169ba388bd0b738a303c03018350a8878cedf7abd659dd2fbb71539dff9930",
+      "bytes": 528724
+    },
+    "img_aeram_aldreen_col_vaelmir_s5": {
+      "file": "img_aeram_aldreen_col_vaelmir_s5.webp",
+      "sha256": "11ebea69ac98378f07483e4943aa616f2324ce39fe1c76d81495c5f527230002",
+      "bytes": 548774
+    },
+    "img_aeram_aldreen_ep_bramwell": {
+      "file": "img_aeram_aldreen_ep_bramwell.webp",
+      "sha256": "ba42c209cbbaeb54e8ddf2db8b3bdcfc6398eb58f9f16fb5f1ce1c3db53c8211",
+      "bytes": 199526
+    },
+    "img_aeram_aldreen_ep_bramwell_s4": {
+      "file": "img_aeram_aldreen_ep_bramwell_s4.webp",
+      "sha256": "e6dac01693736e0823e15997ee6b2e8a023b711f0d340d5485959c2f5980fc03",
+      "bytes": 141920
+    },
+    "img_aeram_aldreen_ep_bramwell_s5": {
+      "file": "img_aeram_aldreen_ep_bramwell_s5.webp",
+      "sha256": "d98ce6686fe6b5ff94f600d89177918477e4341b6fcddd8f9ea835013061dc22",
+      "bytes": 211642
+    },
+    "img_aeram_aldreen_ep_calyx": {
+      "file": "img_aeram_aldreen_ep_calyx.webp",
+      "sha256": "1109ff2249467a237cbd2c7ce553d47e625bda6707d62752c74b9f07013a9d8b",
+      "bytes": 212576
+    },
+    "img_aeram_aldreen_ep_calyx_s4": {
+      "file": "img_aeram_aldreen_ep_calyx_s4.webp",
+      "sha256": "f1a909f1e2bbc5dd600787356d7dd68ff7bb0e4e2f2ff84fe503cef62e43e598",
+      "bytes": 163734
+    },
+    "img_aeram_aldreen_ep_calyx_s5": {
+      "file": "img_aeram_aldreen_ep_calyx_s5.webp",
+      "sha256": "85472c283d16af9669b51f49b68a5ef7c52920b6e385618355628ad83228d0c2",
+      "bytes": 523314
+    },
+    "img_aeram_aldreen_ep_lyraen": {
+      "file": "img_aeram_aldreen_ep_lyraen.webp",
+      "sha256": "aab3da727eef6c17c5778fa399f087c72be2f0c11b78f28bfb79b6e70e0e05c1",
+      "bytes": 165674
+    },
+    "img_aeram_aldreen_ep_lyraen_s4": {
+      "file": "img_aeram_aldreen_ep_lyraen_s4.webp",
+      "sha256": "20c969fa22dcea935593a606e62ab92047402fdca6f0765e422645788ec041ec",
+      "bytes": 197970
+    },
+    "img_aeram_aldreen_ep_lyraen_s5": {
+      "file": "img_aeram_aldreen_ep_lyraen_s5.webp",
+      "sha256": "cc2a3e4dfd0abf39e8c2f1a421299269b187a644f974858c832bc0277b6f4c22",
+      "bytes": 377164
+    },
+    "img_aeram_aldreen_ep_nyssara": {
+      "file": "img_aeram_aldreen_ep_nyssara.webp",
+      "sha256": "7e36b363f69b3f3b063bca3b1ff5065414b3282c90b090ac495584ae73a19374",
+      "bytes": 160644
+    },
+    "img_aeram_aldreen_ep_nyssara_s4": {
+      "file": "img_aeram_aldreen_ep_nyssara_s4.webp",
+      "sha256": "55fb668ca95414f262d4e211076b783973252a4e8611fe3ec891c5444c0eab14",
+      "bytes": 139028
+    },
+    "img_aeram_aldreen_ep_nyssara_s5": {
+      "file": "img_aeram_aldreen_ep_nyssara_s5.webp",
+      "sha256": "9fd885f2ba15f10192b870ae51a278413247acf5291119333caab3a4a309d955",
+      "bytes": 489782
+    },
+    "img_aeram_aldreen_ep_torvash": {
+      "file": "img_aeram_aldreen_ep_torvash.webp",
+      "sha256": "1779627e14b58deea30ae27063c1c745a8c830a66dd9c916b3b89cd2ac5b5dcd",
+      "bytes": 173054
+    },
+    "img_aeram_aldreen_ep_torvash_s4": {
+      "file": "img_aeram_aldreen_ep_torvash_s4.webp",
+      "sha256": "a10d9fd5492213388114e7c89b55254235d8675cc5d4fbe7c09e9fa09fc4484f",
+      "bytes": 235222
+    },
+    "img_aeram_aldreen_ep_torvash_s5": {
+      "file": "img_aeram_aldreen_ep_torvash_s5.webp",
+      "sha256": "6dfa82a51bd5a100543f01a55e622875abed525e4a57429233d0a0c37c3277d6",
+      "bytes": 377250
+    },
+    "img_aeram_aldreen_leg_dravenkor": {
+      "file": "img_aeram_aldreen_leg_dravenkor.webp",
+      "sha256": "1cd05961ad7829500f4bd27e0d914535bdd7ff2169850163b2729dc11af65faf",
+      "bytes": 125508
+    },
+    "img_aeram_aldreen_leg_dravenkor_s4": {
+      "file": "img_aeram_aldreen_leg_dravenkor_s4.webp",
+      "sha256": "b993a8d06495f4b6b0f844542707dc535d476994c2fa80d4a5b8ea6f13f35c19",
+      "bytes": 147828
+    },
+    "img_aeram_aldreen_leg_dravenkor_s5": {
+      "file": "img_aeram_aldreen_leg_dravenkor_s5.webp",
+      "sha256": "2e889e4b88e8926fc998c7ec13c4e358b68fe86da1857d209c45df53495e582b",
+      "bytes": 318778
+    },
+    "img_aeram_aldreen_leg_kaelvorn": {
+      "file": "img_aeram_aldreen_leg_kaelvorn.webp",
+      "sha256": "d547cd85c858f465194302550eb89b14eef91ac5f8123e12017dac341d059b05",
+      "bytes": 205326
+    },
+    "img_aeram_aldreen_leg_kaelvorn_s4": {
+      "file": "img_aeram_aldreen_leg_kaelvorn_s4.webp",
+      "sha256": "4f565f4a9ac5357c51cf6c6280815e5f2bb5b30087467894857342efbe912543",
+      "bytes": 338848
+    },
+    "img_aeram_aldreen_leg_kaelvorn_s5": {
+      "file": "img_aeram_aldreen_leg_kaelvorn_s5.webp",
+      "sha256": "6f1cbd7c4fe16ad0b7a52790c726011ae9a1c433a65ed344e1faf6129836b8d8",
+      "bytes": 164044
+    },
+    "img_aeram_aldreen_leg_malakor": {
+      "file": "img_aeram_aldreen_leg_malakor.webp",
+      "sha256": "290de2e184947b147fc3896907c957f3807c52b549265f008292b9492218f72f",
+      "bytes": 194460
+    },
+    "img_aeram_aldreen_leg_malakor_s4": {
+      "file": "img_aeram_aldreen_leg_malakor_s4.webp",
+      "sha256": "c181171c371aaf9a6d27263c5ee40de6a0ec8eac1d61811f0ae6b8acb86e2dd1",
+      "bytes": 415746
+    },
+    "img_aeram_aldreen_leg_malakor_s5": {
+      "file": "img_aeram_aldreen_leg_malakor_s5.webp",
+      "sha256": "80e5bfd4b6e9ea721e75a5604904bc026dea53bca24f105e24ccde9e0fc16c32",
+      "bytes": 203258
+    },
+    "img_aeram_aldreen_leg_seraphina": {
+      "file": "img_aeram_aldreen_leg_seraphina.webp",
+      "sha256": "1e37c5463a82f758c4b88b5b341d76c5fdf44f1da4ab6e0cbd66801c2b84a336",
+      "bytes": 213944
+    },
+    "img_aeram_aldreen_leg_seraphina_s4": {
+      "file": "img_aeram_aldreen_leg_seraphina_s4.webp",
+      "sha256": "78ecd8727078ed850cdae45d4cda84b4690dd865f544882745a231ecad177bf5",
+      "bytes": 413934
+    },
+    "img_aeram_aldreen_leg_seraphina_s5": {
+      "file": "img_aeram_aldreen_leg_seraphina_s5.webp",
+      "sha256": "822720fc8e8006ee2e1ae9dde856add95f96095e12eae1de745ae4ec59d34990",
+      "bytes": 147320
+    },
+    "img_aeram_aldreen_r_camilla": {
+      "file": "img_aeram_aldreen_r_camilla.webp",
+      "sha256": "4ef6f96ce0533f5ded986d5182cc9e55854995300f572daa329a61a246669c8b",
+      "bytes": 215928
+    },
+    "img_aeram_aldreen_r_camilla_s4": {
+      "file": "img_aeram_aldreen_r_camilla_s4.webp",
+      "sha256": "e7af461070dc2840c61b2da01e42237eda3523649cd5cb7d4934bf95fc8d12ae",
+      "bytes": 214364
+    },
+    "img_aeram_aldreen_r_gideon": {
+      "file": "img_aeram_aldreen_r_gideon.webp",
+      "sha256": "5e05bf2a5b618e34b13d5bb4765505cc44d07aca02a27c5cd2afe202a6abae43",
+      "bytes": 161194
+    },
+    "img_aeram_aldreen_r_gideon_s4": {
+      "file": "img_aeram_aldreen_r_gideon_s4.webp",
+      "sha256": "1c47a78a6a5ce17e598041b16c81512f64f163e02ebdd01becc08f1111577e8c",
+      "bytes": 200144
+    },
+    "img_aeram_aldreen_r_hadrian": {
+      "file": "img_aeram_aldreen_r_hadrian.webp",
+      "sha256": "12c24159f5f1c4a5f813a51f65f66aa4f9572a4cd74cb5744ffa4c14d92a4543",
+      "bytes": 215600
+    },
+    "img_aeram_aldreen_r_hadrian_s4": {
+      "file": "img_aeram_aldreen_r_hadrian_s4.webp",
+      "sha256": "368d16f39fbebd12a072c26c53139168d1fac09aaee35bf3d21660adab39edc5",
+      "bytes": 179072
+    },
+    "img_aeram_aldreen_r_leander": {
+      "file": "img_aeram_aldreen_r_leander.webp",
+      "sha256": "4a3e72f205e60aa4371378b722ee614730bca9762323fa63a6ce3e0ad98e7605",
+      "bytes": 154246
+    },
+    "img_aeram_aldreen_r_leander_s4": {
+      "file": "img_aeram_aldreen_r_leander_s4.webp",
+      "sha256": "552294e25fcd10aeeea75ea1f839caa6b5493d751c889a8813451a7182e716fc",
+      "bytes": 242788
+    },
+    "img_aeram_aldreen_r_odette": {
+      "file": "img_aeram_aldreen_r_odette.webp",
+      "sha256": "9ff16da97e39fcf9eb6b2162f2cd5edbd765b7bb52e2a4057ea1107dba4783ba",
+      "bytes": 171164
+    },
+    "img_aeram_aldreen_r_odette_s4": {
+      "file": "img_aeram_aldreen_r_odette_s4.webp",
+      "sha256": "c5954f7ee540a0a73737dd9600c36a9639928bae4e21bb2f0691dae56836c803",
+      "bytes": 314764
+    },
+    "img_aeram_aldreen_u_lina": {
+      "file": "img_aeram_aldreen_u_lina.webp",
+      "sha256": "a2f11ba09452dbf7a344ea7cf661a38559400d03ae27f2f90174177cb880c896",
+      "bytes": 127446
+    },
+    "img_aeram_aldreen_u_nilo": {
+      "file": "img_aeram_aldreen_u_nilo.webp",
+      "sha256": "86c250bfdafa1cb5194fbf1d7daa934ddb143eaf929d6c0d6507a7cb2dd50574",
+      "bytes": 220272
+    },
+    "img_aeram_aldreen_u_pip": {
+      "file": "img_aeram_aldreen_u_pip.webp",
+      "sha256": "e8caf6ed18f3127a92aff13aefcc71e92d49412c04f16aa98bc53db42bd1cf34",
+      "bytes": 176036
+    },
+    "img_aeram_aldreen_u_tomas": {
+      "file": "img_aeram_aldreen_u_tomas.webp",
+      "sha256": "a8805917aff0cc83d4f60736361f9217df39d00e882cb9c88a989a0635322299",
+      "bytes": 128554
+    },
+    "img_aeram_aldreen_u_yuna": {
+      "file": "img_aeram_aldreen_u_yuna.webp",
+      "sha256": "c5cbd6621978a3b2fbe778b89388b0f9fe4855f5d8ace12b5f1e6107c81722aa",
+      "bytes": 124918
+    },
+    "img_aeram_altair": {
+      "file": "img_aeram_altair.webp",
+      "sha256": "af8831cae107a471ba21a18a105e3c008a944bdb8e29661a5cb007994d81ab88",
+      "bytes": 267578
+    },
+    "img_aeram_antique_world_map": {
+      "file": "img_aeram_antique_world_map.webp",
+      "sha256": "44b099399b21a4dc58a49f00ca9d002174e22a75b23985120b0e205e0b3479cd",
+      "bytes": 391084
+    },
+    "img_aeram_aquila": {
+      "file": "img_aeram_aquila.webp",
+      "sha256": "272ba88886f4be1cb62358560e971f84e241644130fa7a9c8550f918772f6eaa",
+      "bytes": 215684
+    },
+    "img_aeram_astralis": {
+      "file": "img_aeram_astralis.webp",
+      "sha256": "e74f23b794e4f10e1e2d6716ffb3aa81d4e8084d70835d3e46dcd42278bfd554",
+      "bytes": 172076
+    },
+    "img_aeram_aur_falcon": {
+      "file": "img_aeram_aur_falcon.webp",
+      "sha256": "49eba1c25d7c5de7e22b955c15d71bf5a35d38f29e4dd08a606a44e77d8928ad",
+      "bytes": 202780
+    },
+    "img_aeram_aurelia": {
+      "file": "img_aeram_aurelia.webp",
+      "sha256": "070d83eadb866029b42d54acc64f3dbc84e9b8e8e107215b1aec18959c3167b0",
+      "bytes": 157334
+    },
+    "img_aeram_aurelion": {
+      "file": "img_aeram_aurelion.webp",
+      "sha256": "e497d488da4249eebf17bef758000f80ea25cee2dab605e4a0c3ae9813c57050",
+      "bytes": 254192
+    },
+    "img_aeram_bastion": {
+      "file": "img_aeram_bastion.webp",
+      "sha256": "7e31096de7e71cbb632e36f2d732230edefb04731a009b6eeff88c9e2b88504c",
+      "bytes": 181926
+    },
+    "img_aeram_borealis": {
+      "file": "img_aeram_borealis.webp",
+      "sha256": "4f601f4772946e0bd93d70fe7492a9ad5be7df6d6428fde480d57024eea3a1a7",
+      "bytes": 173370
+    },
+    "img_aeram_bram": {
+      "file": "img_aeram_bram.webp",
+      "sha256": "76eb9009f1c1d845f3582b81b99ee1e6d2c21d5653e6ead22f7245e790f339f7",
+      "bytes": 152010
+    },
+    "img_aeram_bren": {
+      "file": "img_aeram_bren.webp",
+      "sha256": "0fd17c7c5b1f188f11c5e406c6fd6edce0c0064d6af3fbdbe32b5381bc147548",
+      "bytes": 207882
+    },
+    "img_aeram_brokk": {
+      "file": "img_aeram_brokk.webp",
+      "sha256": "4269e951fcbb4ca4f2133161b1741901f82be210053285f5c7113862187d7102",
+      "bytes": 202528
+    },
+    "img_aeram_caelum": {
+      "file": "img_aeram_caelum.webp",
+      "sha256": "cb3c624eb9ebd29777346a9ba474366250f597b47ff51f43121ecbd5c891c811",
+      "bytes": 185600
+    },
+    "img_aeram_car_scribe": {
+      "file": "img_aeram_car_scribe.webp",
+      "sha256": "d8969bfcb9da5512977431e761b131647429d704dad104c58de9d8120e77418b",
+      "bytes": 197266
+    },
+    "img_aeram_car_sentinel": {
+      "file": "img_aeram_car_sentinel.webp",
+      "sha256": "2dde6961774e4ea7ed712ce6974c4a6a6dd25ebf741730aee4bf669a51fd90ea",
+      "bytes": 170744
+    },
+    "img_aeram_car_stag": {
+      "file": "img_aeram_car_stag.webp",
+      "sha256": "97176c884a80515a62419bf6e06fb50395b450a051460263067b0d8a3892d41c",
+      "bytes": 189288
+    },
+    "img_aeram_card_back_plate": {
+      "file": "img_aeram_card_back_plate.webp",
+      "sha256": "be074351d5acd9d8ac0f7c6f68ffa8fd22260ad8a9cb96786769cc3f7b68a62c",
+      "bytes": 141486
+    },
+    "img_aeram_cartheen_antique_map": {
+      "file": "img_aeram_cartheen_antique_map.webp",
+      "sha256": "47725a8f50f6ccf506e08de3b05aab014301de0f159f534e6838d73e7451115f",
+      "bytes": 347268
+    },
+    "img_aeram_cassian": {
+      "file": "img_aeram_cassian.webp",
+      "sha256": "6668f94392dc3fd461071f8f782d8b8fd34bcb0617915104b1a6270a6c154714",
+      "bytes": 125656
+    },
+    "img_aeram_cedric": {
+      "file": "img_aeram_cedric.webp",
+      "sha256": "48ae2501c951bbe67ac357b31720bb39a88637743f4869946790deb854bce777",
+      "bytes": 194320
+    },
+    "img_aeram_celestior": {
+      "file": "img_aeram_celestior.webp",
+      "sha256": "093a5d36ad7e717223f2ea422081c61fde5701c3a293a4861d29b5ed1bcc806a",
+      "bytes": 217772
+    },
+    "img_aeram_chrysaor": {
+      "file": "img_aeram_chrysaor.webp",
+      "sha256": "02ce54d359fed12e8e562971d14f71c141e297f99cc77de1324901a6cb2db73f",
+      "bytes": 138128
+    },
+    "img_aeram_col_eethareal": {
+      "file": "img_aeram_col_eethareal.webp",
+      "sha256": "a2ac64c02b0e3539396f4cd343e72b5eae0785772a2c11da2e1c1eedab31fbbf",
+      "bytes": 254400
+    },
+    "img_aeram_col_eethareal_s4": {
+      "file": "img_aeram_col_eethareal_s4.webp",
+      "sha256": "497ad5e4202878359a743448251838005744caddda235f35c3dbcaa879b7a582",
+      "bytes": 308394
+    },
+    "img_aeram_col_eethareal_s5": {
+      "file": "img_aeram_col_eethareal_s5.webp",
+      "sha256": "af68c901aaa002997db8ec18c3f39538d1c2e4dce8002375de82a8a985cffb83",
+      "bytes": 465666
+    },
+    "img_aeram_col_fracture": {
+      "file": "img_aeram_col_fracture.webp",
+      "sha256": "01ac11f0125e12e30b5b3a1792367741bdd129d2230ef2af58b95a028cedc390",
+      "bytes": 212466
+    },
+    "img_aeram_col_fracture_s4": {
+      "file": "img_aeram_col_fracture_s4.webp",
+      "sha256": "7d4130ec91a92d35852a8d575cc8014a5064800d4f742dd6a1a7bf761932f046",
+      "bytes": 227314
+    },
+    "img_aeram_col_fracture_s5": {
+      "file": "img_aeram_col_fracture_s5.webp",
+      "sha256": "8292454bd096c756a5a75c88c6dc5fbb3c2f06f95d4bb4dd5b275f0cafdbc048",
+      "bytes": 538192
+    },
+    "img_aeram_col_unetik": {
+      "file": "img_aeram_col_unetik.webp",
+      "sha256": "fbc18e851e490624ea98411e6943da86e37149469deb48fb2962f81fe84122ac",
+      "bytes": 120144
+    },
+    "img_aeram_col_unetik_s4": {
+      "file": "img_aeram_col_unetik_s4.webp",
+      "sha256": "6e655a85bbcc33866f7797152e2424de32a36d1de05e67afa893cfb816fa3a20",
+      "bytes": 137764
+    },
+    "img_aeram_col_unetik_s5": {
+      "file": "img_aeram_col_unetik_s5.webp",
+      "sha256": "ec966a32b9cde254945cc82e65593f286764efde6b57cd833daad4af35616ca9",
+      "bytes": 463550
+    },
+    "img_aeram_corvus": {
+      "file": "img_aeram_corvus.webp",
+      "sha256": "386aa65ce52b09474afa112fde68df184b9d9f1e2b5fbcbd355d2615ff6ba7d7",
+      "bytes": 102680
+    },
+    "img_aeram_cyrus": {
+      "file": "img_aeram_cyrus.webp",
+      "sha256": "1b655a9b77fa3a6d03436202bf3fbfec07c922acfa04c9d6613eb5e2b08203ab",
+      "bytes": 170630
+    },
+    "img_aeram_darius": {
+      "file": "img_aeram_darius.webp",
+      "sha256": "ed9b29a5fe7bd9e2b9e11845fb223f2a3edf88b4f4cd31cf10737e77e61e0bd1",
+      "bytes": 154318
+    },
+    "img_aeram_doran": {
+      "file": "img_aeram_doran.webp",
+      "sha256": "0c70fd6e55dcd65750461aa8394a5248ead2fbd2b0e8752533bac4859ff463b3",
+      "bytes": 204092
+    },
+    "img_aeram_doran_s4": {
+      "file": "img_aeram_doran_s4.webp",
+      "sha256": "49b67f9bb1a9f9014b882f96eae006fb7a9830742c3c8a31c0dcea1eb6d7b68c",
+      "bytes": 146440
+    },
+    "img_aeram_doran_s5": {
+      "file": "img_aeram_doran_s5.webp",
+      "sha256": "d86cc98083fbbd7d920b5838d157c7c08c012bd29444e7f6c9e7834e3255f104",
+      "bytes": 198586
+    },
+    "img_aeram_drakkor": {
+      "file": "img_aeram_drakkor.webp",
+      "sha256": "767ffcd7c89d002bcb306211c10c28188316f1f544063469cdfcba51c48b8cfc",
+      "bytes": 350588
+    },
+    "img_aeram_echo_rupture": {
+      "file": "img_aeram_echo_rupture.webp",
+      "sha256": "8eddbedc54b8924d6facfd6f22faa3824f5ef904ed46caa5e48fecb601b28aa4",
+      "bytes": 193242
+    },
+    "img_aeram_echo_rupture_s4": {
+      "file": "img_aeram_echo_rupture_s4.webp",
+      "sha256": "b3113acec3aed22fc1b97a2d42dbed88f506d2d04c5a8ffac0d37ad36594df70",
+      "bytes": 200378
+    },
+    "img_aeram_echo_rupture_s5": {
+      "file": "img_aeram_echo_rupture_s5.webp",
+      "sha256": "3620053ef7be80d3b53914f2fe1f9d3a982b83732593aafa5b7a156c7c6a07fd",
+      "bytes": 443350
+    },
+    "img_aeram_elara": {
+      "file": "img_aeram_elara.webp",
+      "sha256": "8e9ceda03965813a358dbd0807ed1772868b27e9deb4a77f81653994628b1cf2",
+      "bytes": 150814
+    },
+    "img_aeram_elyndor": {
+      "file": "img_aeram_elyndor.webp",
+      "sha256": "25aa1428b4609c788ce8f04083c5b1c1fc7a3fd064bb7fab96edc47063653113",
+      "bytes": 308958
+    },
+    "img_aeram_epi_aethel_s4": {
+      "file": "img_aeram_epi_aethel_s4.webp",
+      "sha256": "216e029fbdd4771091b0303374617ccc59b07444ad5d38bb793845f3fbf0e8ca",
+      "bytes": 426562
+    },
+    "img_aeram_epi_aethel_s5": {
+      "file": "img_aeram_epi_aethel_s5.webp",
+      "sha256": "b4a0170895652f4af93bdf62454c4fb37898f5f9857fa093c04471c9b294c44f",
+      "bytes": 515192
+    },
+    "img_aeram_epi_astralis_s4": {
+      "file": "img_aeram_epi_astralis_s4.webp",
+      "sha256": "736b4716e04ccb945a95b536ba16f0216815013ac46511e8ad09292f1e4a2725",
+      "bytes": 194800
+    },
+    "img_aeram_epi_astralis_s5": {
+      "file": "img_aeram_epi_astralis_s5.webp",
+      "sha256": "b06313ea1753ac2022bf5e06b3c5b40eabcf4e1c6331c50c1389dc0ec907e4a4",
+      "bytes": 237080
+    },
+    "img_aeram_epi_aurelia_s4": {
+      "file": "img_aeram_epi_aurelia_s4.webp",
+      "sha256": "a4e68e1b75d124f538cc5e9de10799eca2c07f5d746fa3f5c89eb0a588d3fcdc",
+      "bytes": 424668
+    },
+    "img_aeram_epi_aurelia_s5": {
+      "file": "img_aeram_epi_aurelia_s5.webp",
+      "sha256": "557bd3b91c8f0d39ce37c53846a54c215444ed9c63766254f2cbf1e278071556",
+      "bytes": 242802
+    },
+    "img_aeram_epi_celestior_s4": {
+      "file": "img_aeram_epi_celestior_s4.webp",
+      "sha256": "56552934c020a592861f27690ab4c326e5f6db5c0ea0b5b7400a0833d124f042",
+      "bytes": 181494
+    },
+    "img_aeram_epi_celestior_s5": {
+      "file": "img_aeram_epi_celestior_s5.webp",
+      "sha256": "b8c3da15b98253e2883f87ab4b967d3bef54ac5ba91efe53de4eb49687933842",
+      "bytes": 252910
+    },
+    "img_aeram_epi_drakkor_s4": {
+      "file": "img_aeram_epi_drakkor_s4.webp",
+      "sha256": "f92d029a3953363b7bf4bf54d588fb48687bc45b54ba0c735646d965f6b5b399",
+      "bytes": 223274
+    },
+    "img_aeram_epi_drakkor_s5": {
+      "file": "img_aeram_epi_drakkor_s5.webp",
+      "sha256": "ed343a8fb0882c1f76f07ec22386f8cfd2f2663fd30378ac6032da6700c4fb9b",
+      "bytes": 335488
+    },
+    "img_aeram_epi_elyndor_s4": {
+      "file": "img_aeram_epi_elyndor_s4.webp",
+      "sha256": "abf0239a69e6e897ae4175936e55e338c69a7d8fe7ace6500e74fa31bf40e484",
+      "bytes": 500438
+    },
+    "img_aeram_epi_elyndor_s5": {
+      "file": "img_aeram_epi_elyndor_s5.webp",
+      "sha256": "920227d462c4840806808a53b1f577b2e5358bfbae1d271086fdc68117ba2548",
+      "bytes": 414252
+    },
+    "img_aeram_epi_kaelith_s4": {
+      "file": "img_aeram_epi_kaelith_s4.webp",
+      "sha256": "04fe5dc39f1f1ce1de8e124322866823f5822331577f2dd662b9480469a21381",
+      "bytes": 249290
+    },
+    "img_aeram_epi_kaelith_s5": {
+      "file": "img_aeram_epi_kaelith_s5.webp",
+      "sha256": "1a831de1abf2e68cbee083df9c8838eca92d2fd6d7fdb9eafb2ef0b78e7746b5",
+      "bytes": 230718
+    },
+    "img_aeram_epi_kaldor_s4": {
+      "file": "img_aeram_epi_kaldor_s4.webp",
+      "sha256": "b95950862dc38c775e17cd1c5f6d7c7c48b86522e2238516b99303f1a860f723",
+      "bytes": 191788
+    },
+    "img_aeram_epi_kaldor_s5": {
+      "file": "img_aeram_epi_kaldor_s5.webp",
+      "sha256": "e4ccddad309cd6ff5a65312550cf3ce7d4d90f318d3fbac9c67c0a81209a407e",
+      "bytes": 170918
+    },
+    "img_aeram_epi_kprime_s4": {
+      "file": "img_aeram_epi_kprime_s4.webp",
+      "sha256": "6330d76b6ea4bb4c7a3ec72489a5988c648d7940812568fb84560061af7fe3e0",
+      "bytes": 376814
+    },
+    "img_aeram_epi_kprime_s5": {
+      "file": "img_aeram_epi_kprime_s5.webp",
+      "sha256": "aeefbb81a351b5b1278016cdbbb124fb7e8062040d5e4744ec9fda5484b9b611",
+      "bytes": 335706
+    },
+    "img_aeram_epi_lunaria_s4": {
+      "file": "img_aeram_epi_lunaria_s4.webp",
+      "sha256": "564dbcffcf300ae374592191d768138e081788b7935365fb1d2062d562f40baa",
+      "bytes": 274518
+    },
+    "img_aeram_epi_lunaria_s5": {
+      "file": "img_aeram_epi_lunaria_s5.webp",
+      "sha256": "27f836625e305c9b0a89cd6d6dfe9f33a862a5426689dfadad575fd30d963df1",
+      "bytes": 162944
+    },
+    "img_aeram_epi_nocthal_s4": {
+      "file": "img_aeram_epi_nocthal_s4.webp",
+      "sha256": "1252e1c35d49b004c67db1c85c918da9f7c3af8c3fe66cc7f6249ce3f0a1e031",
+      "bytes": 239850
+    },
+    "img_aeram_epi_nocthal_s5": {
+      "file": "img_aeram_epi_nocthal_s5.webp",
+      "sha256": "4ab2feed7fb38daa1c1d4530df9b7b1472bc1489f86b3215f26716ee7bb2f156",
+      "bytes": 385260
+    },
+    "img_aeram_epi_nyctis_s4": {
+      "file": "img_aeram_epi_nyctis_s4.webp",
+      "sha256": "0c3db429727af13f71190ff62290b9bad00c5ff316ceb32db1283004ee2dc1f8",
+      "bytes": 421524
+    },
+    "img_aeram_epi_nyctis_s5": {
+      "file": "img_aeram_epi_nyctis_s5.webp",
+      "sha256": "b23d07b8d6894e3c907fbd206e2a345be1c5304139be4c7c9810b938e29f1d2c",
+      "bytes": 254274
+    },
+    "img_aeram_epi_seraphis_s4": {
+      "file": "img_aeram_epi_seraphis_s4.webp",
+      "sha256": "135824c01d664441d790f4911450170db1e0e71dcc4594012a5dabcda6e2b9ef",
+      "bytes": 276346
+    },
+    "img_aeram_epi_seraphis_s5": {
+      "file": "img_aeram_epi_seraphis_s5.webp",
+      "sha256": "5c1521d4f2f7a63832e2e5ed90b54580220ef2340ac19a4eb97ccd6fc45f8a3c",
+      "bytes": 250690
+    },
+    "img_aeram_epi_sylvanox_s4": {
+      "file": "img_aeram_epi_sylvanox_s4.webp",
+      "sha256": "c8fe549f5a717674e97c017a8cd35198b3cc825a9babb1e1ed8d10d445afe467",
+      "bytes": 422228
+    },
+    "img_aeram_epi_sylvanox_s5": {
+      "file": "img_aeram_epi_sylvanox_s5.webp",
+      "sha256": "fa017d7ec8dc59846bca3a90ad5286c622d73c20e2935c7da654a1ec71adfa47",
+      "bytes": 470152
+    },
+    "img_aeram_epi_sylvara_s4": {
+      "file": "img_aeram_epi_sylvara_s4.webp",
+      "sha256": "085f535c640812558852373bd4311574acb0d22c104898937cc036466b67afd4",
+      "bytes": 464836
+    },
+    "img_aeram_epi_sylvara_s5": {
+      "file": "img_aeram_epi_sylvara_s5.webp",
+      "sha256": "e7cc3ea8914dcad789072e3fd7ed73f6e6d3c3ad43bb179c2b90726b04f93eb1",
+      "bytes": 409078
+    },
+    "img_aeram_epi_valeria_s4": {
+      "file": "img_aeram_epi_valeria_s4.webp",
+      "sha256": "fb8d5d77567a03c767098f3c48f1d11f4c55528740bb5a978bcf3493588c22c0",
+      "bytes": 409626
+    },
+    "img_aeram_epi_valeria_s5": {
+      "file": "img_aeram_epi_valeria_s5.webp",
+      "sha256": "4eb75a525197862b2198312980d093cfbd711c4f10a7261318318ca860cb2852",
+      "bytes": 212216
+    },
+    "img_aeram_epi_valkor_s4": {
+      "file": "img_aeram_epi_valkor_s4.webp",
+      "sha256": "3a056c02c9786409f842f60ac5e42a3b42fb8753208075b9da6a853e87274b4b",
+      "bytes": 211330
+    },
+    "img_aeram_epi_valkor_s5": {
+      "file": "img_aeram_epi_valkor_s5.webp",
+      "sha256": "74b1ac33bf346fd8d61c53b15edfb12b0ec44a0048acf7e2171a046ee28da908",
+      "bytes": 267742
+    },
+    "img_aeram_epi_veridion_s4": {
+      "file": "img_aeram_epi_veridion_s4.webp",
+      "sha256": "f88dbd4f3b5c7938d38f02d4034c8108844a58d6c1d12811e85d12d12dfa1779",
+      "bytes": 376878
+    },
+    "img_aeram_epi_veridion_s5": {
+      "file": "img_aeram_epi_veridion_s5.webp",
+      "sha256": "85048ddc4f7275d9e8c1536c00aeb09061416157c4c15c915ba53fd0a3747430",
+      "bytes": 212142
+    },
+    "img_aeram_epi_vulcanis_s4": {
+      "file": "img_aeram_epi_vulcanis_s4.webp",
+      "sha256": "9407f503ac4e6e2835dfd393e5ac86c9da7e02634861b09ce2de68d1d0d0f6c4",
+      "bytes": 209576
+    },
+    "img_aeram_epi_vulcanis_s5": {
+      "file": "img_aeram_epi_vulcanis_s5.webp",
+      "sha256": "82d674342b477daac9b175fa2a7ea9764ac4f5156165d92459f13bddca8df9b3",
+      "bytes": 266460
+    },
+    "img_aeram_epi_ysera_s4": {
+      "file": "img_aeram_epi_ysera_s4.webp",
+      "sha256": "bf0744d6b9b9bdcbd922383a23b980e01e9d6ff32c4ed2c32758bac6bcb93ca3",
+      "bytes": 315078
+    },
+    "img_aeram_epi_ysera_s5": {
+      "file": "img_aeram_epi_ysera_s5.webp",
+      "sha256": "11cdf758995110892f1d2f010dd68b0d092caa66d8edf717326fd6f09321c60e",
+      "bytes": 293154
+    },
+    "img_aeram_evangeline": {
+      "file": "img_aeram_evangeline.webp",
+      "sha256": "92834161557a8a928e83c03b983a4de50d2c74c44051d03096f6ff02beaa0ef9",
+      "bytes": 237796
+    },
+    "img_aeram_fenn": {
+      "file": "img_aeram_fenn.webp",
+      "sha256": "ac063805464d97d016e3d563156cf186b209286590ec8fb892567cef57dc02af",
+      "bytes": 129182
+    },
+    "img_aeram_garrik": {
+      "file": "img_aeram_garrik.webp",
+      "sha256": "036215d1cd35cf15e8726969fe961dbc4b669f8168598306a836799fc3b8f2aa",
+      "bytes": 208460
+    },
+    "img_aeram_helion": {
+      "file": "img_aeram_helion.webp",
+      "sha256": "bfface7a284fd396292540a7c911c3a650def9ec289197750041d280c10b9289",
+      "bytes": 216168
+    },
+    "img_aeram_icon_fg": {
+      "file": "img_aeram_icon_fg.webp",
+      "sha256": "3910d7b7f3ad506a05c04ceeaea42d00de66f783fec80fdc0202ac58fed19d16",
+      "bytes": 89424
+    },
+    "img_aeram_ignivar": {
+      "file": "img_aeram_ignivar.webp",
+      "sha256": "c004755241e09b63a5f917e869fbd8b12f88a3adb9c1e765648a5a9eca0b9494",
+      "bytes": 158420
+    },
+    "img_aeram_ilya": {
+      "file": "img_aeram_ilya.webp",
+      "sha256": "58f3cf09844cefbc473fd11f575c65d578e9ae9918dc105b066484725015cd0f",
+      "bytes": 178752
+    },
+    "img_aeram_ilya_s4": {
+      "file": "img_aeram_ilya_s4.webp",
+      "sha256": "72f153f188e8d4d6773001381c8f2d709a0d799087f2ab0f17aadac1bc108eae",
+      "bytes": 169690
+    },
+    "img_aeram_ilya_s5": {
+      "file": "img_aeram_ilya_s5.webp",
+      "sha256": "1c6429792da321a5f09b0ca23f9fb8fa5c32d8726881d1f31728a108ef696bbe",
+      "bytes": 237232
+    },
+    "img_aeram_isolde": {
+      "file": "img_aeram_isolde.webp",
+      "sha256": "caf78c3a4df092073eabde1ff67ecf28876fb4d74c0798061859619b5a580357",
+      "bytes": 181110
+    },
+    "img_aeram_kae_drake": {
+      "file": "img_aeram_kae_drake.webp",
+      "sha256": "77d329d390e3f165d29ae09386d937a7634b7cbab3b0ffbfc6623fbde713d91e",
+      "bytes": 149766
+    },
+    "img_aeram_kae_golem": {
+      "file": "img_aeram_kae_golem.webp",
+      "sha256": "6ac0459a45457f8342234d2d1b2000a493c1020e52b8ace4fbf5fbec7080dc54",
+      "bytes": 148518
+    },
+    "img_aeram_kae_smith": {
+      "file": "img_aeram_kae_smith.webp",
+      "sha256": "33bbc0b197e4edbb8a0340e46cecd9491d82865bacf03ed5b1e1edaa52e6e63c",
+      "bytes": 187286
+    },
+    "img_aeram_kaelis": {
+      "file": "img_aeram_kaelis.webp",
+      "sha256": "b63120dc312483740828a41d25cbdc32e1f0e84a61635b402723a5a09dc7f91a",
+      "bytes": 172012
+    },
+    "img_aeram_kaelith": {
+      "file": "img_aeram_kaelith.webp",
+      "sha256": "9a90f27827b9e86ecc0a2205c53d7b442217a0c726d4f245a1d16772aa3d2c3a",
+      "bytes": 139292
+    },
+    "img_aeram_kaldor": {
+      "file": "img_aeram_kaldor.webp",
+      "sha256": "36059a7359e542d15effdf1b21cb3ac6f2be44e9680c4c5974c5e2c2e7a047a7",
+      "bytes": 198064
+    },
+    "img_aeram_kellen": {
+      "file": "img_aeram_kellen.webp",
+      "sha256": "a5a914390d6e70002248bb0a531ac347c526c68d0edc426747831ee54ea920ae",
+      "bytes": 170860
+    },
+    "img_aeram_kestrel": {
+      "file": "img_aeram_kestrel.webp",
+      "sha256": "4ca0cbb598d5c414a4b8cfcd816e8172cd51e938f4f5184b05083a06b584c99e",
+      "bytes": 139064
+    },
+    "img_aeram_kprime": {
+      "file": "img_aeram_kprime.webp",
+      "sha256": "8ad75a4e29fd65e4bec68659dbc2fab5045d503756d7b4b6b24074c44958fbe7",
+      "bytes": 312630
+    },
+    "img_aeram_krag": {
+      "file": "img_aeram_krag.webp",
+      "sha256": "6f18cc46f6791407fbd029ef1997d9273763874632fa097be4b6b46ced56f64b",
+      "bytes": 158590
+    },
+    "img_aeram_leg_aurelion_s4": {
+      "file": "img_aeram_leg_aurelion_s4.webp",
+      "sha256": "eb4f3b8f23683ab44b5d8b7d59de571b5ccf658bf895b713b47c9f57c0ab910b",
+      "bytes": 274060
+    },
+    "img_aeram_leg_aurelion_s5": {
+      "file": "img_aeram_leg_aurelion_s5.webp",
+      "sha256": "ab7d69eb79eaef257439f807db33cdca82c216646dd93f2caaa8a174451662a2",
+      "bytes": 544776
+    },
+    "img_aeram_leg_chrysaor_s4": {
+      "file": "img_aeram_leg_chrysaor_s4.webp",
+      "sha256": "d79bd47d1a0643b82bfed9731c94ded65e7b98dda0bc302aed67671ea23e7c72",
+      "bytes": 251248
+    },
+    "img_aeram_leg_chrysaor_s5": {
+      "file": "img_aeram_leg_chrysaor_s5.webp",
+      "sha256": "a092ac8fbe4305a8d7f133d0fa2d51c8421506585e95848475efacdbdd9c38b1",
+      "bytes": 309706
+    },
+    "img_aeram_leg_evangeline_s4": {
+      "file": "img_aeram_leg_evangeline_s4.webp",
+      "sha256": "0e7c4a0bdb7636f3786db37fbaa9ae376071f4fa4fd5e202aa03332333a1e0c4",
+      "bytes": 456178,
+      "path": "cards/img_aeram_leg_evangeline_s4.webp"
+    },
+    "img_aeram_leg_evangeline_s5": {
+      "file": "img_aeram_leg_evangeline_s5.webp",
+      "sha256": "81ab9c29af0d7279c1d3c6fd90718d93b97b87548a7c52d5ef74897cf1a3f5b8",
+      "bytes": 171596,
+      "path": "cards/img_aeram_leg_evangeline_s5.webp"
+    },
+    "img_aeram_leg_mordecai_s4": {
+      "file": "img_aeram_leg_mordecai_s4.webp",
+      "sha256": "24ee465ca0b526aa9194ba9b1ee9915ff8dd2978c357edd118e38930ad1ec803",
+      "bytes": 226726,
+      "path": "cards/img_aeram_leg_mordecai_s4.webp"
+    },
+    "img_aeram_leg_mordecai_s5": {
+      "file": "img_aeram_leg_mordecai_s5.webp",
+      "sha256": "761ee475d7692fc0e07ddb48fbf32bb6463d4b4c11a7ef5afc9c58dcc283e2a3",
+      "bytes": 192740,
+      "path": "cards/img_aeram_leg_mordecai_s5.webp"
+    },
+    "img_aeram_leg_morveth_s4": {
+      "file": "img_aeram_leg_morveth_s4.webp",
+      "sha256": "786d6ac3243eb8233900a9d895198d12f6623bd1028ee8406e65ca54be70b4ab",
+      "bytes": 429134
+    },
+    "img_aeram_leg_morveth_s5": {
+      "file": "img_aeram_leg_morveth_s5.webp",
+      "sha256": "8a08471a3bd91e971771e352f05d6f33855ea454d5093a978074d3f22413df6e",
+      "bytes": 559182
+    },
+    "img_aeram_leg_myrra_s4": {
+      "file": "img_aeram_leg_myrra_s4.webp",
+      "sha256": "19d6bc5877fe1a487d8e79103e3565e4fc5bd4efe3c4a2f5dd7ba3af71b919ce",
+      "bytes": 225722
+    },
+    "img_aeram_leg_myrra_s5": {
+      "file": "img_aeram_leg_myrra_s5.webp",
+      "sha256": "53cc81c3a0cca1bcd602d313ef5ecc0842fcd0d22164098d5032928849b15317",
+      "bytes": 206800
+    },
+    "img_aeram_leg_nyxion_s4": {
+      "file": "img_aeram_leg_nyxion_s4.webp",
+      "sha256": "8d799b1de38820710e89834e60f6dcebf0625d22d2096a46a2a2c35059f06852",
+      "bytes": 494552
+    },
+    "img_aeram_leg_nyxion_s5": {
+      "file": "img_aeram_leg_nyxion_s5.webp",
+      "sha256": "16250d43b259dfa0d1acc77b60bfdede0e8d54bbe06f871f57bfc1de1cc9d9d2",
+      "bytes": 222800
+    },
+    "img_aeram_leg_orenthal_s4": {
+      "file": "img_aeram_leg_orenthal_s4.webp",
+      "sha256": "2140e19d197ba3f8b1feae096a83c0c35fedb48113973d4f453ed7e53f3041db",
+      "bytes": 424150
+    },
+    "img_aeram_leg_orenthal_s5": {
+      "file": "img_aeram_leg_orenthal_s5.webp",
+      "sha256": "9795765e7ae4f026cdb4c3d5ac2a459fd0abe36e97a0d6b73b044eeebce8b74e",
+      "bytes": 452336
+    },
+    "img_aeram_leg_oriel_s4": {
+      "file": "img_aeram_leg_oriel_s4.webp",
+      "sha256": "04b68926deb61f1ed75bce32b54e5bcd230b73a9b3cfa770deea70917355dbab",
+      "bytes": 141050
+    },
+    "img_aeram_leg_oriel_s5": {
+      "file": "img_aeram_leg_oriel_s5.webp",
+      "sha256": "3928e597d1c55fdf4379d3aa94cb351f3e4c141e48235335a27a2fff8c1a821d",
+      "bytes": 282712
+    },
+    "img_aeram_leg_pyrothar_s4": {
+      "file": "img_aeram_leg_pyrothar_s4.webp",
+      "sha256": "df9b27a6169c7bcf92d1da5cf13023bdb37d5e14101fd9f7961037f7678cb2eb",
+      "bytes": 221834
+    },
+    "img_aeram_leg_pyrothar_s5": {
+      "file": "img_aeram_leg_pyrothar_s5.webp",
+      "sha256": "f0da3595145fef40d644f5835b53804b4909f86b7347d6b2c23abcb9470b02c2",
+      "bytes": 501536
+    },
+    "img_aeram_leg_selenevor_s4": {
+      "file": "img_aeram_leg_selenevor_s4.webp",
+      "sha256": "3fb3d68e341558ca3036b16dd23dbea24659220263f312d3ed19d1c6b2112413",
+      "bytes": 238866,
+      "path": "cards/img_aeram_leg_selenevor_s4.webp"
+    },
+    "img_aeram_leg_selenevor_s5": {
+      "file": "img_aeram_leg_selenevor_s5.webp",
+      "sha256": "a4b19fca27b339aeb644623dece335d75a2886c437c2bc1899db07bb5b29f105",
+      "bytes": 547080,
+      "path": "cards/img_aeram_leg_selenevor_s5.webp"
+    },
+    "img_aeram_leg_seraphiel_s4": {
+      "file": "img_aeram_leg_seraphiel_s4.webp",
+      "sha256": "1bcc816bd7a8f4eec85c7e01c7afd1ece4af0b9fe26a6cc92b03ed0558b12439",
+      "bytes": 393006
+    },
+    "img_aeram_leg_seraphiel_s5": {
+      "file": "img_aeram_leg_seraphiel_s5.webp",
+      "sha256": "b2c6b36fcf6c9fe7f0fb05cfa8e79d4a662608e7c520d253e90997f925aa519b",
+      "bytes": 303396
+    },
+    "img_aeram_leg_solgrim_s4": {
+      "file": "img_aeram_leg_solgrim_s4.webp",
+      "sha256": "5cf1c4206b176d302a224f2a9bb78484d6f58f0db48c848a4cd6a7927ee38281",
+      "bytes": 261192
+    },
+    "img_aeram_leg_solgrim_s5": {
+      "file": "img_aeram_leg_solgrim_s5.webp",
+      "sha256": "b5f007de32e21d2ed027625e8126795069f47dbb93a3f12727baced5839b65f9",
+      "bytes": 293290
+    },
+    "img_aeram_leg_thalgrun_s4": {
+      "file": "img_aeram_leg_thalgrun_s4.webp",
+      "sha256": "1da668a48db92c53818968e61faef8177e05e71b40bcc48a503a66910989e190",
+      "bytes": 205924
+    },
+    "img_aeram_leg_thalgrun_s5": {
+      "file": "img_aeram_leg_thalgrun_s5.webp",
+      "sha256": "3c887ee199859e116983c28ede7363d617b008c60176123b01665466227e55da",
+      "bytes": 458510
+    },
+    "img_aeram_leg_valdris_s4": {
+      "file": "img_aeram_leg_valdris_s4.webp",
+      "sha256": "258aabf62031c6014f173f3a6ce0123705505f605a3e23cb90d4f3543ce76f27",
+      "bytes": 582166
+    },
+    "img_aeram_leg_valdris_s5": {
+      "file": "img_aeram_leg_valdris_s5.webp",
+      "sha256": "db6020550e1d2861872c6989461945aec6dda9a8f7d3d9c7356224a2ae52b116",
+      "bytes": 205446
+    },
+    "img_aeram_liora": {
+      "file": "img_aeram_liora.webp",
+      "sha256": "2892a5d3538d4eee120ab14a96cf4fe6c77d2a49971278923ea3bed10994c1b5",
+      "bytes": 160822
+    },
+    "img_aeram_loading_portal": {
+      "file": "img_aeram_loading_portal.webp",
+      "sha256": "2fad8b0ec74e5d5969e045d7c5e5afa56221a5bdaaa522c20796c3f430d66998",
+      "bytes": 68804
+    },
+    "img_aeram_lunaria": {
+      "file": "img_aeram_lunaria.webp",
+      "sha256": "d8ca1b74b078df1cf86bbde1d63ffceafd6cdf2c0f43ba577deee6bd471f2bae",
+      "bytes": 182754
+    },
+    "img_aeram_lyanne": {
+      "file": "img_aeram_lyanne.webp",
+      "sha256": "e9e7c567a80945b4f5fdb61095badc60f45060feea1b45ae75ce7d7b8d5d2ef2",
+      "bytes": 162046
+    },
+    "img_aeram_lyra": {
+      "file": "img_aeram_lyra.webp",
+      "sha256": "f1b9cbfd7a615277b898a87128db86ebd4c33e7b1310e52ac7ae91d4f4738783",
+      "bytes": 227474
+    },
+    "img_aeram_lyra_s4": {
+      "file": "img_aeram_lyra_s4.webp",
+      "sha256": "448a5cad2ee3b2fe04750e3644b34af16288ed3c22d69c902f852e0bbea2a8c9",
+      "bytes": 157078
+    },
+    "img_aeram_lyra_s5": {
+      "file": "img_aeram_lyra_s5.webp",
+      "sha256": "ffee2b711885ab257cd113e8bac1382bde02021659cf3f696a1b2644c0aad0bf",
+      "bytes": 207346
+    },
+    "img_aeram_lyris": {
+      "file": "img_aeram_lyris.webp",
+      "sha256": "cdd6b9e427bff2812099d5779591096ee1884842bc0f1ba5915bf72f27f05443",
+      "bytes": 116814
+    },
+    "img_aeram_maera": {
+      "file": "img_aeram_maera.webp",
+      "sha256": "1d289379725e9923a6a5ff508f1b58fbfe07bb669378ae14c0e3e5946750e56e",
+      "bytes": 131250
+    },
+    "img_aeram_mirek": {
+      "file": "img_aeram_mirek.webp",
+      "sha256": "6d56d5aae16df56b78958ee534502e85807aa7d3e87cceb7df24cc3e51c4495b",
+      "bytes": 136720
+    },
+    "img_aeram_mordecai": {
+      "file": "img_aeram_mordecai.webp",
+      "sha256": "d8dc0a3faeb835ee00736fac356a1d267b0ed18b3f84cb96b30d4c6de32eb185",
+      "bytes": 158342
+    },
+    "img_aeram_morveth": {
+      "file": "img_aeram_morveth.webp",
+      "sha256": "6a6955afd3823a4dcc7aedf010675bf9698f287b163631fc4105c392b603cf8f",
+      "bytes": 201786
+    },
+    "img_aeram_myrra": {
+      "file": "img_aeram_myrra.webp",
+      "sha256": "ef0543656250849000f0c5a036302bc5922f03d73a339661f5f5237c4be7f1a5",
+      "bytes": 207888
+    },
+    "img_aeram_nae_owl": {
+      "file": "img_aeram_nae_owl.webp",
+      "sha256": "aa6a1fbbaf600b2fad0b4d80a4ee9896503c23ee65f3e753a35d9e89d2d39c0e",
+      "bytes": 154408
+    },
+    "img_aeram_nae_singer": {
+      "file": "img_aeram_nae_singer.webp",
+      "sha256": "f06de7b1e2150f4f933657e6e37838a843616999fef728c8cb55fb2d1e3b12da",
+      "bytes": 234574
+    },
+    "img_aeram_nae_warden": {
+      "file": "img_aeram_nae_warden.webp",
+      "sha256": "b82c8df58505c68585e9a0ba4c105f151bb44081889b8d589e81a4e03d4be56e",
+      "bytes": 182172
+    },
+    "img_aeram_nocthal": {
+      "file": "img_aeram_nocthal.webp",
+      "sha256": "0c7ff44ef8972847e49e57bd96697869fed33da1d60d88f8a012e7c1d2c7150f",
+      "bytes": 196130
+    },
+    "img_aeram_nyctis": {
+      "file": "img_aeram_nyctis.webp",
+      "sha256": "cec046d7315dd02669b297e778a4cd65f1be3828d5b66e1a4442fc6e6fe75f5f",
+      "bytes": 236192
+    },
+    "img_aeram_nymeria": {
+      "file": "img_aeram_nymeria.webp",
+      "sha256": "9646bd5633c7a50820ec2b34ea1aa7c9d30fc507046a45828c3034c21ced364f",
+      "bytes": 261024
+    },
+    "img_aeram_nyxion": {
+      "file": "img_aeram_nyxion.webp",
+      "sha256": "81a8ad42b0dfc205298046b8421ead93029e63aeef415ba8f807873f6900843b",
+      "bytes": 268506
+    },
+    "img_aeram_nyxis": {
+      "file": "img_aeram_nyxis.webp",
+      "sha256": "037c7935154a02fb5e8ff6a1c11fc28cbf9171d8d6a8c14fa1ad8c450722ef06",
+      "bytes": 215768
+    },
+    "img_aeram_orenthal": {
+      "file": "img_aeram_orenthal.webp",
+      "sha256": "3e4fb1fe85e43246bc4ca70f9b675e5c4c5f1068e28fc6881ecf95883cfb4fbe",
+      "bytes": 179568
+    },
+    "img_aeram_oriel": {
+      "file": "img_aeram_oriel.webp",
+      "sha256": "f95bbcace6589377a82790c5a5f08189b5f9d3cb5bf61788a831f0ade6100397",
+      "bytes": 179740
+    },
+    "img_aeram_orion": {
+      "file": "img_aeram_orion.webp",
+      "sha256": "e749d1a2b6fad357ef87678b2e14c4b9965d45918b49565105ebb79818d16d06",
+      "bytes": 221244
+    },
+    "img_aeram_orrin": {
+      "file": "img_aeram_orrin.webp",
+      "sha256": "134feda4a1e8cfa1e9091d20716b88ac4a20d194378022956e434cacb887257b",
+      "bytes": 193700
+    },
+    "img_aeram_parchment_tex": {
+      "file": "img_aeram_parchment_tex.webp",
+      "sha256": "b8bb94ce3b51c8c3e2658132be753d89e6f4bc9f4148ab589a81a275cc3e0b01",
+      "bytes": 70010
+    },
+    "img_aeram_pyraxis": {
+      "file": "img_aeram_pyraxis.webp",
+      "sha256": "d3e7ea25f5d2fb595d12c3f5989768b9e0bf8a9052bddeadfb4fa8cf9cab426b",
+      "bytes": 132358
+    },
+    "img_aeram_pyrothar": {
+      "file": "img_aeram_pyrothar.webp",
+      "sha256": "f6162210775e34dd1cb1d3d78895381277a94009a65aec3bfcc5a4d8eead4446",
+      "bytes": 232108
+    },
+    "img_aeram_rar_altair_s4": {
+      "file": "img_aeram_rar_altair_s4.webp",
+      "sha256": "ec852c4aa558947e00f882e3186787730fc6a2d14ce2e02dffd909bf29848671",
+      "bytes": 298970
+    },
+    "img_aeram_rar_bastion_s4": {
+      "file": "img_aeram_rar_bastion_s4.webp",
+      "sha256": "92ad9fc29ad76b77fa91955a6f7814c9bbcd7c31e92bae105ea229e8ace59c28",
+      "bytes": 266782
+    },
+    "img_aeram_rar_borealis_s4": {
+      "file": "img_aeram_rar_borealis_s4.webp",
+      "sha256": "61e235bd0efe3096a779496ecee12a06eb86213549714821d04df8efece7b5ed",
+      "bytes": 306306
+    },
+    "img_aeram_rar_bram_s4": {
+      "file": "img_aeram_rar_bram_s4.webp",
+      "sha256": "8826b294b0c3fa44a9d0bf7a907e6e691546fffcc2686d3717f9a984a37b2299",
+      "bytes": 206932
+    },
+    "img_aeram_rar_helion_s4": {
+      "file": "img_aeram_rar_helion_s4.webp",
+      "sha256": "b83d99f8a00ce5887ef09fedbac6c163ae6d51ef3e1682e1a27dc2fde0cdfcaf",
+      "bytes": 238808
+    },
+    "img_aeram_rar_ignivar_s4": {
+      "file": "img_aeram_rar_ignivar_s4.webp",
+      "sha256": "abef10e2394c1227fe851d3028e902905f6a0ade6ee6eece0480cd328d92626b",
+      "bytes": 227788
+    },
+    "img_aeram_rar_isolde_s4": {
+      "file": "img_aeram_rar_isolde_s4.webp",
+      "sha256": "92d3145391281a885e39e3603b2a92ffd416b3247f8d1f579c30ee0333494c65",
+      "bytes": 252554
+    },
+    "img_aeram_rar_kaelis_s4": {
+      "file": "img_aeram_rar_kaelis_s4.webp",
+      "sha256": "02901db2a08bcf572ad748b37ed4fef3e62303e9be1e7bcc5b5898f0fb2ff6eb",
+      "bytes": 254360
+    },
+    "img_aeram_rar_kellen_s4": {
+      "file": "img_aeram_rar_kellen_s4.webp",
+      "sha256": "f248d3a03de1fc3b17b5d70090b57cb25f1f674a0220233a1e550860362950ee",
+      "bytes": 184538
+    },
+    "img_aeram_rar_mirek_s4": {
+      "file": "img_aeram_rar_mirek_s4.webp",
+      "sha256": "a0ae6ce994468d081d207732095a38e2d83361d6e3dcb4dfda37c930ee4a441d",
+      "bytes": 129392
+    },
+    "img_aeram_rar_nymeria_s4": {
+      "file": "img_aeram_rar_nymeria_s4.webp",
+      "sha256": "53be67649449cc50c01f7eafa62a018f76b55d880d3ca3364e94d95cc371148c",
+      "bytes": 265292
+    },
+    "img_aeram_rar_orrin_s4": {
+      "file": "img_aeram_rar_orrin_s4.webp",
+      "sha256": "6cd7826ebed1e1a2bf7be69cf144c479c923f0b368d1166b7124c1badd156cd7",
+      "bytes": 135162
+    },
+    "img_aeram_rar_razeclaw_s4": {
+      "file": "img_aeram_rar_razeclaw_s4.webp",
+      "sha256": "62a61974a7c13e9564e2f6f0ec9440143a65bc9e7634567fb80964afd05a0305",
+      "bytes": 260694
+    },
+    "img_aeram_rar_solara_s4": {
+      "file": "img_aeram_rar_solara_s4.webp",
+      "sha256": "e6f3953e9bdd13e65a1ddcaeff26a1e8e39818665a2270f4eaa34a2ab387a619",
+      "bytes": 218338
+    },
+    "img_aeram_rar_thalia_s4": {
+      "file": "img_aeram_rar_thalia_s4.webp",
+      "sha256": "055f4041d6da4355205632d14375573d7c7f14cdb739bfc72c41f35788bf3751",
+      "bytes": 250778
+    },
+    "img_aeram_rar_valen_s4": {
+      "file": "img_aeram_rar_valen_s4.webp",
+      "sha256": "41817a5ac4611787a83a3e5c46212395e6524aa6e2ad1659643547ef5120b382",
+      "bytes": 261140
+    },
+    "img_aeram_rar_verdan_s4": {
+      "file": "img_aeram_rar_verdan_s4.webp",
+      "sha256": "e190441bf8261ee384af52904e0e5c3a916ee442c4049ea407cc41269464e91e",
+      "bytes": 225260
+    },
+    "img_aeram_rar_vespera_s4": {
+      "file": "img_aeram_rar_vespera_s4.webp",
+      "sha256": "153453d779bbd119fa85f145f8324c699b76841863280ffb0d00bba9ea10b4e4",
+      "bytes": 237302
+    },
+    "img_aeram_rar_zephyra_s4": {
+      "file": "img_aeram_rar_zephyra_s4.webp",
+      "sha256": "ee895922fae191293a48274fef7ab09f9ea215f96380edc2685744b36c7561a1",
+      "bytes": 212390
+    },
+    "img_aeram_rar_zephyrus_s4": {
+      "file": "img_aeram_rar_zephyrus_s4.webp",
+      "sha256": "8a8baa449186e526c1068de0397d272b18d97809bf8c23ab14c681ddbdd8acec",
+      "bytes": 237892
+    },
+    "img_aeram_razeclaw": {
+      "file": "img_aeram_razeclaw.webp",
+      "sha256": "7c30577000a289411ea33319eb3712493a6c4422c358797731f914c736bb9d75",
+      "bytes": 161868
+    },
+    "img_aeram_rowan": {
+      "file": "img_aeram_rowan.webp",
+      "sha256": "4ba1130a6143c205e436704296b3a6ec38ed6687e84a42f0c76254ee67458b1e",
+      "bytes": 172498
+    },
+    "img_aeram_selenevor": {
+      "file": "img_aeram_selenevor.webp",
+      "sha256": "d8dd35fac4c5d29d15445ab5bb6d88b7dbb5b4571677a8d665c387885be4d349",
+      "bytes": 302750,
+      "path": "cards/img_aeram_selenevor.webp"
+    },
+    "img_aeram_seraphiel": {
+      "file": "img_aeram_seraphiel.webp",
+      "sha256": "0b0f6f2c63dbf4247790ba7dc74ccc2ea047a688f1e05e7384a80767e510049f",
+      "bytes": 263630
+    },
+    "img_aeram_seraphis": {
+      "file": "img_aeram_seraphis.webp",
+      "sha256": "7809dc0a9d16874a89d4efdcbffb1afcb7c002f4ff2125acaa62ed6b0c31a778",
+      "bytes": 169390
+    },
+    "img_aeram_solara": {
+      "file": "img_aeram_solara.webp",
+      "sha256": "f9df915167310c6d2e32e985c904b34ffdf0c4ab40e37d96560d32b0b879e066",
+      "bytes": 113516
+    },
+    "img_aeram_solgrim": {
+      "file": "img_aeram_solgrim.webp",
+      "sha256": "e93367afad5fff31e436a9be8e27a48ce5c8cb98a35066d506f8f65accbfc446",
+      "bytes": 177506
+    },
+    "img_aeram_soren": {
+      "file": "img_aeram_soren.webp",
+      "sha256": "ba95d2f144ac871c07a34791538697c814def27c1254a97d24ae07d9d7061b7d",
+      "bytes": 187106
+    },
+    "img_aeram_star_off_chart": {
+      "file": "img_aeram_star_off_chart.webp",
+      "sha256": "825edd297600074e0cc098eabb55793a71f74b2e3c43ba541f8f6c5fb419c6cc",
+      "bytes": 151598
+    },
+    "img_aeram_star_off_chart_s4": {
+      "file": "img_aeram_star_off_chart_s4.webp",
+      "sha256": "e1d96085871164b6fa89458f71f3fca528e5b3bce765cd5ada71206844c2918b",
+      "bytes": 274638
+    },
+    "img_aeram_star_off_chart_s5": {
+      "file": "img_aeram_star_off_chart_s5.webp",
+      "sha256": "9841a401ce63ecddbb7236b8c8d197a0914cf2fdd6e58fa6ae2248df47d05f80",
+      "bytes": 419256
+    },
+    "img_aeram_stone_texture": {
+      "file": "img_aeram_stone_texture.webp",
+      "sha256": "38ef98829d00baa573829125ab3567400ed80c6cccfedafc15d94192c17b8dde",
+      "bytes": 124038
+    },
+    "img_aeram_strix": {
+      "file": "img_aeram_strix.webp",
+      "sha256": "20642b07350cc0b3fec50449af8c8dae6a7a745caaead795a7794efb0370d03a",
+      "bytes": 133198
+    },
+    "img_aeram_sylvanox": {
+      "file": "img_aeram_sylvanox.webp",
+      "sha256": "730cd31810b3fbd64815d87aed1e4facaf0cc135c3c17958bbdeec878ea11e66",
+      "bytes": 221610
+    },
+    "img_aeram_sylvara": {
+      "file": "img_aeram_sylvara.webp",
+      "sha256": "f9e226f1cc6d452398499cb9f253588cd67efa2474e3650d35ae5ce83b6286d3",
+      "bytes": 247224
+    },
+    "img_aeram_talia": {
+      "file": "img_aeram_talia.webp",
+      "sha256": "6cfbf79bee133420a2ca39dcec7acf5faf150f556b268e85bcbf6c7de8071d1c",
+      "bytes": 135330
+    },
+    "img_aeram_talon": {
+      "file": "img_aeram_talon.webp",
+      "sha256": "ac703b7460a4cb00c50d8f0c3aeddc5200e129398e4b7462a6de3835845cda5c",
+      "bytes": 143090
+    },
+    "img_aeram_tarin": {
+      "file": "img_aeram_tarin.webp",
+      "sha256": "232b1fe60001a6bfb0ac6d28d538eb3c55db921610548cfdf7af64189cbccf65",
+      "bytes": 265148
+    },
+    "img_aeram_tarin_s4": {
+      "file": "img_aeram_tarin_s4.webp",
+      "sha256": "4009e7da0f9b8a398b1a6cd1c1d099c72c529ef79cec7f3da328c297631e07e8",
+      "bytes": 192696
+    },
+    "img_aeram_tarin_s5": {
+      "file": "img_aeram_tarin_s5.webp",
+      "sha256": "3262f4da6c30f2dc2a2624fbae36873ab273487d0772f095614816cf52df401f",
+      "bytes": 224474
+    },
+    "img_aeram_tha_dancer": {
+      "file": "img_aeram_tha_dancer.webp",
+      "sha256": "6b055afd49c72a67c08b8863532ab91a6206482f2d1208eb448a2284839ab9ec",
+      "bytes": 127934
+    },
+    "img_aeram_tha_stalker": {
+      "file": "img_aeram_tha_stalker.webp",
+      "sha256": "54011674ad455324446d30ba1a92ffca4e580f888bf256254811c14c28772dda",
+      "bytes": 130538
+    },
+    "img_aeram_tha_weaver": {
+      "file": "img_aeram_tha_weaver.webp",
+      "sha256": "54a2b8f3e25bfd305e601c47aa0593a9cf350fc08aff237da7549cef690a02e8",
+      "bytes": 207362
+    },
+    "img_aeram_thalgrun": {
+      "file": "img_aeram_thalgrun.webp",
+      "sha256": "33d01f9395de14a81deb33f191a2c28b26bcb40c81ab1aa67e042a2a78e78edd",
+      "bytes": 229550
+    },
+    "img_aeram_thalia": {
+      "file": "img_aeram_thalia.webp",
+      "sha256": "d907af70c62d11ed5b30ed2b24a3ccbe53e930826920499314fe0c85d00ea931",
+      "bytes": 144072
+    },
+    "img_aeram_vaelen": {
+      "file": "img_aeram_vaelen.webp",
+      "sha256": "147ef6f77d7606d9cdc3eb976e555d38fa09cfdd2d82a78c4055e600fa8ca5cc",
+      "bytes": 181228
+    },
+    "img_aeram_vaelen_s4": {
+      "file": "img_aeram_vaelen_s4.webp",
+      "sha256": "5342781457ebdd0f5c0c7dc7e1b33bab08c527215c9bda5b4a9845ad5ebd83dd",
+      "bytes": 134534
+    },
+    "img_aeram_vaelen_s5": {
+      "file": "img_aeram_vaelen_s5.webp",
+      "sha256": "449e8698c4ecdf72096ef9034cdefc811d4d2613e3b8c4d7fb61e9254d8b43d1",
+      "bytes": 194244
+    },
+    "img_aeram_valdris": {
+      "file": "img_aeram_valdris.webp",
+      "sha256": "4ed004e554db040ee8474e89596fcaa844f36bf6b00439815f179aef7d8622d7",
+      "bytes": 174178
+    },
+    "img_aeram_valen": {
+      "file": "img_aeram_valen.webp",
+      "sha256": "e1950d0b34dbcd15d52e7bc6fe8d4d4144f59492698a06ba0966dbef10fd0e2c",
+      "bytes": 111024
+    },
+    "img_aeram_valeria": {
+      "file": "img_aeram_valeria.webp",
+      "sha256": "1b51d5718f43e9ded6dd85f21bdf2d861edccd8af38a8c33bfdf5c6df1855d77",
+      "bytes": 226434
+    },
+    "img_aeram_valkor": {
+      "file": "img_aeram_valkor.webp",
+      "sha256": "7e93ffa3dc4f4422f331b7c8ddfa0fcf67fd536f7fa324d14620d420bf2d1a92",
+      "bytes": 268186
+    },
+    "img_aeram_verdan": {
+      "file": "img_aeram_verdan.webp",
+      "sha256": "d06b9a5a8f8ca11d6d5a162bd3ba500c8ea8b2e19ec36c6da59214dadccb0a55",
+      "bytes": 181704
+    },
+    "img_aeram_veridion": {
+      "file": "img_aeram_veridion.webp",
+      "sha256": "688a983de13ab35cf5262ee1371bf8a433b26019b765256f830d563ace3e7727",
+      "bytes": 160930
+    },
+    "img_aeram_vesper": {
+      "file": "img_aeram_vesper.webp",
+      "sha256": "8fc3532b01972e27027435793fa5c30ad186310563e783f165d8a30aeecbb929",
+      "bytes": 147002
+    },
+    "img_aeram_vespera": {
+      "file": "img_aeram_vespera.webp",
+      "sha256": "79b5d4dc3bc9f40632e7eae52588c3ce6f277d6c3f5a41109069f182f01669ea",
+      "bytes": 165258
+    },
+    "img_aeram_vulcanis": {
+      "file": "img_aeram_vulcanis.webp",
+      "sha256": "2d60d2b558303138295284ffe7670df435875e444982bd3c573c75e6ae6a9e3a",
+      "bytes": 300928
+    },
+    "img_aeram_world_map": {
+      "file": "img_aeram_world_map.webp",
+      "sha256": "44b099399b21a4dc58a49f00ca9d002174e22a75b23985120b0e205e0b3479cd",
+      "bytes": 391084
+    },
+    "img_aeram_ysera": {
+      "file": "img_aeram_ysera.webp",
+      "sha256": "afe9f24b301c40757b7b978db64009e41fa4097b73aaa393ced0ddf3841b1042",
+      "bytes": 151680
+    },
+    "img_aeram_zephyra": {
+      "file": "img_aeram_zephyra.webp",
+      "sha256": "e2fe2edc9d8a19267e817365cbdde2164e2ac9209ec6bdecc96e55b4d123dd6c",
+      "bytes": 160366
+    },
+    "img_aeram_zephyrus": {
+      "file": "img_aeram_zephyrus.webp",
+      "sha256": "895e878fcb452166c5b59270a0b81fd2f529feec90acbe13b1dede3cb52a436d",
+      "bytes": 206746
+    },
+    "img_balthor_living_poster": {
+      "file": "img_balthor_living_poster.webp",
+      "sha256": "614f98261d60111e3d321c4c5a8a44e1bbf5d8d22b8eee2d8a9026d0a76b388e",
+      "bytes": 176352
+    },
+    "img_chrysaor_living_poster": {
+      "file": "img_chrysaor_living_poster.webp",
+      "sha256": "515adb36a7dfe30ee9acc18a142a554eb4431723f24b8b9ccd7f979a8705dc0f",
+      "bytes": 201686
+    },
+    "img_evangeline_living_poster": {
+      "file": "img_evangeline_living_poster.webp",
+      "sha256": "d723776d5e4f0a9fc9f46b99129612bea102275547116d2d6522df4ef1c45f60",
+      "bytes": 53470
+    },
+    "img_kprime_living_poster": {
+      "file": "img_kprime_living_poster.webp",
+      "sha256": "1e8971787605f7053901c9263d04e1325ac1605e45ffcdcdfe8ae2de03bc86a2",
+      "bytes": 198104
+    },
+    "img_mordecai_living_poster": {
+      "file": "img_mordecai_living_poster.webp",
+      "sha256": "f45a5830add9e09d5995b63f89a6275156d8fbef4a1d7aada2ce559faac84ebf",
+      "bytes": 49066
+    },
+    "img_morveth_living_poster": {
+      "file": "img_morveth_living_poster.webp",
+      "sha256": "3682a1f81fdc5b655972324910bc3584719c07a8139c1842b0722f84827efd91",
+      "bytes": 134688
+    },
+    "img_myrra_living_poster": {
+      "file": "img_myrra_living_poster.webp",
+      "sha256": "74b0b9206c031d04b50a41234075ab9ec28b3b685603af6ca17263531b700be6",
+      "bytes": 232392
+    },
+    "img_nocthal_living_poster": {
+      "file": "img_nocthal_living_poster.webp",
+      "sha256": "5c058ffc7404c80b5549ae9005d1cf7000b8a6c66fc748f7d9e26adeed13b60e",
+      "bytes": 48068
+    },
+    "img_nyctis_living_poster": {
+      "file": "img_nyctis_living_poster.webp",
+      "sha256": "b79b749e9bfcd3d889fa309f8c476c7871ff682e47936af6076b1e2efbfb2c28",
+      "bytes": 61654
+    },
+    "img_orenthal_living_poster": {
+      "file": "img_orenthal_living_poster.webp",
+      "sha256": "9cdc978952248d9780cdca2a9ca12b269c756c7c147e435d0d0718866875e8a2",
+      "bytes": 247816
+    },
+    "img_oriel_living_poster": {
+      "file": "img_oriel_living_poster.webp",
+      "sha256": "3083d7e354588c291b5a18ddb3db37678687741b55ccb4b441c07c007ae2531e",
+      "bytes": 216294
+    },
+    "img_pyrothar_living_poster": {
+      "file": "img_pyrothar_living_poster.webp",
+      "sha256": "183ad6ae62911ff6e7d4c5ae207291ed474cb79c15fd516f48204303b0b986f4",
+      "bytes": 240288
+    },
+    "img_selenevor_living_poster": {
+      "file": "img_selenevor_living_poster.webp",
+      "sha256": "4e527d26dc31d32f7c24c1df78ef0587b56c7ebef0377bdbd602f2f5c6f72356",
+      "bytes": 46314
+    },
+    "img_solenne_living_poster": {
+      "file": "img_solenne_living_poster.webp",
+      "sha256": "47e572b8ca986c0dbb13982c2b4646388cacfef1b9133aea182b88f556ef26ba",
+      "bytes": 208794
+    },
+    "img_solgrim_living_poster": {
+      "file": "img_solgrim_living_poster.webp",
+      "sha256": "d3efc3c77a3e602483175db3caabfdd1d8cc6ac02acd386deba53ad6effeee6a",
+      "bytes": 220594
+    },
+    "img_sylvanox_living_poster": {
+      "file": "img_sylvanox_living_poster.webp",
+      "sha256": "e9b792577a979c0698f57aceda44ca8fa4321d0732be69de5aab84ec422cf744",
+      "bytes": 128148
+    },
+    "img_thalgrun_living_poster": {
+      "file": "img_thalgrun_living_poster.webp",
+      "sha256": "b55fd71cfbca6f5a521711c01b4f9abd190d6b6d0aa489a01f08c3fef54c07c0",
+      "bytes": 198318
+    },
+    "img_thalia_living_poster": {
+      "file": "img_thalia_living_poster.webp",
+      "sha256": "faaea5e2a73829890dd4f5deafe6b33e11d096917abe1c8c249cf5d584a82668",
+      "bytes": 107888
+    },
+    "img_valdris_living_poster": {
+      "file": "img_valdris_living_poster.webp",
+      "sha256": "d0ff35357581690380ccd6660a4040fe48f772b554de4afef70498633446fd22",
+      "bytes": 123576
+    },
+    "img_ysera_living_poster": {
+      "file": "img_ysera_living_poster.webp",
+      "sha256": "fc384ab90f7a2755c207a795febc221c0afdac9d7e8a8793d933fb4ba7785b38",
+      "bytes": 193598
+    },
+    "img_chest_silver_closed": {
+      "file": "img_chest_silver_closed.webp",
+      "sha256": "f7727fd6d99d271f18eb477bb3f6c4fc3d093269af8a517ef79a20035b71dcc8",
+      "bytes": 39048
+    },
+    "img_chest_silver_cracking": {
+      "file": "img_chest_silver_cracking.webp",
+      "sha256": "767657e63c0446fe004a446ba65cd5bd56376b6a07654e610146e1e2141691b7",
+      "bytes": 50950
+    },
+    "img_chest_silver_open": {
+      "file": "img_chest_silver_open.webp",
+      "sha256": "fdc745c2bd3c87aa1839e4c8abcbf300ecd40622c84a6c1059c924d448872266",
+      "bytes": 44204
+    },
+    "img_chest_gold_closed": {
+      "file": "img_chest_gold_closed.webp",
+      "sha256": "9a1276089a78dfc2e30a91edced49171fb8905ab69e30d39cd4ee147087330be",
+      "bytes": 67866
+    },
+    "img_chest_gold_cracking": {
+      "file": "img_chest_gold_cracking.webp",
+      "sha256": "1e4d09eff09bd96f723262db43fecfb206d69dbd58e464b9359380e24fc2182a",
+      "bytes": 75476
+    },
+    "img_chest_gold_open": {
+      "file": "img_chest_gold_open.webp",
+      "sha256": "f48c3d29ca2761acd2e50291d0013768a4db3eaf8b6e5bf46854b1eb4f2ec323",
+      "bytes": 68782
+    },
+    "img_chest_royal_closed": {
+      "file": "img_chest_royal_closed.webp",
+      "sha256": "894d5560dfb20b54edbb77ef92e80a54bb68d80b1213b1eee43a0e49ae8fd900",
+      "bytes": 45688
+    },
+    "img_chest_royal_cracking": {
+      "file": "img_chest_royal_cracking.webp",
+      "sha256": "1512f153f8400095c239c89d18373120baced2ffc1bc6b6b53b4b066be263e2e",
+      "bytes": 62712
+    },
+    "img_chest_royal_open": {
+      "file": "img_chest_royal_open.webp",
+      "sha256": "c1bce80a59fd25d7cb75f0e275a73815977124a6db36c39133c658d14f71b06a",
+      "bytes": 48782
+    },
+    "img_emblem_arena_victory": {
+      "file": "img_emblem_arena_victory.webp",
+      "sha256": "359a3102240b29486c69d50cf5262222c3e0f46ce2b76393b74c866200fe9683",
+      "bytes": 30660
+    },
+    "img_emblem_arena_defeat": {
+      "file": "img_emblem_arena_defeat.webp",
+      "sha256": "1af50fadb7d2db3ca7108ca921fe43a52956463726f7670c3a39e42bf2378ca7",
+      "bytes": 23396
+    }
   }
 }

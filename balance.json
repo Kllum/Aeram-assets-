@@ -1,8 +1,8 @@
 {
-  "version": 5,
+  "version": 7,
   "description": "AERAM Remote Live Balance Config — Edit costs, drops, global combat status rules, or card battle stats/skills here and push to GitHub to update all clients without a new APK.",
   "economy": {
-    "campaignGoldMultiplier": 1.0,
+    "campaignGoldMultiplier": 1.35,
     "campaignEssenceMultiplier": 1.0,
     "fusionGoldMultiplier": 1.0,
     "fusionEssenceMultiplier": 1.0,
@@ -11,19 +11,19 @@
     "merchantTomeGoldCost": 2500,
     "merchantRefreshCosts": [1500, 3000, 5000],
     "merchantCardCosts": {
-      "UNCOMMON": 1200,
-      "COMMON": 2500,
-      "RARE": 6000,
-      "EPIC": 14000,
-      "LEGENDARY": 30000,
-      "COLLECTOR": 45000
+      "UNCOMMON": 1500,
+      "COMMON": 3000,
+      "RARE": 7500,
+      "EPIC": 20000,
+      "LEGENDARY": 50000,
+      "COLLECTOR": 80000
     },
     "merchantShardCosts": {
-      "COMMON": 900,
-      "RARE": 2000,
-      "EPIC": 4500,
-      "LEGENDARY": 9000,
-      "COLLECTOR": 12000
+      "COMMON": 1200,
+      "RARE": 1600,
+      "EPIC": 2200,
+      "LEGENDARY": 3800,
+      "COLLECTOR": 6000
     },
     "packGoldCosts": {
       "pack_chronicle": 1000,
